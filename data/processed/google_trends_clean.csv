@@ -1,0 +1,3025 @@
+date,google_interest,ticker,company,industry
+2022-01-02,86,ABNB,Airbnb,Digital Services
+2022-01-09,83,ABNB,Airbnb,Digital Services
+2022-01-16,76,ABNB,Airbnb,Digital Services
+2022-01-23,78,ABNB,Airbnb,Digital Services
+2022-01-30,85,ABNB,Airbnb,Digital Services
+2022-02-06,85,ABNB,Airbnb,Digital Services
+2022-02-13,87,ABNB,Airbnb,Digital Services
+2022-02-20,92,ABNB,Airbnb,Digital Services
+2022-02-27,92,ABNB,Airbnb,Digital Services
+2022-03-06,96,ABNB,Airbnb,Digital Services
+2022-03-13,95,ABNB,Airbnb,Digital Services
+2022-03-20,92,ABNB,Airbnb,Digital Services
+2022-03-27,84,ABNB,Airbnb,Digital Services
+2022-04-03,87,ABNB,Airbnb,Digital Services
+2022-04-10,84,ABNB,Airbnb,Digital Services
+2022-04-17,87,ABNB,Airbnb,Digital Services
+2022-04-24,86,ABNB,Airbnb,Digital Services
+2022-05-01,85,ABNB,Airbnb,Digital Services
+2022-05-08,89,ABNB,Airbnb,Digital Services
+2022-05-15,83,ABNB,Airbnb,Digital Services
+2022-05-22,87,ABNB,Airbnb,Digital Services
+2022-05-29,86,ABNB,Airbnb,Digital Services
+2022-06-05,90,ABNB,Airbnb,Digital Services
+2022-06-12,92,ABNB,Airbnb,Digital Services
+2022-06-19,97,ABNB,Airbnb,Digital Services
+2022-06-26,92,ABNB,Airbnb,Digital Services
+2022-07-03,93,ABNB,Airbnb,Digital Services
+2022-07-10,100,ABNB,Airbnb,Digital Services
+2022-07-17,95,ABNB,Airbnb,Digital Services
+2022-07-24,89,ABNB,Airbnb,Digital Services
+2022-07-31,87,ABNB,Airbnb,Digital Services
+2022-08-07,83,ABNB,Airbnb,Digital Services
+2022-08-14,82,ABNB,Airbnb,Digital Services
+2022-08-21,75,ABNB,Airbnb,Digital Services
+2022-08-28,73,ABNB,Airbnb,Digital Services
+2022-09-04,70,ABNB,Airbnb,Digital Services
+2022-09-11,69,ABNB,Airbnb,Digital Services
+2022-09-18,65,ABNB,Airbnb,Digital Services
+2022-09-25,68,ABNB,Airbnb,Digital Services
+2022-10-02,67,ABNB,Airbnb,Digital Services
+2022-10-09,66,ABNB,Airbnb,Digital Services
+2022-10-16,63,ABNB,Airbnb,Digital Services
+2022-10-23,63,ABNB,Airbnb,Digital Services
+2022-10-30,61,ABNB,Airbnb,Digital Services
+2022-11-06,63,ABNB,Airbnb,Digital Services
+2022-11-13,62,ABNB,Airbnb,Digital Services
+2022-11-20,54,ABNB,Airbnb,Digital Services
+2022-11-27,59,ABNB,Airbnb,Digital Services
+2022-12-04,58,ABNB,Airbnb,Digital Services
+2022-12-11,57,ABNB,Airbnb,Digital Services
+2022-12-18,60,ABNB,Airbnb,Digital Services
+2022-12-25,74,ABNB,Airbnb,Digital Services
+2023-01-01,79,ABNB,Airbnb,Digital Services
+2023-01-08,80,ABNB,Airbnb,Digital Services
+2023-01-15,85,ABNB,Airbnb,Digital Services
+2023-01-22,77,ABNB,Airbnb,Digital Services
+2023-01-29,84,ABNB,Airbnb,Digital Services
+2023-02-05,78,ABNB,Airbnb,Digital Services
+2023-02-12,77,ABNB,Airbnb,Digital Services
+2023-02-19,79,ABNB,Airbnb,Digital Services
+2023-02-26,88,ABNB,Airbnb,Digital Services
+2023-03-05,83,ABNB,Airbnb,Digital Services
+2023-03-12,83,ABNB,Airbnb,Digital Services
+2023-03-19,81,ABNB,Airbnb,Digital Services
+2023-03-26,79,ABNB,Airbnb,Digital Services
+2023-04-02,72,ABNB,Airbnb,Digital Services
+2023-04-09,74,ABNB,Airbnb,Digital Services
+2023-04-16,75,ABNB,Airbnb,Digital Services
+2023-04-23,78,ABNB,Airbnb,Digital Services
+2023-04-30,79,ABNB,Airbnb,Digital Services
+2023-05-07,81,ABNB,Airbnb,Digital Services
+2023-05-14,83,ABNB,Airbnb,Digital Services
+2023-05-21,90,ABNB,Airbnb,Digital Services
+2023-05-28,89,ABNB,Airbnb,Digital Services
+2023-06-04,89,ABNB,Airbnb,Digital Services
+2023-06-11,95,ABNB,Airbnb,Digital Services
+2023-06-18,90,ABNB,Airbnb,Digital Services
+2023-06-25,100,ABNB,Airbnb,Digital Services
+2023-07-02,96,ABNB,Airbnb,Digital Services
+2023-07-09,92,ABNB,Airbnb,Digital Services
+2023-07-16,91,ABNB,Airbnb,Digital Services
+2023-07-23,93,ABNB,Airbnb,Digital Services
+2023-07-30,86,ABNB,Airbnb,Digital Services
+2023-08-06,83,ABNB,Airbnb,Digital Services
+2023-08-13,81,ABNB,Airbnb,Digital Services
+2023-08-20,77,ABNB,Airbnb,Digital Services
+2023-08-27,74,ABNB,Airbnb,Digital Services
+2023-09-03,75,ABNB,Airbnb,Digital Services
+2023-09-10,73,ABNB,Airbnb,Digital Services
+2023-09-17,71,ABNB,Airbnb,Digital Services
+2023-09-24,68,ABNB,Airbnb,Digital Services
+2023-10-01,69,ABNB,Airbnb,Digital Services
+2023-10-08,68,ABNB,Airbnb,Digital Services
+2023-10-15,65,ABNB,Airbnb,Digital Services
+2023-10-22,61,ABNB,Airbnb,Digital Services
+2023-10-29,59,ABNB,Airbnb,Digital Services
+2023-11-05,66,ABNB,Airbnb,Digital Services
+2023-11-12,64,ABNB,Airbnb,Digital Services
+2023-11-19,60,ABNB,Airbnb,Digital Services
+2023-11-26,61,ABNB,Airbnb,Digital Services
+2023-12-03,57,ABNB,Airbnb,Digital Services
+2023-12-10,57,ABNB,Airbnb,Digital Services
+2023-12-17,57,ABNB,Airbnb,Digital Services
+2023-12-24,70,ABNB,Airbnb,Digital Services
+2023-12-31,77,ABNB,Airbnb,Digital Services
+2024-01-07,74,ABNB,Airbnb,Digital Services
+2024-01-14,74,ABNB,Airbnb,Digital Services
+2024-01-21,76,ABNB,Airbnb,Digital Services
+2024-01-28,71,ABNB,Airbnb,Digital Services
+2024-02-04,76,ABNB,Airbnb,Digital Services
+2024-02-11,72,ABNB,Airbnb,Digital Services
+2024-02-18,81,ABNB,Airbnb,Digital Services
+2024-02-25,78,ABNB,Airbnb,Digital Services
+2024-03-03,80,ABNB,Airbnb,Digital Services
+2024-03-10,80,ABNB,Airbnb,Digital Services
+2024-03-17,77,ABNB,Airbnb,Digital Services
+2024-03-24,73,ABNB,Airbnb,Digital Services
+2024-03-31,80,ABNB,Airbnb,Digital Services
+2024-04-07,72,ABNB,Airbnb,Digital Services
+2024-04-14,74,ABNB,Airbnb,Digital Services
+2024-04-21,76,ABNB,Airbnb,Digital Services
+2024-04-28,78,ABNB,Airbnb,Digital Services
+2024-05-05,78,ABNB,Airbnb,Digital Services
+2024-05-12,81,ABNB,Airbnb,Digital Services
+2024-05-19,87,ABNB,Airbnb,Digital Services
+2024-05-26,87,ABNB,Airbnb,Digital Services
+2024-06-02,88,ABNB,Airbnb,Digital Services
+2024-06-09,89,ABNB,Airbnb,Digital Services
+2024-06-16,88,ABNB,Airbnb,Digital Services
+2024-06-23,91,ABNB,Airbnb,Digital Services
+2024-06-30,90,ABNB,Airbnb,Digital Services
+2024-07-07,90,ABNB,Airbnb,Digital Services
+2024-07-14,81,ABNB,Airbnb,Digital Services
+2024-07-21,79,ABNB,Airbnb,Digital Services
+2024-07-28,79,ABNB,Airbnb,Digital Services
+2024-08-04,80,ABNB,Airbnb,Digital Services
+2024-08-11,71,ABNB,Airbnb,Digital Services
+2024-08-18,72,ABNB,Airbnb,Digital Services
+2024-08-25,70,ABNB,Airbnb,Digital Services
+2024-09-01,65,ABNB,Airbnb,Digital Services
+2024-09-08,65,ABNB,Airbnb,Digital Services
+2024-09-15,63,ABNB,Airbnb,Digital Services
+2024-09-22,64,ABNB,Airbnb,Digital Services
+2024-09-29,61,ABNB,Airbnb,Digital Services
+2024-10-06,60,ABNB,Airbnb,Digital Services
+2024-10-13,58,ABNB,Airbnb,Digital Services
+2024-10-20,58,ABNB,Airbnb,Digital Services
+2024-10-27,53,ABNB,Airbnb,Digital Services
+2024-11-03,51,ABNB,Airbnb,Digital Services
+2024-11-10,56,ABNB,Airbnb,Digital Services
+2024-11-17,54,ABNB,Airbnb,Digital Services
+2024-11-24,51,ABNB,Airbnb,Digital Services
+2024-12-01,55,ABNB,Airbnb,Digital Services
+2024-12-08,51,ABNB,Airbnb,Digital Services
+2024-12-15,54,ABNB,Airbnb,Digital Services
+2024-12-22,58,ABNB,Airbnb,Digital Services
+2024-12-29,71,ABNB,Airbnb,Digital Services
+2025-01-05,73,ABNB,Airbnb,Digital Services
+2025-01-12,71,ABNB,Airbnb,Digital Services
+2025-01-19,64,ABNB,Airbnb,Digital Services
+2025-01-26,64,ABNB,Airbnb,Digital Services
+2025-02-02,63,ABNB,Airbnb,Digital Services
+2025-02-09,68,ABNB,Airbnb,Digital Services
+2025-02-16,71,ABNB,Airbnb,Digital Services
+2025-02-23,69,ABNB,Airbnb,Digital Services
+2025-03-02,69,ABNB,Airbnb,Digital Services
+2025-03-09,73,ABNB,Airbnb,Digital Services
+2025-03-16,71,ABNB,Airbnb,Digital Services
+2025-03-23,69,ABNB,Airbnb,Digital Services
+2025-03-30,66,ABNB,Airbnb,Digital Services
+2025-04-06,65,ABNB,Airbnb,Digital Services
+2025-04-13,65,ABNB,Airbnb,Digital Services
+2025-04-20,66,ABNB,Airbnb,Digital Services
+2025-04-27,66,ABNB,Airbnb,Digital Services
+2025-05-04,68,ABNB,Airbnb,Digital Services
+2025-05-11,76,ABNB,Airbnb,Digital Services
+2025-05-18,79,ABNB,Airbnb,Digital Services
+2025-05-25,79,ABNB,Airbnb,Digital Services
+2025-06-01,78,ABNB,Airbnb,Digital Services
+2025-06-08,78,ABNB,Airbnb,Digital Services
+2025-06-15,85,ABNB,Airbnb,Digital Services
+2025-06-22,84,ABNB,Airbnb,Digital Services
+2025-06-29,84,ABNB,Airbnb,Digital Services
+2025-07-06,83,ABNB,Airbnb,Digital Services
+2025-07-13,84,ABNB,Airbnb,Digital Services
+2025-07-20,86,ABNB,Airbnb,Digital Services
+2025-07-27,82,ABNB,Airbnb,Digital Services
+2025-08-03,76,ABNB,Airbnb,Digital Services
+2025-08-10,69,ABNB,Airbnb,Digital Services
+2025-08-17,67,ABNB,Airbnb,Digital Services
+2025-08-24,64,ABNB,Airbnb,Digital Services
+2025-08-31,61,ABNB,Airbnb,Digital Services
+2025-09-07,56,ABNB,Airbnb,Digital Services
+2025-09-14,57,ABNB,Airbnb,Digital Services
+2025-09-21,61,ABNB,Airbnb,Digital Services
+2025-09-28,58,ABNB,Airbnb,Digital Services
+2025-10-05,58,ABNB,Airbnb,Digital Services
+2025-10-12,56,ABNB,Airbnb,Digital Services
+2025-10-19,55,ABNB,Airbnb,Digital Services
+2025-10-26,52,ABNB,Airbnb,Digital Services
+2025-11-02,59,ABNB,Airbnb,Digital Services
+2025-11-09,57,ABNB,Airbnb,Digital Services
+2025-11-16,55,ABNB,Airbnb,Digital Services
+2025-11-23,53,ABNB,Airbnb,Digital Services
+2025-11-30,57,ABNB,Airbnb,Digital Services
+2025-12-07,54,ABNB,Airbnb,Digital Services
+2025-12-14,53,ABNB,Airbnb,Digital Services
+2025-12-21,59,ABNB,Airbnb,Digital Services
+2025-12-28,74,ABNB,Airbnb,Digital Services
+2026-01-04,74,ABNB,Airbnb,Digital Services
+2026-01-11,72,ABNB,Airbnb,Digital Services
+2026-01-18,70,ABNB,Airbnb,Digital Services
+2026-01-25,66,ABNB,Airbnb,Digital Services
+2026-02-01,65,ABNB,Airbnb,Digital Services
+2026-02-08,64,ABNB,Airbnb,Digital Services
+2026-02-15,70,ABNB,Airbnb,Digital Services
+2026-02-22,73,ABNB,Airbnb,Digital Services
+2026-03-01,74,ABNB,Airbnb,Digital Services
+2026-03-08,75,ABNB,Airbnb,Digital Services
+2026-03-15,73,ABNB,Airbnb,Digital Services
+2026-03-22,73,ABNB,Airbnb,Digital Services
+2026-03-29,73,ABNB,Airbnb,Digital Services
+2026-04-05,71,ABNB,Airbnb,Digital Services
+2026-04-12,68,ABNB,Airbnb,Digital Services
+2026-04-19,69,ABNB,Airbnb,Digital Services
+2026-04-26,67,ABNB,Airbnb,Digital Services
+2026-05-03,70,ABNB,Airbnb,Digital Services
+2026-05-10,69,ABNB,Airbnb,Digital Services
+2026-05-17,73,ABNB,Airbnb,Digital Services
+2026-05-24,77,ABNB,Airbnb,Digital Services
+2026-05-31,75,ABNB,Airbnb,Digital Services
+2026-06-07,77,ABNB,Airbnb,Digital Services
+2026-06-14,75,ABNB,Airbnb,Digital Services
+2026-06-21,77,ABNB,Airbnb,Digital Services
+2026-06-28,79,ABNB,Airbnb,Digital Services
+2026-07-05,80,ABNB,Airbnb,Digital Services
+2026-07-12,76,ABNB,Airbnb,Digital Services
+2026-07-19,71,ABNB,Airbnb,Digital Services
+2026-07-26,72,ABNB,Airbnb,Digital Services
+2026-08-02,71,ABNB,Airbnb,Digital Services
+2026-08-09,70,ABNB,Airbnb,Digital Services
+2026-08-16,61,ABNB,Airbnb,Digital Services
+2026-08-23,61,ABNB,Airbnb,Digital Services
+2026-08-30,59,ABNB,Airbnb,Digital Services
+2026-09-06,56,ABNB,Airbnb,Digital Services
+2026-09-13,51,ABNB,Airbnb,Digital Services
+2026-09-20,52,ABNB,Airbnb,Digital Services
+2026-09-27,52,ABNB,Airbnb,Digital Services
+2026-10-04,53,ABNB,Airbnb,Digital Services
+2026-10-11,55,ABNB,Airbnb,Digital Services
+2026-10-18,56,ABNB,Airbnb,Digital Services
+2026-10-25,49,ABNB,Airbnb,Digital Services
+2022-01-02,10,CELH,Celsius,Food & Beverage
+2022-01-09,12,CELH,Celsius,Food & Beverage
+2022-01-16,10,CELH,Celsius,Food & Beverage
+2022-01-23,12,CELH,Celsius,Food & Beverage
+2022-01-30,14,CELH,Celsius,Food & Beverage
+2022-02-06,18,CELH,Celsius,Food & Beverage
+2022-02-13,15,CELH,Celsius,Food & Beverage
+2022-02-20,16,CELH,Celsius,Food & Beverage
+2022-02-27,17,CELH,Celsius,Food & Beverage
+2022-03-06,15,CELH,Celsius,Food & Beverage
+2022-03-13,16,CELH,Celsius,Food & Beverage
+2022-03-20,17,CELH,Celsius,Food & Beverage
+2022-03-27,19,CELH,Celsius,Food & Beverage
+2022-04-03,21,CELH,Celsius,Food & Beverage
+2022-04-10,19,CELH,Celsius,Food & Beverage
+2022-04-17,19,CELH,Celsius,Food & Beverage
+2022-04-24,20,CELH,Celsius,Food & Beverage
+2022-05-01,18,CELH,Celsius,Food & Beverage
+2022-05-08,16,CELH,Celsius,Food & Beverage
+2022-05-15,17,CELH,Celsius,Food & Beverage
+2022-05-22,16,CELH,Celsius,Food & Beverage
+2022-05-29,14,CELH,Celsius,Food & Beverage
+2022-06-05,19,CELH,Celsius,Food & Beverage
+2022-06-12,16,CELH,Celsius,Food & Beverage
+2022-06-19,17,CELH,Celsius,Food & Beverage
+2022-06-26,17,CELH,Celsius,Food & Beverage
+2022-07-03,16,CELH,Celsius,Food & Beverage
+2022-07-10,20,CELH,Celsius,Food & Beverage
+2022-07-17,19,CELH,Celsius,Food & Beverage
+2022-07-24,18,CELH,Celsius,Food & Beverage
+2022-07-31,23,CELH,Celsius,Food & Beverage
+2022-08-07,21,CELH,Celsius,Food & Beverage
+2022-08-14,22,CELH,Celsius,Food & Beverage
+2022-08-21,21,CELH,Celsius,Food & Beverage
+2022-08-28,17,CELH,Celsius,Food & Beverage
+2022-09-04,15,CELH,Celsius,Food & Beverage
+2022-09-11,17,CELH,Celsius,Food & Beverage
+2022-09-18,16,CELH,Celsius,Food & Beverage
+2022-09-25,17,CELH,Celsius,Food & Beverage
+2022-10-02,18,CELH,Celsius,Food & Beverage
+2022-10-09,17,CELH,Celsius,Food & Beverage
+2022-10-16,17,CELH,Celsius,Food & Beverage
+2022-10-23,15,CELH,Celsius,Food & Beverage
+2022-10-30,17,CELH,Celsius,Food & Beverage
+2022-11-06,16,CELH,Celsius,Food & Beverage
+2022-11-13,16,CELH,Celsius,Food & Beverage
+2022-11-20,15,CELH,Celsius,Food & Beverage
+2022-11-27,16,CELH,Celsius,Food & Beverage
+2022-12-04,17,CELH,Celsius,Food & Beverage
+2022-12-11,17,CELH,Celsius,Food & Beverage
+2022-12-18,15,CELH,Celsius,Food & Beverage
+2022-12-25,12,CELH,Celsius,Food & Beverage
+2023-01-01,18,CELH,Celsius,Food & Beverage
+2023-01-08,24,CELH,Celsius,Food & Beverage
+2023-01-15,52,CELH,Celsius,Food & Beverage
+2023-01-22,34,CELH,Celsius,Food & Beverage
+2023-01-29,35,CELH,Celsius,Food & Beverage
+2023-02-05,27,CELH,Celsius,Food & Beverage
+2023-02-12,22,CELH,Celsius,Food & Beverage
+2023-02-19,20,CELH,Celsius,Food & Beverage
+2023-02-26,24,CELH,Celsius,Food & Beverage
+2023-03-05,24,CELH,Celsius,Food & Beverage
+2023-03-12,22,CELH,Celsius,Food & Beverage
+2023-03-19,21,CELH,Celsius,Food & Beverage
+2023-03-26,22,CELH,Celsius,Food & Beverage
+2023-04-02,21,CELH,Celsius,Food & Beverage
+2023-04-09,21,CELH,Celsius,Food & Beverage
+2023-04-16,23,CELH,Celsius,Food & Beverage
+2023-04-23,21,CELH,Celsius,Food & Beverage
+2023-04-30,20,CELH,Celsius,Food & Beverage
+2023-05-07,23,CELH,Celsius,Food & Beverage
+2023-05-14,21,CELH,Celsius,Food & Beverage
+2023-05-21,22,CELH,Celsius,Food & Beverage
+2023-05-28,26,CELH,Celsius,Food & Beverage
+2023-06-04,26,CELH,Celsius,Food & Beverage
+2023-06-11,25,CELH,Celsius,Food & Beverage
+2023-06-18,26,CELH,Celsius,Food & Beverage
+2023-06-25,28,CELH,Celsius,Food & Beverage
+2023-07-02,26,CELH,Celsius,Food & Beverage
+2023-07-09,34,CELH,Celsius,Food & Beverage
+2023-07-16,28,CELH,Celsius,Food & Beverage
+2023-07-23,25,CELH,Celsius,Food & Beverage
+2023-07-30,25,CELH,Celsius,Food & Beverage
+2023-08-06,26,CELH,Celsius,Food & Beverage
+2023-08-13,24,CELH,Celsius,Food & Beverage
+2023-08-20,25,CELH,Celsius,Food & Beverage
+2023-08-27,24,CELH,Celsius,Food & Beverage
+2023-09-03,22,CELH,Celsius,Food & Beverage
+2023-09-10,22,CELH,Celsius,Food & Beverage
+2023-09-17,24,CELH,Celsius,Food & Beverage
+2023-09-24,60,CELH,Celsius,Food & Beverage
+2023-10-01,28,CELH,Celsius,Food & Beverage
+2023-10-08,26,CELH,Celsius,Food & Beverage
+2023-10-15,24,CELH,Celsius,Food & Beverage
+2023-10-22,27,CELH,Celsius,Food & Beverage
+2023-10-29,20,CELH,Celsius,Food & Beverage
+2023-11-05,21,CELH,Celsius,Food & Beverage
+2023-11-12,23,CELH,Celsius,Food & Beverage
+2023-11-19,20,CELH,Celsius,Food & Beverage
+2023-11-26,22,CELH,Celsius,Food & Beverage
+2023-12-03,23,CELH,Celsius,Food & Beverage
+2023-12-10,22,CELH,Celsius,Food & Beverage
+2023-12-17,19,CELH,Celsius,Food & Beverage
+2023-12-24,16,CELH,Celsius,Food & Beverage
+2023-12-31,18,CELH,Celsius,Food & Beverage
+2024-01-07,22,CELH,Celsius,Food & Beverage
+2024-01-14,21,CELH,Celsius,Food & Beverage
+2024-01-21,22,CELH,Celsius,Food & Beverage
+2024-01-28,22,CELH,Celsius,Food & Beverage
+2024-02-04,24,CELH,Celsius,Food & Beverage
+2024-02-11,21,CELH,Celsius,Food & Beverage
+2024-02-18,27,CELH,Celsius,Food & Beverage
+2024-02-25,28,CELH,Celsius,Food & Beverage
+2024-03-03,30,CELH,Celsius,Food & Beverage
+2024-03-10,26,CELH,Celsius,Food & Beverage
+2024-03-17,27,CELH,Celsius,Food & Beverage
+2024-03-24,27,CELH,Celsius,Food & Beverage
+2024-03-31,26,CELH,Celsius,Food & Beverage
+2024-04-07,25,CELH,Celsius,Food & Beverage
+2024-04-14,30,CELH,Celsius,Food & Beverage
+2024-04-21,28,CELH,Celsius,Food & Beverage
+2024-04-28,26,CELH,Celsius,Food & Beverage
+2024-05-05,26,CELH,Celsius,Food & Beverage
+2024-05-12,26,CELH,Celsius,Food & Beverage
+2024-05-19,32,CELH,Celsius,Food & Beverage
+2024-05-26,41,CELH,Celsius,Food & Beverage
+2024-06-02,31,CELH,Celsius,Food & Beverage
+2024-06-09,28,CELH,Celsius,Food & Beverage
+2024-06-16,24,CELH,Celsius,Food & Beverage
+2024-06-23,25,CELH,Celsius,Food & Beverage
+2024-06-30,23,CELH,Celsius,Food & Beverage
+2024-07-07,23,CELH,Celsius,Food & Beverage
+2024-07-14,21,CELH,Celsius,Food & Beverage
+2024-07-21,19,CELH,Celsius,Food & Beverage
+2024-07-28,21,CELH,Celsius,Food & Beverage
+2024-08-04,21,CELH,Celsius,Food & Beverage
+2024-08-11,22,CELH,Celsius,Food & Beverage
+2024-08-18,23,CELH,Celsius,Food & Beverage
+2024-08-25,21,CELH,Celsius,Food & Beverage
+2024-09-01,22,CELH,Celsius,Food & Beverage
+2024-09-08,22,CELH,Celsius,Food & Beverage
+2024-09-15,20,CELH,Celsius,Food & Beverage
+2024-09-22,25,CELH,Celsius,Food & Beverage
+2024-09-29,22,CELH,Celsius,Food & Beverage
+2024-10-06,20,CELH,Celsius,Food & Beverage
+2024-10-13,21,CELH,Celsius,Food & Beverage
+2024-10-20,20,CELH,Celsius,Food & Beverage
+2024-10-27,19,CELH,Celsius,Food & Beverage
+2024-11-03,17,CELH,Celsius,Food & Beverage
+2024-11-10,24,CELH,Celsius,Food & Beverage
+2024-11-17,19,CELH,Celsius,Food & Beverage
+2024-11-24,20,CELH,Celsius,Food & Beverage
+2024-12-01,19,CELH,Celsius,Food & Beverage
+2024-12-08,17,CELH,Celsius,Food & Beverage
+2024-12-15,18,CELH,Celsius,Food & Beverage
+2024-12-22,12,CELH,Celsius,Food & Beverage
+2024-12-29,13,CELH,Celsius,Food & Beverage
+2025-01-05,18,CELH,Celsius,Food & Beverage
+2025-01-12,23,CELH,Celsius,Food & Beverage
+2025-01-19,18,CELH,Celsius,Food & Beverage
+2025-01-26,21,CELH,Celsius,Food & Beverage
+2025-02-02,21,CELH,Celsius,Food & Beverage
+2025-02-09,21,CELH,Celsius,Food & Beverage
+2025-02-16,25,CELH,Celsius,Food & Beverage
+2025-02-23,27,CELH,Celsius,Food & Beverage
+2025-03-02,24,CELH,Celsius,Food & Beverage
+2025-03-09,24,CELH,Celsius,Food & Beverage
+2025-03-16,25,CELH,Celsius,Food & Beverage
+2025-03-23,27,CELH,Celsius,Food & Beverage
+2025-03-30,22,CELH,Celsius,Food & Beverage
+2025-04-06,26,CELH,Celsius,Food & Beverage
+2025-04-13,22,CELH,Celsius,Food & Beverage
+2025-04-20,22,CELH,Celsius,Food & Beverage
+2025-04-27,23,CELH,Celsius,Food & Beverage
+2025-05-04,25,CELH,Celsius,Food & Beverage
+2025-05-11,26,CELH,Celsius,Food & Beverage
+2025-05-18,27,CELH,Celsius,Food & Beverage
+2025-05-25,23,CELH,Celsius,Food & Beverage
+2025-06-01,25,CELH,Celsius,Food & Beverage
+2025-06-08,28,CELH,Celsius,Food & Beverage
+2025-06-15,23,CELH,Celsius,Food & Beverage
+2025-06-22,23,CELH,Celsius,Food & Beverage
+2025-06-29,25,CELH,Celsius,Food & Beverage
+2025-07-06,22,CELH,Celsius,Food & Beverage
+2025-07-13,25,CELH,Celsius,Food & Beverage
+2025-07-20,25,CELH,Celsius,Food & Beverage
+2025-07-27,100,CELH,Celsius,Food & Beverage
+2025-08-03,28,CELH,Celsius,Food & Beverage
+2025-08-10,26,CELH,Celsius,Food & Beverage
+2025-08-17,24,CELH,Celsius,Food & Beverage
+2025-08-24,22,CELH,Celsius,Food & Beverage
+2025-08-31,21,CELH,Celsius,Food & Beverage
+2025-09-07,22,CELH,Celsius,Food & Beverage
+2025-09-14,24,CELH,Celsius,Food & Beverage
+2025-09-21,24,CELH,Celsius,Food & Beverage
+2025-09-28,25,CELH,Celsius,Food & Beverage
+2025-10-05,27,CELH,Celsius,Food & Beverage
+2025-10-12,24,CELH,Celsius,Food & Beverage
+2025-10-19,25,CELH,Celsius,Food & Beverage
+2025-10-26,22,CELH,Celsius,Food & Beverage
+2025-11-02,24,CELH,Celsius,Food & Beverage
+2025-11-09,26,CELH,Celsius,Food & Beverage
+2025-11-16,26,CELH,Celsius,Food & Beverage
+2025-11-23,24,CELH,Celsius,Food & Beverage
+2025-11-30,27,CELH,Celsius,Food & Beverage
+2025-12-07,29,CELH,Celsius,Food & Beverage
+2025-12-14,38,CELH,Celsius,Food & Beverage
+2025-12-21,21,CELH,Celsius,Food & Beverage
+2025-12-28,23,CELH,Celsius,Food & Beverage
+2026-01-04,27,CELH,Celsius,Food & Beverage
+2026-01-11,24,CELH,Celsius,Food & Beverage
+2026-01-18,26,CELH,Celsius,Food & Beverage
+2026-01-25,24,CELH,Celsius,Food & Beverage
+2026-02-01,22,CELH,Celsius,Food & Beverage
+2026-02-08,22,CELH,Celsius,Food & Beverage
+2026-02-15,25,CELH,Celsius,Food & Beverage
+2026-02-22,24,CELH,Celsius,Food & Beverage
+2026-03-01,27,CELH,Celsius,Food & Beverage
+2026-03-08,30,CELH,Celsius,Food & Beverage
+2026-03-15,29,CELH,Celsius,Food & Beverage
+2026-03-22,39,CELH,Celsius,Food & Beverage
+2026-03-29,58,CELH,Celsius,Food & Beverage
+2026-04-05,74,CELH,Celsius,Food & Beverage
+2026-04-12,83,CELH,Celsius,Food & Beverage
+2026-04-19,59,CELH,Celsius,Food & Beverage
+2026-04-26,40,CELH,Celsius,Food & Beverage
+2026-05-03,41,CELH,Celsius,Food & Beverage
+2026-05-10,57,CELH,Celsius,Food & Beverage
+2026-05-17,60,CELH,Celsius,Food & Beverage
+2026-05-24,39,CELH,Celsius,Food & Beverage
+2026-05-31,41,CELH,Celsius,Food & Beverage
+2026-06-07,43,CELH,Celsius,Food & Beverage
+2026-06-14,35,CELH,Celsius,Food & Beverage
+2026-06-21,34,CELH,Celsius,Food & Beverage
+2026-06-28,24,CELH,Celsius,Food & Beverage
+2026-07-05,22,CELH,Celsius,Food & Beverage
+2026-07-12,20,CELH,Celsius,Food & Beverage
+2026-07-19,20,CELH,Celsius,Food & Beverage
+2026-07-26,19,CELH,Celsius,Food & Beverage
+2026-08-02,20,CELH,Celsius,Food & Beverage
+2026-08-09,19,CELH,Celsius,Food & Beverage
+2026-08-16,19,CELH,Celsius,Food & Beverage
+2026-08-23,20,CELH,Celsius,Food & Beverage
+2026-08-30,19,CELH,Celsius,Food & Beverage
+2026-09-06,18,CELH,Celsius,Food & Beverage
+2026-09-13,21,CELH,Celsius,Food & Beverage
+2026-09-20,19,CELH,Celsius,Food & Beverage
+2026-09-27,16,CELH,Celsius,Food & Beverage
+2026-10-04,16,CELH,Celsius,Food & Beverage
+2026-10-11,16,CELH,Celsius,Food & Beverage
+2026-10-18,18,CELH,Celsius,Food & Beverage
+2026-10-25,16,CELH,Celsius,Food & Beverage
+2022-01-02,70,CMG,Chipotle,Food & Beverage
+2022-01-09,63,CMG,Chipotle,Food & Beverage
+2022-01-16,56,CMG,Chipotle,Food & Beverage
+2022-01-23,56,CMG,Chipotle,Food & Beverage
+2022-01-30,54,CMG,Chipotle,Food & Beverage
+2022-02-06,62,CMG,Chipotle,Food & Beverage
+2022-02-13,57,CMG,Chipotle,Food & Beverage
+2022-02-20,56,CMG,Chipotle,Food & Beverage
+2022-02-27,58,CMG,Chipotle,Food & Beverage
+2022-03-06,59,CMG,Chipotle,Food & Beverage
+2022-03-13,60,CMG,Chipotle,Food & Beverage
+2022-03-20,63,CMG,Chipotle,Food & Beverage
+2022-03-27,58,CMG,Chipotle,Food & Beverage
+2022-04-03,65,CMG,Chipotle,Food & Beverage
+2022-04-10,59,CMG,Chipotle,Food & Beverage
+2022-04-17,57,CMG,Chipotle,Food & Beverage
+2022-04-24,59,CMG,Chipotle,Food & Beverage
+2022-05-01,61,CMG,Chipotle,Food & Beverage
+2022-05-08,54,CMG,Chipotle,Food & Beverage
+2022-05-15,57,CMG,Chipotle,Food & Beverage
+2022-05-22,56,CMG,Chipotle,Food & Beverage
+2022-05-29,56,CMG,Chipotle,Food & Beverage
+2022-06-05,57,CMG,Chipotle,Food & Beverage
+2022-06-12,58,CMG,Chipotle,Food & Beverage
+2022-06-19,60,CMG,Chipotle,Food & Beverage
+2022-06-26,63,CMG,Chipotle,Food & Beverage
+2022-07-03,59,CMG,Chipotle,Food & Beverage
+2022-07-10,57,CMG,Chipotle,Food & Beverage
+2022-07-17,60,CMG,Chipotle,Food & Beverage
+2022-07-24,58,CMG,Chipotle,Food & Beverage
+2022-07-31,60,CMG,Chipotle,Food & Beverage
+2022-08-07,57,CMG,Chipotle,Food & Beverage
+2022-08-14,59,CMG,Chipotle,Food & Beverage
+2022-08-21,65,CMG,Chipotle,Food & Beverage
+2022-08-28,54,CMG,Chipotle,Food & Beverage
+2022-09-04,57,CMG,Chipotle,Food & Beverage
+2022-09-11,58,CMG,Chipotle,Food & Beverage
+2022-09-18,54,CMG,Chipotle,Food & Beverage
+2022-09-25,55,CMG,Chipotle,Food & Beverage
+2022-10-02,54,CMG,Chipotle,Food & Beverage
+2022-10-09,53,CMG,Chipotle,Food & Beverage
+2022-10-16,50,CMG,Chipotle,Food & Beverage
+2022-10-23,51,CMG,Chipotle,Food & Beverage
+2022-10-30,55,CMG,Chipotle,Food & Beverage
+2022-11-06,50,CMG,Chipotle,Food & Beverage
+2022-11-13,48,CMG,Chipotle,Food & Beverage
+2022-11-20,46,CMG,Chipotle,Food & Beverage
+2022-11-27,46,CMG,Chipotle,Food & Beverage
+2022-12-04,49,CMG,Chipotle,Food & Beverage
+2022-12-11,48,CMG,Chipotle,Food & Beverage
+2022-12-18,54,CMG,Chipotle,Food & Beverage
+2022-12-25,63,CMG,Chipotle,Food & Beverage
+2023-01-01,68,CMG,Chipotle,Food & Beverage
+2023-01-08,61,CMG,Chipotle,Food & Beverage
+2023-01-15,62,CMG,Chipotle,Food & Beverage
+2023-01-22,57,CMG,Chipotle,Food & Beverage
+2023-01-29,55,CMG,Chipotle,Food & Beverage
+2023-02-05,58,CMG,Chipotle,Food & Beverage
+2023-02-12,55,CMG,Chipotle,Food & Beverage
+2023-02-19,56,CMG,Chipotle,Food & Beverage
+2023-02-26,59,CMG,Chipotle,Food & Beverage
+2023-03-05,61,CMG,Chipotle,Food & Beverage
+2023-03-12,63,CMG,Chipotle,Food & Beverage
+2023-03-19,64,CMG,Chipotle,Food & Beverage
+2023-03-26,61,CMG,Chipotle,Food & Beverage
+2023-04-02,70,CMG,Chipotle,Food & Beverage
+2023-04-09,65,CMG,Chipotle,Food & Beverage
+2023-04-16,59,CMG,Chipotle,Food & Beverage
+2023-04-23,59,CMG,Chipotle,Food & Beverage
+2023-04-30,62,CMG,Chipotle,Food & Beverage
+2023-05-07,60,CMG,Chipotle,Food & Beverage
+2023-05-14,60,CMG,Chipotle,Food & Beverage
+2023-05-21,63,CMG,Chipotle,Food & Beverage
+2023-05-28,61,CMG,Chipotle,Food & Beverage
+2023-06-04,58,CMG,Chipotle,Food & Beverage
+2023-06-11,59,CMG,Chipotle,Food & Beverage
+2023-06-18,55,CMG,Chipotle,Food & Beverage
+2023-06-25,58,CMG,Chipotle,Food & Beverage
+2023-07-02,58,CMG,Chipotle,Food & Beverage
+2023-07-09,59,CMG,Chipotle,Food & Beverage
+2023-07-16,57,CMG,Chipotle,Food & Beverage
+2023-07-23,64,CMG,Chipotle,Food & Beverage
+2023-07-30,59,CMG,Chipotle,Food & Beverage
+2023-08-06,59,CMG,Chipotle,Food & Beverage
+2023-08-13,59,CMG,Chipotle,Food & Beverage
+2023-08-20,59,CMG,Chipotle,Food & Beverage
+2023-08-27,55,CMG,Chipotle,Food & Beverage
+2023-09-03,54,CMG,Chipotle,Food & Beverage
+2023-09-10,55,CMG,Chipotle,Food & Beverage
+2023-09-17,55,CMG,Chipotle,Food & Beverage
+2023-09-24,54,CMG,Chipotle,Food & Beverage
+2023-10-01,55,CMG,Chipotle,Food & Beverage
+2023-10-08,53,CMG,Chipotle,Food & Beverage
+2023-10-15,56,CMG,Chipotle,Food & Beverage
+2023-10-22,53,CMG,Chipotle,Food & Beverage
+2023-10-29,83,CMG,Chipotle,Food & Beverage
+2023-11-05,54,CMG,Chipotle,Food & Beverage
+2023-11-12,53,CMG,Chipotle,Food & Beverage
+2023-11-19,48,CMG,Chipotle,Food & Beverage
+2023-11-26,50,CMG,Chipotle,Food & Beverage
+2023-12-03,55,CMG,Chipotle,Food & Beverage
+2023-12-10,54,CMG,Chipotle,Food & Beverage
+2023-12-17,57,CMG,Chipotle,Food & Beverage
+2023-12-24,60,CMG,Chipotle,Food & Beverage
+2023-12-31,68,CMG,Chipotle,Food & Beverage
+2024-01-07,60,CMG,Chipotle,Food & Beverage
+2024-01-14,57,CMG,Chipotle,Food & Beverage
+2024-01-21,58,CMG,Chipotle,Food & Beverage
+2024-01-28,58,CMG,Chipotle,Food & Beverage
+2024-02-04,59,CMG,Chipotle,Food & Beverage
+2024-02-11,54,CMG,Chipotle,Food & Beverage
+2024-02-18,61,CMG,Chipotle,Food & Beverage
+2024-02-25,62,CMG,Chipotle,Food & Beverage
+2024-03-03,61,CMG,Chipotle,Food & Beverage
+2024-03-10,62,CMG,Chipotle,Food & Beverage
+2024-03-17,74,CMG,Chipotle,Food & Beverage
+2024-03-24,69,CMG,Chipotle,Food & Beverage
+2024-03-31,80,CMG,Chipotle,Food & Beverage
+2024-04-07,69,CMG,Chipotle,Food & Beverage
+2024-04-14,68,CMG,Chipotle,Food & Beverage
+2024-04-21,78,CMG,Chipotle,Food & Beverage
+2024-04-28,71,CMG,Chipotle,Food & Beverage
+2024-05-05,76,CMG,Chipotle,Food & Beverage
+2024-05-12,65,CMG,Chipotle,Food & Beverage
+2024-05-19,67,CMG,Chipotle,Food & Beverage
+2024-05-26,71,CMG,Chipotle,Food & Beverage
+2024-06-02,77,CMG,Chipotle,Food & Beverage
+2024-06-09,70,CMG,Chipotle,Food & Beverage
+2024-06-16,67,CMG,Chipotle,Food & Beverage
+2024-06-23,68,CMG,Chipotle,Food & Beverage
+2024-06-30,68,CMG,Chipotle,Food & Beverage
+2024-07-07,62,CMG,Chipotle,Food & Beverage
+2024-07-14,63,CMG,Chipotle,Food & Beverage
+2024-07-21,64,CMG,Chipotle,Food & Beverage
+2024-07-28,66,CMG,Chipotle,Food & Beverage
+2024-08-04,59,CMG,Chipotle,Food & Beverage
+2024-08-11,68,CMG,Chipotle,Food & Beverage
+2024-08-18,80,CMG,Chipotle,Food & Beverage
+2024-08-25,60,CMG,Chipotle,Food & Beverage
+2024-09-01,60,CMG,Chipotle,Food & Beverage
+2024-09-08,62,CMG,Chipotle,Food & Beverage
+2024-09-15,61,CMG,Chipotle,Food & Beverage
+2024-09-22,62,CMG,Chipotle,Food & Beverage
+2024-09-29,59,CMG,Chipotle,Food & Beverage
+2024-10-06,57,CMG,Chipotle,Food & Beverage
+2024-10-13,57,CMG,Chipotle,Food & Beverage
+2024-10-20,60,CMG,Chipotle,Food & Beverage
+2024-10-27,75,CMG,Chipotle,Food & Beverage
+2024-11-03,52,CMG,Chipotle,Food & Beverage
+2024-11-10,56,CMG,Chipotle,Food & Beverage
+2024-11-17,55,CMG,Chipotle,Food & Beverage
+2024-11-24,49,CMG,Chipotle,Food & Beverage
+2024-12-01,54,CMG,Chipotle,Food & Beverage
+2024-12-08,60,CMG,Chipotle,Food & Beverage
+2024-12-15,56,CMG,Chipotle,Food & Beverage
+2024-12-22,60,CMG,Chipotle,Food & Beverage
+2024-12-29,68,CMG,Chipotle,Food & Beverage
+2025-01-05,61,CMG,Chipotle,Food & Beverage
+2025-01-12,61,CMG,Chipotle,Food & Beverage
+2025-01-19,55,CMG,Chipotle,Food & Beverage
+2025-01-26,57,CMG,Chipotle,Food & Beverage
+2025-02-02,58,CMG,Chipotle,Food & Beverage
+2025-02-09,53,CMG,Chipotle,Food & Beverage
+2025-02-16,55,CMG,Chipotle,Food & Beverage
+2025-02-23,58,CMG,Chipotle,Food & Beverage
+2025-03-02,63,CMG,Chipotle,Food & Beverage
+2025-03-09,61,CMG,Chipotle,Food & Beverage
+2025-03-16,66,CMG,Chipotle,Food & Beverage
+2025-03-23,95,CMG,Chipotle,Food & Beverage
+2025-03-30,84,CMG,Chipotle,Food & Beverage
+2025-04-06,64,CMG,Chipotle,Food & Beverage
+2025-04-13,61,CMG,Chipotle,Food & Beverage
+2025-04-20,66,CMG,Chipotle,Food & Beverage
+2025-04-27,61,CMG,Chipotle,Food & Beverage
+2025-05-04,67,CMG,Chipotle,Food & Beverage
+2025-05-11,58,CMG,Chipotle,Food & Beverage
+2025-05-18,59,CMG,Chipotle,Food & Beverage
+2025-05-25,64,CMG,Chipotle,Food & Beverage
+2025-06-01,59,CMG,Chipotle,Food & Beverage
+2025-06-08,78,CMG,Chipotle,Food & Beverage
+2025-06-15,61,CMG,Chipotle,Food & Beverage
+2025-06-22,60,CMG,Chipotle,Food & Beverage
+2025-06-29,62,CMG,Chipotle,Food & Beverage
+2025-07-06,58,CMG,Chipotle,Food & Beverage
+2025-07-13,67,CMG,Chipotle,Food & Beverage
+2025-07-20,64,CMG,Chipotle,Food & Beverage
+2025-07-27,65,CMG,Chipotle,Food & Beverage
+2025-08-03,61,CMG,Chipotle,Food & Beverage
+2025-08-10,74,CMG,Chipotle,Food & Beverage
+2025-08-17,68,CMG,Chipotle,Food & Beverage
+2025-08-24,59,CMG,Chipotle,Food & Beverage
+2025-08-31,62,CMG,Chipotle,Food & Beverage
+2025-09-07,55,CMG,Chipotle,Food & Beverage
+2025-09-14,62,CMG,Chipotle,Food & Beverage
+2025-09-21,59,CMG,Chipotle,Food & Beverage
+2025-09-28,56,CMG,Chipotle,Food & Beverage
+2025-10-05,59,CMG,Chipotle,Food & Beverage
+2025-10-12,56,CMG,Chipotle,Food & Beverage
+2025-10-19,56,CMG,Chipotle,Food & Beverage
+2025-10-26,66,CMG,Chipotle,Food & Beverage
+2025-11-02,58,CMG,Chipotle,Food & Beverage
+2025-11-09,57,CMG,Chipotle,Food & Beverage
+2025-11-16,54,CMG,Chipotle,Food & Beverage
+2025-11-23,68,CMG,Chipotle,Food & Beverage
+2025-11-30,58,CMG,Chipotle,Food & Beverage
+2025-12-07,65,CMG,Chipotle,Food & Beverage
+2025-12-14,65,CMG,Chipotle,Food & Beverage
+2025-12-21,65,CMG,Chipotle,Food & Beverage
+2025-12-28,73,CMG,Chipotle,Food & Beverage
+2026-01-04,62,CMG,Chipotle,Food & Beverage
+2026-01-11,65,CMG,Chipotle,Food & Beverage
+2026-01-18,59,CMG,Chipotle,Food & Beverage
+2026-01-25,59,CMG,Chipotle,Food & Beverage
+2026-02-01,62,CMG,Chipotle,Food & Beverage
+2026-02-08,66,CMG,Chipotle,Food & Beverage
+2026-02-15,64,CMG,Chipotle,Food & Beverage
+2026-02-22,67,CMG,Chipotle,Food & Beverage
+2026-03-01,66,CMG,Chipotle,Food & Beverage
+2026-03-08,98,CMG,Chipotle,Food & Beverage
+2026-03-15,68,CMG,Chipotle,Food & Beverage
+2026-03-22,65,CMG,Chipotle,Food & Beverage
+2026-03-29,82,CMG,Chipotle,Food & Beverage
+2026-04-05,75,CMG,Chipotle,Food & Beverage
+2026-04-12,68,CMG,Chipotle,Food & Beverage
+2026-04-19,80,CMG,Chipotle,Food & Beverage
+2026-04-26,72,CMG,Chipotle,Food & Beverage
+2026-05-03,79,CMG,Chipotle,Food & Beverage
+2026-05-10,64,CMG,Chipotle,Food & Beverage
+2026-05-17,70,CMG,Chipotle,Food & Beverage
+2026-05-24,69,CMG,Chipotle,Food & Beverage
+2026-05-31,66,CMG,Chipotle,Food & Beverage
+2026-06-07,87,CMG,Chipotle,Food & Beverage
+2026-06-14,67,CMG,Chipotle,Food & Beverage
+2026-06-21,66,CMG,Chipotle,Food & Beverage
+2026-06-28,68,CMG,Chipotle,Food & Beverage
+2026-07-05,67,CMG,Chipotle,Food & Beverage
+2026-07-12,68,CMG,Chipotle,Food & Beverage
+2026-07-19,68,CMG,Chipotle,Food & Beverage
+2026-07-26,68,CMG,Chipotle,Food & Beverage
+2026-08-02,70,CMG,Chipotle,Food & Beverage
+2026-08-09,69,CMG,Chipotle,Food & Beverage
+2026-08-16,100,CMG,Chipotle,Food & Beverage
+2026-08-23,72,CMG,Chipotle,Food & Beverage
+2026-08-30,76,CMG,Chipotle,Food & Beverage
+2026-09-06,68,CMG,Chipotle,Food & Beverage
+2026-09-13,62,CMG,Chipotle,Food & Beverage
+2026-09-20,63,CMG,Chipotle,Food & Beverage
+2026-09-27,62,CMG,Chipotle,Food & Beverage
+2026-10-04,58,CMG,Chipotle,Food & Beverage
+2026-10-11,60,CMG,Chipotle,Food & Beverage
+2026-10-18,57,CMG,Chipotle,Food & Beverage
+2026-10-25,63,CMG,Chipotle,Food & Beverage
+2022-01-02,44,CROX,Crocs,Fashion
+2022-01-09,38,CROX,Crocs,Fashion
+2022-01-16,33,CROX,Crocs,Fashion
+2022-01-23,33,CROX,Crocs,Fashion
+2022-01-30,36,CROX,Crocs,Fashion
+2022-02-06,36,CROX,Crocs,Fashion
+2022-02-13,50,CROX,Crocs,Fashion
+2022-02-20,42,CROX,Crocs,Fashion
+2022-02-27,43,CROX,Crocs,Fashion
+2022-03-06,45,CROX,Crocs,Fashion
+2022-03-13,51,CROX,Crocs,Fashion
+2022-03-20,55,CROX,Crocs,Fashion
+2022-03-27,52,CROX,Crocs,Fashion
+2022-04-03,54,CROX,Crocs,Fashion
+2022-04-10,56,CROX,Crocs,Fashion
+2022-04-17,51,CROX,Crocs,Fashion
+2022-04-24,62,CROX,Crocs,Fashion
+2022-05-01,85,CROX,Crocs,Fashion
+2022-05-08,67,CROX,Crocs,Fashion
+2022-05-15,66,CROX,Crocs,Fashion
+2022-05-22,72,CROX,Crocs,Fashion
+2022-05-29,75,CROX,Crocs,Fashion
+2022-06-05,70,CROX,Crocs,Fashion
+2022-06-12,80,CROX,Crocs,Fashion
+2022-06-19,90,CROX,Crocs,Fashion
+2022-06-26,73,CROX,Crocs,Fashion
+2022-07-03,72,CROX,Crocs,Fashion
+2022-07-10,74,CROX,Crocs,Fashion
+2022-07-17,68,CROX,Crocs,Fashion
+2022-07-24,67,CROX,Crocs,Fashion
+2022-07-31,66,CROX,Crocs,Fashion
+2022-08-07,66,CROX,Crocs,Fashion
+2022-08-14,62,CROX,Crocs,Fashion
+2022-08-21,58,CROX,Crocs,Fashion
+2022-08-28,57,CROX,Crocs,Fashion
+2022-09-04,71,CROX,Crocs,Fashion
+2022-09-11,61,CROX,Crocs,Fashion
+2022-09-18,58,CROX,Crocs,Fashion
+2022-09-25,60,CROX,Crocs,Fashion
+2022-10-02,74,CROX,Crocs,Fashion
+2022-10-09,57,CROX,Crocs,Fashion
+2022-10-16,52,CROX,Crocs,Fashion
+2022-10-23,45,CROX,Crocs,Fashion
+2022-10-30,53,CROX,Crocs,Fashion
+2022-11-06,62,CROX,Crocs,Fashion
+2022-11-13,62,CROX,Crocs,Fashion
+2022-11-20,90,CROX,Crocs,Fashion
+2022-11-27,77,CROX,Crocs,Fashion
+2022-12-04,79,CROX,Crocs,Fashion
+2022-12-11,77,CROX,Crocs,Fashion
+2022-12-18,73,CROX,Crocs,Fashion
+2022-12-25,68,CROX,Crocs,Fashion
+2023-01-01,48,CROX,Crocs,Fashion
+2023-01-08,43,CROX,Crocs,Fashion
+2023-01-15,41,CROX,Crocs,Fashion
+2023-01-22,38,CROX,Crocs,Fashion
+2023-01-29,41,CROX,Crocs,Fashion
+2023-02-05,40,CROX,Crocs,Fashion
+2023-02-12,43,CROX,Crocs,Fashion
+2023-02-19,48,CROX,Crocs,Fashion
+2023-02-26,59,CROX,Crocs,Fashion
+2023-03-05,55,CROX,Crocs,Fashion
+2023-03-12,48,CROX,Crocs,Fashion
+2023-03-19,50,CROX,Crocs,Fashion
+2023-03-26,52,CROX,Crocs,Fashion
+2023-04-02,55,CROX,Crocs,Fashion
+2023-04-09,58,CROX,Crocs,Fashion
+2023-04-16,54,CROX,Crocs,Fashion
+2023-04-23,53,CROX,Crocs,Fashion
+2023-04-30,59,CROX,Crocs,Fashion
+2023-05-07,61,CROX,Crocs,Fashion
+2023-05-14,67,CROX,Crocs,Fashion
+2023-05-21,67,CROX,Crocs,Fashion
+2023-05-28,70,CROX,Crocs,Fashion
+2023-06-04,66,CROX,Crocs,Fashion
+2023-06-11,71,CROX,Crocs,Fashion
+2023-06-18,73,CROX,Crocs,Fashion
+2023-06-25,73,CROX,Crocs,Fashion
+2023-07-02,75,CROX,Crocs,Fashion
+2023-07-09,81,CROX,Crocs,Fashion
+2023-07-16,73,CROX,Crocs,Fashion
+2023-07-23,78,CROX,Crocs,Fashion
+2023-07-30,70,CROX,Crocs,Fashion
+2023-08-06,70,CROX,Crocs,Fashion
+2023-08-13,71,CROX,Crocs,Fashion
+2023-08-20,63,CROX,Crocs,Fashion
+2023-08-27,61,CROX,Crocs,Fashion
+2023-09-03,63,CROX,Crocs,Fashion
+2023-09-10,69,CROX,Crocs,Fashion
+2023-09-17,59,CROX,Crocs,Fashion
+2023-09-24,59,CROX,Crocs,Fashion
+2023-10-01,62,CROX,Crocs,Fashion
+2023-10-08,58,CROX,Crocs,Fashion
+2023-10-15,76,CROX,Crocs,Fashion
+2023-10-22,60,CROX,Crocs,Fashion
+2023-10-29,56,CROX,Crocs,Fashion
+2023-11-05,61,CROX,Crocs,Fashion
+2023-11-12,75,CROX,Crocs,Fashion
+2023-11-19,100,CROX,Crocs,Fashion
+2023-11-26,84,CROX,Crocs,Fashion
+2023-12-03,76,CROX,Crocs,Fashion
+2023-12-10,77,CROX,Crocs,Fashion
+2023-12-17,75,CROX,Crocs,Fashion
+2023-12-24,67,CROX,Crocs,Fashion
+2023-12-31,42,CROX,Crocs,Fashion
+2024-01-07,41,CROX,Crocs,Fashion
+2024-01-14,38,CROX,Crocs,Fashion
+2024-01-21,39,CROX,Crocs,Fashion
+2024-01-28,42,CROX,Crocs,Fashion
+2024-02-04,41,CROX,Crocs,Fashion
+2024-02-11,41,CROX,Crocs,Fashion
+2024-02-18,54,CROX,Crocs,Fashion
+2024-02-25,54,CROX,Crocs,Fashion
+2024-03-03,50,CROX,Crocs,Fashion
+2024-03-10,57,CROX,Crocs,Fashion
+2024-03-17,54,CROX,Crocs,Fashion
+2024-03-24,55,CROX,Crocs,Fashion
+2024-03-31,49,CROX,Crocs,Fashion
+2024-04-07,56,CROX,Crocs,Fashion
+2024-04-14,58,CROX,Crocs,Fashion
+2024-04-21,58,CROX,Crocs,Fashion
+2024-04-28,57,CROX,Crocs,Fashion
+2024-05-05,57,CROX,Crocs,Fashion
+2024-05-12,56,CROX,Crocs,Fashion
+2024-05-19,73,CROX,Crocs,Fashion
+2024-05-26,69,CROX,Crocs,Fashion
+2024-06-02,71,CROX,Crocs,Fashion
+2024-06-09,71,CROX,Crocs,Fashion
+2024-06-16,69,CROX,Crocs,Fashion
+2024-06-23,67,CROX,Crocs,Fashion
+2024-06-30,67,CROX,Crocs,Fashion
+2024-07-07,65,CROX,Crocs,Fashion
+2024-07-14,64,CROX,Crocs,Fashion
+2024-07-21,60,CROX,Crocs,Fashion
+2024-07-28,70,CROX,Crocs,Fashion
+2024-08-04,64,CROX,Crocs,Fashion
+2024-08-11,67,CROX,Crocs,Fashion
+2024-08-18,60,CROX,Crocs,Fashion
+2024-08-25,54,CROX,Crocs,Fashion
+2024-09-01,52,CROX,Crocs,Fashion
+2024-09-08,54,CROX,Crocs,Fashion
+2024-09-15,75,CROX,Crocs,Fashion
+2024-09-22,63,CROX,Crocs,Fashion
+2024-09-29,58,CROX,Crocs,Fashion
+2024-10-06,54,CROX,Crocs,Fashion
+2024-10-13,53,CROX,Crocs,Fashion
+2024-10-20,55,CROX,Crocs,Fashion
+2024-10-27,46,CROX,Crocs,Fashion
+2024-11-03,44,CROX,Crocs,Fashion
+2024-11-10,52,CROX,Crocs,Fashion
+2024-11-17,62,CROX,Crocs,Fashion
+2024-11-24,87,CROX,Crocs,Fashion
+2024-12-01,71,CROX,Crocs,Fashion
+2024-12-08,65,CROX,Crocs,Fashion
+2024-12-15,63,CROX,Crocs,Fashion
+2024-12-22,54,CROX,Crocs,Fashion
+2024-12-29,38,CROX,Crocs,Fashion
+2025-01-05,33,CROX,Crocs,Fashion
+2025-01-12,28,CROX,Crocs,Fashion
+2025-01-19,27,CROX,Crocs,Fashion
+2025-01-26,27,CROX,Crocs,Fashion
+2025-02-02,30,CROX,Crocs,Fashion
+2025-02-09,29,CROX,Crocs,Fashion
+2025-02-16,34,CROX,Crocs,Fashion
+2025-02-23,40,CROX,Crocs,Fashion
+2025-03-02,50,CROX,Crocs,Fashion
+2025-03-09,72,CROX,Crocs,Fashion
+2025-03-16,52,CROX,Crocs,Fashion
+2025-03-23,55,CROX,Crocs,Fashion
+2025-03-30,48,CROX,Crocs,Fashion
+2025-04-06,44,CROX,Crocs,Fashion
+2025-04-13,51,CROX,Crocs,Fashion
+2025-04-20,49,CROX,Crocs,Fashion
+2025-04-27,44,CROX,Crocs,Fashion
+2025-05-04,51,CROX,Crocs,Fashion
+2025-05-11,49,CROX,Crocs,Fashion
+2025-05-18,53,CROX,Crocs,Fashion
+2025-05-25,55,CROX,Crocs,Fashion
+2025-06-01,53,CROX,Crocs,Fashion
+2025-06-08,57,CROX,Crocs,Fashion
+2025-06-15,58,CROX,Crocs,Fashion
+2025-06-22,55,CROX,Crocs,Fashion
+2025-06-29,57,CROX,Crocs,Fashion
+2025-07-06,55,CROX,Crocs,Fashion
+2025-07-13,54,CROX,Crocs,Fashion
+2025-07-20,56,CROX,Crocs,Fashion
+2025-07-27,65,CROX,Crocs,Fashion
+2025-08-03,62,CROX,Crocs,Fashion
+2025-08-10,54,CROX,Crocs,Fashion
+2025-08-17,53,CROX,Crocs,Fashion
+2025-08-24,49,CROX,Crocs,Fashion
+2025-08-31,46,CROX,Crocs,Fashion
+2025-09-07,38,CROX,Crocs,Fashion
+2025-09-14,38,CROX,Crocs,Fashion
+2025-09-21,40,CROX,Crocs,Fashion
+2025-09-28,42,CROX,Crocs,Fashion
+2025-10-05,38,CROX,Crocs,Fashion
+2025-10-12,39,CROX,Crocs,Fashion
+2025-10-19,39,CROX,Crocs,Fashion
+2025-10-26,33,CROX,Crocs,Fashion
+2025-11-02,36,CROX,Crocs,Fashion
+2025-11-09,41,CROX,Crocs,Fashion
+2025-11-16,54,CROX,Crocs,Fashion
+2025-11-23,70,CROX,Crocs,Fashion
+2025-11-30,64,CROX,Crocs,Fashion
+2025-12-07,57,CROX,Crocs,Fashion
+2025-12-14,57,CROX,Crocs,Fashion
+2025-12-21,56,CROX,Crocs,Fashion
+2025-12-28,38,CROX,Crocs,Fashion
+2026-01-04,31,CROX,Crocs,Fashion
+2026-01-11,28,CROX,Crocs,Fashion
+2026-01-18,32,CROX,Crocs,Fashion
+2026-01-25,28,CROX,Crocs,Fashion
+2026-02-01,28,CROX,Crocs,Fashion
+2026-02-08,29,CROX,Crocs,Fashion
+2026-02-15,32,CROX,Crocs,Fashion
+2026-02-22,35,CROX,Crocs,Fashion
+2026-03-01,43,CROX,Crocs,Fashion
+2026-03-08,53,CROX,Crocs,Fashion
+2026-03-15,52,CROX,Crocs,Fashion
+2026-03-22,55,CROX,Crocs,Fashion
+2026-03-29,62,CROX,Crocs,Fashion
+2026-04-05,59,CROX,Crocs,Fashion
+2026-04-12,64,CROX,Crocs,Fashion
+2026-04-19,55,CROX,Crocs,Fashion
+2026-04-26,53,CROX,Crocs,Fashion
+2026-05-03,54,CROX,Crocs,Fashion
+2026-05-10,64,CROX,Crocs,Fashion
+2026-05-17,64,CROX,Crocs,Fashion
+2026-05-24,61,CROX,Crocs,Fashion
+2026-05-31,58,CROX,Crocs,Fashion
+2026-06-07,60,CROX,Crocs,Fashion
+2026-06-14,65,CROX,Crocs,Fashion
+2026-06-21,63,CROX,Crocs,Fashion
+2026-06-28,55,CROX,Crocs,Fashion
+2026-07-05,51,CROX,Crocs,Fashion
+2026-07-12,54,CROX,Crocs,Fashion
+2026-07-19,57,CROX,Crocs,Fashion
+2026-07-26,57,CROX,Crocs,Fashion
+2026-08-02,56,CROX,Crocs,Fashion
+2026-08-09,60,CROX,Crocs,Fashion
+2026-08-16,56,CROX,Crocs,Fashion
+2026-08-23,49,CROX,Crocs,Fashion
+2026-08-30,44,CROX,Crocs,Fashion
+2026-09-06,45,CROX,Crocs,Fashion
+2026-09-13,41,CROX,Crocs,Fashion
+2026-09-20,42,CROX,Crocs,Fashion
+2026-09-27,38,CROX,Crocs,Fashion
+2026-10-04,35,CROX,Crocs,Fashion
+2026-10-11,34,CROX,Crocs,Fashion
+2026-10-18,34,CROX,Crocs,Fashion
+2026-10-25,32,CROX,Crocs,Fashion
+2022-01-02,27,DUOL,Duolingo,Digital Services
+2022-01-09,27,DUOL,Duolingo,Digital Services
+2022-01-16,25,DUOL,Duolingo,Digital Services
+2022-01-23,27,DUOL,Duolingo,Digital Services
+2022-01-30,27,DUOL,Duolingo,Digital Services
+2022-02-06,29,DUOL,Duolingo,Digital Services
+2022-02-13,27,DUOL,Duolingo,Digital Services
+2022-02-20,28,DUOL,Duolingo,Digital Services
+2022-02-27,29,DUOL,Duolingo,Digital Services
+2022-03-06,29,DUOL,Duolingo,Digital Services
+2022-03-13,29,DUOL,Duolingo,Digital Services
+2022-03-20,31,DUOL,Duolingo,Digital Services
+2022-03-27,37,DUOL,Duolingo,Digital Services
+2022-04-03,40,DUOL,Duolingo,Digital Services
+2022-04-10,36,DUOL,Duolingo,Digital Services
+2022-04-17,38,DUOL,Duolingo,Digital Services
+2022-04-24,41,DUOL,Duolingo,Digital Services
+2022-05-01,35,DUOL,Duolingo,Digital Services
+2022-05-08,38,DUOL,Duolingo,Digital Services
+2022-05-15,37,DUOL,Duolingo,Digital Services
+2022-05-22,34,DUOL,Duolingo,Digital Services
+2022-05-29,32,DUOL,Duolingo,Digital Services
+2022-06-05,32,DUOL,Duolingo,Digital Services
+2022-06-12,30,DUOL,Duolingo,Digital Services
+2022-06-19,30,DUOL,Duolingo,Digital Services
+2022-06-26,29,DUOL,Duolingo,Digital Services
+2022-07-03,29,DUOL,Duolingo,Digital Services
+2022-07-10,29,DUOL,Duolingo,Digital Services
+2022-07-17,28,DUOL,Duolingo,Digital Services
+2022-07-24,28,DUOL,Duolingo,Digital Services
+2022-07-31,29,DUOL,Duolingo,Digital Services
+2022-08-07,32,DUOL,Duolingo,Digital Services
+2022-08-14,38,DUOL,Duolingo,Digital Services
+2022-08-21,44,DUOL,Duolingo,Digital Services
+2022-08-28,46,DUOL,Duolingo,Digital Services
+2022-09-04,43,DUOL,Duolingo,Digital Services
+2022-09-11,47,DUOL,Duolingo,Digital Services
+2022-09-18,46,DUOL,Duolingo,Digital Services
+2022-09-25,44,DUOL,Duolingo,Digital Services
+2022-10-02,42,DUOL,Duolingo,Digital Services
+2022-10-09,41,DUOL,Duolingo,Digital Services
+2022-10-16,41,DUOL,Duolingo,Digital Services
+2022-10-23,41,DUOL,Duolingo,Digital Services
+2022-10-30,44,DUOL,Duolingo,Digital Services
+2022-11-06,42,DUOL,Duolingo,Digital Services
+2022-11-13,45,DUOL,Duolingo,Digital Services
+2022-11-20,34,DUOL,Duolingo,Digital Services
+2022-11-27,45,DUOL,Duolingo,Digital Services
+2022-12-04,49,DUOL,Duolingo,Digital Services
+2022-12-11,46,DUOL,Duolingo,Digital Services
+2022-12-18,37,DUOL,Duolingo,Digital Services
+2022-12-25,37,DUOL,Duolingo,Digital Services
+2023-01-01,45,DUOL,Duolingo,Digital Services
+2023-01-08,54,DUOL,Duolingo,Digital Services
+2023-01-15,51,DUOL,Duolingo,Digital Services
+2023-01-22,53,DUOL,Duolingo,Digital Services
+2023-01-29,52,DUOL,Duolingo,Digital Services
+2023-02-05,53,DUOL,Duolingo,Digital Services
+2023-02-12,47,DUOL,Duolingo,Digital Services
+2023-02-19,45,DUOL,Duolingo,Digital Services
+2023-02-26,50,DUOL,Duolingo,Digital Services
+2023-03-05,47,DUOL,Duolingo,Digital Services
+2023-03-12,46,DUOL,Duolingo,Digital Services
+2023-03-19,48,DUOL,Duolingo,Digital Services
+2023-03-26,47,DUOL,Duolingo,Digital Services
+2023-04-02,40,DUOL,Duolingo,Digital Services
+2023-04-09,42,DUOL,Duolingo,Digital Services
+2023-04-16,45,DUOL,Duolingo,Digital Services
+2023-04-23,44,DUOL,Duolingo,Digital Services
+2023-04-30,41,DUOL,Duolingo,Digital Services
+2023-05-07,44,DUOL,Duolingo,Digital Services
+2023-05-14,45,DUOL,Duolingo,Digital Services
+2023-05-21,42,DUOL,Duolingo,Digital Services
+2023-05-28,39,DUOL,Duolingo,Digital Services
+2023-06-04,39,DUOL,Duolingo,Digital Services
+2023-06-11,39,DUOL,Duolingo,Digital Services
+2023-06-18,36,DUOL,Duolingo,Digital Services
+2023-06-25,36,DUOL,Duolingo,Digital Services
+2023-07-02,37,DUOL,Duolingo,Digital Services
+2023-07-09,36,DUOL,Duolingo,Digital Services
+2023-07-16,35,DUOL,Duolingo,Digital Services
+2023-07-23,34,DUOL,Duolingo,Digital Services
+2023-07-30,36,DUOL,Duolingo,Digital Services
+2023-08-06,41,DUOL,Duolingo,Digital Services
+2023-08-13,43,DUOL,Duolingo,Digital Services
+2023-08-20,49,DUOL,Duolingo,Digital Services
+2023-08-27,50,DUOL,Duolingo,Digital Services
+2023-09-03,51,DUOL,Duolingo,Digital Services
+2023-09-10,55,DUOL,Duolingo,Digital Services
+2023-09-17,53,DUOL,Duolingo,Digital Services
+2023-09-24,52,DUOL,Duolingo,Digital Services
+2023-10-01,48,DUOL,Duolingo,Digital Services
+2023-10-08,47,DUOL,Duolingo,Digital Services
+2023-10-15,54,DUOL,Duolingo,Digital Services
+2023-10-22,52,DUOL,Duolingo,Digital Services
+2023-10-29,44,DUOL,Duolingo,Digital Services
+2023-11-05,49,DUOL,Duolingo,Digital Services
+2023-11-12,50,DUOL,Duolingo,Digital Services
+2023-11-19,37,DUOL,Duolingo,Digital Services
+2023-11-26,47,DUOL,Duolingo,Digital Services
+2023-12-03,52,DUOL,Duolingo,Digital Services
+2023-12-10,47,DUOL,Duolingo,Digital Services
+2023-12-17,39,DUOL,Duolingo,Digital Services
+2023-12-24,33,DUOL,Duolingo,Digital Services
+2023-12-31,44,DUOL,Duolingo,Digital Services
+2024-01-07,50,DUOL,Duolingo,Digital Services
+2024-01-14,43,DUOL,Duolingo,Digital Services
+2024-01-21,49,DUOL,Duolingo,Digital Services
+2024-01-28,50,DUOL,Duolingo,Digital Services
+2024-02-04,45,DUOL,Duolingo,Digital Services
+2024-02-11,50,DUOL,Duolingo,Digital Services
+2024-02-18,44,DUOL,Duolingo,Digital Services
+2024-02-25,49,DUOL,Duolingo,Digital Services
+2024-03-03,47,DUOL,Duolingo,Digital Services
+2024-03-10,46,DUOL,Duolingo,Digital Services
+2024-03-17,47,DUOL,Duolingo,Digital Services
+2024-03-24,41,DUOL,Duolingo,Digital Services
+2024-03-31,55,DUOL,Duolingo,Digital Services
+2024-04-07,55,DUOL,Duolingo,Digital Services
+2024-04-14,51,DUOL,Duolingo,Digital Services
+2024-04-21,48,DUOL,Duolingo,Digital Services
+2024-04-28,45,DUOL,Duolingo,Digital Services
+2024-05-05,46,DUOL,Duolingo,Digital Services
+2024-05-12,44,DUOL,Duolingo,Digital Services
+2024-05-19,39,DUOL,Duolingo,Digital Services
+2024-05-26,37,DUOL,Duolingo,Digital Services
+2024-06-02,36,DUOL,Duolingo,Digital Services
+2024-06-09,33,DUOL,Duolingo,Digital Services
+2024-06-16,31,DUOL,Duolingo,Digital Services
+2024-06-23,30,DUOL,Duolingo,Digital Services
+2024-06-30,30,DUOL,Duolingo,Digital Services
+2024-07-07,35,DUOL,Duolingo,Digital Services
+2024-07-14,30,DUOL,Duolingo,Digital Services
+2024-07-21,29,DUOL,Duolingo,Digital Services
+2024-07-28,30,DUOL,Duolingo,Digital Services
+2024-08-04,31,DUOL,Duolingo,Digital Services
+2024-08-11,41,DUOL,Duolingo,Digital Services
+2024-08-18,47,DUOL,Duolingo,Digital Services
+2024-08-25,61,DUOL,Duolingo,Digital Services
+2024-09-01,59,DUOL,Duolingo,Digital Services
+2024-09-08,57,DUOL,Duolingo,Digital Services
+2024-09-15,51,DUOL,Duolingo,Digital Services
+2024-09-22,54,DUOL,Duolingo,Digital Services
+2024-09-29,50,DUOL,Duolingo,Digital Services
+2024-10-06,45,DUOL,Duolingo,Digital Services
+2024-10-13,43,DUOL,Duolingo,Digital Services
+2024-10-20,45,DUOL,Duolingo,Digital Services
+2024-10-27,44,DUOL,Duolingo,Digital Services
+2024-11-03,41,DUOL,Duolingo,Digital Services
+2024-11-10,47,DUOL,Duolingo,Digital Services
+2024-11-17,48,DUOL,Duolingo,Digital Services
+2024-11-24,38,DUOL,Duolingo,Digital Services
+2024-12-01,52,DUOL,Duolingo,Digital Services
+2024-12-08,51,DUOL,Duolingo,Digital Services
+2024-12-15,45,DUOL,Duolingo,Digital Services
+2024-12-22,35,DUOL,Duolingo,Digital Services
+2024-12-29,39,DUOL,Duolingo,Digital Services
+2025-01-05,48,DUOL,Duolingo,Digital Services
+2025-01-12,52,DUOL,Duolingo,Digital Services
+2025-01-19,46,DUOL,Duolingo,Digital Services
+2025-01-26,51,DUOL,Duolingo,Digital Services
+2025-02-02,47,DUOL,Duolingo,Digital Services
+2025-02-09,100,DUOL,Duolingo,Digital Services
+2025-02-16,71,DUOL,Duolingo,Digital Services
+2025-02-23,67,DUOL,Duolingo,Digital Services
+2025-03-02,53,DUOL,Duolingo,Digital Services
+2025-03-09,50,DUOL,Duolingo,Digital Services
+2025-03-16,46,DUOL,Duolingo,Digital Services
+2025-03-23,47,DUOL,Duolingo,Digital Services
+2025-03-30,48,DUOL,Duolingo,Digital Services
+2025-04-06,47,DUOL,Duolingo,Digital Services
+2025-04-13,43,DUOL,Duolingo,Digital Services
+2025-04-20,43,DUOL,Duolingo,Digital Services
+2025-04-27,51,DUOL,Duolingo,Digital Services
+2025-05-04,50,DUOL,Duolingo,Digital Services
+2025-05-11,49,DUOL,Duolingo,Digital Services
+2025-05-18,46,DUOL,Duolingo,Digital Services
+2025-05-25,41,DUOL,Duolingo,Digital Services
+2025-06-01,34,DUOL,Duolingo,Digital Services
+2025-06-08,31,DUOL,Duolingo,Digital Services
+2025-06-15,34,DUOL,Duolingo,Digital Services
+2025-06-22,30,DUOL,Duolingo,Digital Services
+2025-06-29,28,DUOL,Duolingo,Digital Services
+2025-07-06,29,DUOL,Duolingo,Digital Services
+2025-07-13,34,DUOL,Duolingo,Digital Services
+2025-07-20,38,DUOL,Duolingo,Digital Services
+2025-07-27,45,DUOL,Duolingo,Digital Services
+2025-08-03,39,DUOL,Duolingo,Digital Services
+2025-08-10,39,DUOL,Duolingo,Digital Services
+2025-08-17,41,DUOL,Duolingo,Digital Services
+2025-08-24,43,DUOL,Duolingo,Digital Services
+2025-08-31,41,DUOL,Duolingo,Digital Services
+2025-09-07,49,DUOL,Duolingo,Digital Services
+2025-09-14,49,DUOL,Duolingo,Digital Services
+2025-09-21,48,DUOL,Duolingo,Digital Services
+2025-09-28,45,DUOL,Duolingo,Digital Services
+2025-10-05,44,DUOL,Duolingo,Digital Services
+2025-10-12,42,DUOL,Duolingo,Digital Services
+2025-10-19,50,DUOL,Duolingo,Digital Services
+2025-10-26,41,DUOL,Duolingo,Digital Services
+2025-11-02,48,DUOL,Duolingo,Digital Services
+2025-11-09,45,DUOL,Duolingo,Digital Services
+2025-11-16,45,DUOL,Duolingo,Digital Services
+2025-11-23,37,DUOL,Duolingo,Digital Services
+2025-11-30,44,DUOL,Duolingo,Digital Services
+2025-12-07,45,DUOL,Duolingo,Digital Services
+2025-12-14,38,DUOL,Duolingo,Digital Services
+2025-12-21,28,DUOL,Duolingo,Digital Services
+2025-12-28,34,DUOL,Duolingo,Digital Services
+2026-01-04,41,DUOL,Duolingo,Digital Services
+2026-01-11,44,DUOL,Duolingo,Digital Services
+2026-01-18,40,DUOL,Duolingo,Digital Services
+2026-01-25,43,DUOL,Duolingo,Digital Services
+2026-02-01,43,DUOL,Duolingo,Digital Services
+2026-02-08,45,DUOL,Duolingo,Digital Services
+2026-02-15,43,DUOL,Duolingo,Digital Services
+2026-02-22,48,DUOL,Duolingo,Digital Services
+2026-03-01,47,DUOL,Duolingo,Digital Services
+2026-03-08,61,DUOL,Duolingo,Digital Services
+2026-03-15,43,DUOL,Duolingo,Digital Services
+2026-03-22,40,DUOL,Duolingo,Digital Services
+2026-03-29,37,DUOL,Duolingo,Digital Services
+2026-04-05,39,DUOL,Duolingo,Digital Services
+2026-04-12,41,DUOL,Duolingo,Digital Services
+2026-04-19,40,DUOL,Duolingo,Digital Services
+2026-04-26,40,DUOL,Duolingo,Digital Services
+2026-05-03,40,DUOL,Duolingo,Digital Services
+2026-05-10,37,DUOL,Duolingo,Digital Services
+2026-05-17,38,DUOL,Duolingo,Digital Services
+2026-05-24,38,DUOL,Duolingo,Digital Services
+2026-05-31,40,DUOL,Duolingo,Digital Services
+2026-06-07,40,DUOL,Duolingo,Digital Services
+2026-06-14,36,DUOL,Duolingo,Digital Services
+2026-06-21,34,DUOL,Duolingo,Digital Services
+2026-06-28,33,DUOL,Duolingo,Digital Services
+2026-07-05,34,DUOL,Duolingo,Digital Services
+2026-07-12,31,DUOL,Duolingo,Digital Services
+2026-07-19,28,DUOL,Duolingo,Digital Services
+2026-07-26,28,DUOL,Duolingo,Digital Services
+2026-08-02,28,DUOL,Duolingo,Digital Services
+2026-08-09,32,DUOL,Duolingo,Digital Services
+2026-08-16,35,DUOL,Duolingo,Digital Services
+2026-08-23,41,DUOL,Duolingo,Digital Services
+2026-08-30,42,DUOL,Duolingo,Digital Services
+2026-09-06,40,DUOL,Duolingo,Digital Services
+2026-09-13,43,DUOL,Duolingo,Digital Services
+2026-09-20,44,DUOL,Duolingo,Digital Services
+2026-09-27,45,DUOL,Duolingo,Digital Services
+2026-10-04,45,DUOL,Duolingo,Digital Services
+2026-10-11,38,DUOL,Duolingo,Digital Services
+2026-10-18,44,DUOL,Duolingo,Digital Services
+2026-10-25,43,DUOL,Duolingo,Digital Services
+2022-01-02,34,ELF,e.l.f. Beauty,Beauty
+2022-01-09,28,ELF,e.l.f. Beauty,Beauty
+2022-01-16,32,ELF,e.l.f. Beauty,Beauty
+2022-01-23,29,ELF,e.l.f. Beauty,Beauty
+2022-01-30,35,ELF,e.l.f. Beauty,Beauty
+2022-02-06,28,ELF,e.l.f. Beauty,Beauty
+2022-02-13,21,ELF,e.l.f. Beauty,Beauty
+2022-02-20,24,ELF,e.l.f. Beauty,Beauty
+2022-02-27,26,ELF,e.l.f. Beauty,Beauty
+2022-03-06,21,ELF,e.l.f. Beauty,Beauty
+2022-03-13,25,ELF,e.l.f. Beauty,Beauty
+2022-03-20,24,ELF,e.l.f. Beauty,Beauty
+2022-03-27,42,ELF,e.l.f. Beauty,Beauty
+2022-04-03,34,ELF,e.l.f. Beauty,Beauty
+2022-04-10,30,ELF,e.l.f. Beauty,Beauty
+2022-04-17,26,ELF,e.l.f. Beauty,Beauty
+2022-04-24,24,ELF,e.l.f. Beauty,Beauty
+2022-05-01,22,ELF,e.l.f. Beauty,Beauty
+2022-05-08,22,ELF,e.l.f. Beauty,Beauty
+2022-05-15,23,ELF,e.l.f. Beauty,Beauty
+2022-05-22,21,ELF,e.l.f. Beauty,Beauty
+2022-05-29,23,ELF,e.l.f. Beauty,Beauty
+2022-06-05,24,ELF,e.l.f. Beauty,Beauty
+2022-06-12,25,ELF,e.l.f. Beauty,Beauty
+2022-06-19,19,ELF,e.l.f. Beauty,Beauty
+2022-06-26,19,ELF,e.l.f. Beauty,Beauty
+2022-07-03,23,ELF,e.l.f. Beauty,Beauty
+2022-07-10,41,ELF,e.l.f. Beauty,Beauty
+2022-07-17,49,ELF,e.l.f. Beauty,Beauty
+2022-07-24,45,ELF,e.l.f. Beauty,Beauty
+2022-07-31,36,ELF,e.l.f. Beauty,Beauty
+2022-08-07,34,ELF,e.l.f. Beauty,Beauty
+2022-08-14,33,ELF,e.l.f. Beauty,Beauty
+2022-08-21,29,ELF,e.l.f. Beauty,Beauty
+2022-08-28,30,ELF,e.l.f. Beauty,Beauty
+2022-09-04,36,ELF,e.l.f. Beauty,Beauty
+2022-09-11,31,ELF,e.l.f. Beauty,Beauty
+2022-09-18,26,ELF,e.l.f. Beauty,Beauty
+2022-09-25,23,ELF,e.l.f. Beauty,Beauty
+2022-10-02,24,ELF,e.l.f. Beauty,Beauty
+2022-10-09,25,ELF,e.l.f. Beauty,Beauty
+2022-10-16,24,ELF,e.l.f. Beauty,Beauty
+2022-10-23,23,ELF,e.l.f. Beauty,Beauty
+2022-10-30,25,ELF,e.l.f. Beauty,Beauty
+2022-11-06,32,ELF,e.l.f. Beauty,Beauty
+2022-11-13,30,ELF,e.l.f. Beauty,Beauty
+2022-11-20,46,ELF,e.l.f. Beauty,Beauty
+2022-11-27,44,ELF,e.l.f. Beauty,Beauty
+2022-12-04,37,ELF,e.l.f. Beauty,Beauty
+2022-12-11,36,ELF,e.l.f. Beauty,Beauty
+2022-12-18,38,ELF,e.l.f. Beauty,Beauty
+2022-12-25,47,ELF,e.l.f. Beauty,Beauty
+2023-01-01,42,ELF,e.l.f. Beauty,Beauty
+2023-01-08,38,ELF,e.l.f. Beauty,Beauty
+2023-01-15,41,ELF,e.l.f. Beauty,Beauty
+2023-01-22,41,ELF,e.l.f. Beauty,Beauty
+2023-01-29,37,ELF,e.l.f. Beauty,Beauty
+2023-02-05,38,ELF,e.l.f. Beauty,Beauty
+2023-02-12,37,ELF,e.l.f. Beauty,Beauty
+2023-02-19,35,ELF,e.l.f. Beauty,Beauty
+2023-02-26,34,ELF,e.l.f. Beauty,Beauty
+2023-03-05,35,ELF,e.l.f. Beauty,Beauty
+2023-03-12,32,ELF,e.l.f. Beauty,Beauty
+2023-03-19,36,ELF,e.l.f. Beauty,Beauty
+2023-03-26,40,ELF,e.l.f. Beauty,Beauty
+2023-04-02,79,ELF,e.l.f. Beauty,Beauty
+2023-04-09,65,ELF,e.l.f. Beauty,Beauty
+2023-04-16,49,ELF,e.l.f. Beauty,Beauty
+2023-04-23,47,ELF,e.l.f. Beauty,Beauty
+2023-04-30,42,ELF,e.l.f. Beauty,Beauty
+2023-05-07,33,ELF,e.l.f. Beauty,Beauty
+2023-05-14,36,ELF,e.l.f. Beauty,Beauty
+2023-05-21,32,ELF,e.l.f. Beauty,Beauty
+2023-05-28,39,ELF,e.l.f. Beauty,Beauty
+2023-06-04,34,ELF,e.l.f. Beauty,Beauty
+2023-06-11,34,ELF,e.l.f. Beauty,Beauty
+2023-06-18,33,ELF,e.l.f. Beauty,Beauty
+2023-06-25,97,ELF,e.l.f. Beauty,Beauty
+2023-07-02,39,ELF,e.l.f. Beauty,Beauty
+2023-07-09,28,ELF,e.l.f. Beauty,Beauty
+2023-07-16,30,ELF,e.l.f. Beauty,Beauty
+2023-07-23,26,ELF,e.l.f. Beauty,Beauty
+2023-07-30,29,ELF,e.l.f. Beauty,Beauty
+2023-08-06,28,ELF,e.l.f. Beauty,Beauty
+2023-08-13,32,ELF,e.l.f. Beauty,Beauty
+2023-08-20,26,ELF,e.l.f. Beauty,Beauty
+2023-08-27,26,ELF,e.l.f. Beauty,Beauty
+2023-09-03,25,ELF,e.l.f. Beauty,Beauty
+2023-09-10,22,ELF,e.l.f. Beauty,Beauty
+2023-09-17,23,ELF,e.l.f. Beauty,Beauty
+2023-09-24,27,ELF,e.l.f. Beauty,Beauty
+2023-10-01,22,ELF,e.l.f. Beauty,Beauty
+2023-10-08,26,ELF,e.l.f. Beauty,Beauty
+2023-10-15,27,ELF,e.l.f. Beauty,Beauty
+2023-10-22,25,ELF,e.l.f. Beauty,Beauty
+2023-10-29,32,ELF,e.l.f. Beauty,Beauty
+2023-11-05,36,ELF,e.l.f. Beauty,Beauty
+2023-11-12,33,ELF,e.l.f. Beauty,Beauty
+2023-11-19,52,ELF,e.l.f. Beauty,Beauty
+2023-11-26,42,ELF,e.l.f. Beauty,Beauty
+2023-12-03,36,ELF,e.l.f. Beauty,Beauty
+2023-12-10,37,ELF,e.l.f. Beauty,Beauty
+2023-12-17,49,ELF,e.l.f. Beauty,Beauty
+2023-12-24,70,ELF,e.l.f. Beauty,Beauty
+2023-12-31,54,ELF,e.l.f. Beauty,Beauty
+2024-01-07,41,ELF,e.l.f. Beauty,Beauty
+2024-01-14,41,ELF,e.l.f. Beauty,Beauty
+2024-01-21,45,ELF,e.l.f. Beauty,Beauty
+2024-01-28,43,ELF,e.l.f. Beauty,Beauty
+2024-02-04,40,ELF,e.l.f. Beauty,Beauty
+2024-02-11,46,ELF,e.l.f. Beauty,Beauty
+2024-02-18,43,ELF,e.l.f. Beauty,Beauty
+2024-02-25,39,ELF,e.l.f. Beauty,Beauty
+2024-03-03,36,ELF,e.l.f. Beauty,Beauty
+2024-03-10,39,ELF,e.l.f. Beauty,Beauty
+2024-03-17,40,ELF,e.l.f. Beauty,Beauty
+2024-03-24,55,ELF,e.l.f. Beauty,Beauty
+2024-03-31,47,ELF,e.l.f. Beauty,Beauty
+2024-04-07,42,ELF,e.l.f. Beauty,Beauty
+2024-04-14,41,ELF,e.l.f. Beauty,Beauty
+2024-04-21,35,ELF,e.l.f. Beauty,Beauty
+2024-04-28,35,ELF,e.l.f. Beauty,Beauty
+2024-05-05,39,ELF,e.l.f. Beauty,Beauty
+2024-05-12,38,ELF,e.l.f. Beauty,Beauty
+2024-05-19,36,ELF,e.l.f. Beauty,Beauty
+2024-05-26,42,ELF,e.l.f. Beauty,Beauty
+2024-06-02,46,ELF,e.l.f. Beauty,Beauty
+2024-06-09,41,ELF,e.l.f. Beauty,Beauty
+2024-06-16,31,ELF,e.l.f. Beauty,Beauty
+2024-06-23,25,ELF,e.l.f. Beauty,Beauty
+2024-06-30,25,ELF,e.l.f. Beauty,Beauty
+2024-07-07,25,ELF,e.l.f. Beauty,Beauty
+2024-07-14,22,ELF,e.l.f. Beauty,Beauty
+2024-07-21,20,ELF,e.l.f. Beauty,Beauty
+2024-07-28,66,ELF,e.l.f. Beauty,Beauty
+2024-08-04,34,ELF,e.l.f. Beauty,Beauty
+2024-08-11,37,ELF,e.l.f. Beauty,Beauty
+2024-08-18,36,ELF,e.l.f. Beauty,Beauty
+2024-08-25,31,ELF,e.l.f. Beauty,Beauty
+2024-09-01,29,ELF,e.l.f. Beauty,Beauty
+2024-09-08,31,ELF,e.l.f. Beauty,Beauty
+2024-09-15,31,ELF,e.l.f. Beauty,Beauty
+2024-09-22,32,ELF,e.l.f. Beauty,Beauty
+2024-09-29,29,ELF,e.l.f. Beauty,Beauty
+2024-10-06,29,ELF,e.l.f. Beauty,Beauty
+2024-10-13,32,ELF,e.l.f. Beauty,Beauty
+2024-10-20,33,ELF,e.l.f. Beauty,Beauty
+2024-10-27,38,ELF,e.l.f. Beauty,Beauty
+2024-11-03,37,ELF,e.l.f. Beauty,Beauty
+2024-11-10,37,ELF,e.l.f. Beauty,Beauty
+2024-11-17,40,ELF,e.l.f. Beauty,Beauty
+2024-11-24,49,ELF,e.l.f. Beauty,Beauty
+2024-12-01,40,ELF,e.l.f. Beauty,Beauty
+2024-12-08,33,ELF,e.l.f. Beauty,Beauty
+2024-12-15,30,ELF,e.l.f. Beauty,Beauty
+2024-12-22,35,ELF,e.l.f. Beauty,Beauty
+2024-12-29,31,ELF,e.l.f. Beauty,Beauty
+2025-01-05,28,ELF,e.l.f. Beauty,Beauty
+2025-01-12,26,ELF,e.l.f. Beauty,Beauty
+2025-01-19,28,ELF,e.l.f. Beauty,Beauty
+2025-01-26,27,ELF,e.l.f. Beauty,Beauty
+2025-02-02,31,ELF,e.l.f. Beauty,Beauty
+2025-02-09,25,ELF,e.l.f. Beauty,Beauty
+2025-02-16,26,ELF,e.l.f. Beauty,Beauty
+2025-02-23,22,ELF,e.l.f. Beauty,Beauty
+2025-03-02,24,ELF,e.l.f. Beauty,Beauty
+2025-03-09,23,ELF,e.l.f. Beauty,Beauty
+2025-03-16,22,ELF,e.l.f. Beauty,Beauty
+2025-03-23,23,ELF,e.l.f. Beauty,Beauty
+2025-03-30,27,ELF,e.l.f. Beauty,Beauty
+2025-04-06,31,ELF,e.l.f. Beauty,Beauty
+2025-04-13,32,ELF,e.l.f. Beauty,Beauty
+2025-04-20,34,ELF,e.l.f. Beauty,Beauty
+2025-04-27,34,ELF,e.l.f. Beauty,Beauty
+2025-05-04,31,ELF,e.l.f. Beauty,Beauty
+2025-05-11,34,ELF,e.l.f. Beauty,Beauty
+2025-05-18,41,ELF,e.l.f. Beauty,Beauty
+2025-05-25,83,ELF,e.l.f. Beauty,Beauty
+2025-06-01,55,ELF,e.l.f. Beauty,Beauty
+2025-06-08,41,ELF,e.l.f. Beauty,Beauty
+2025-06-15,39,ELF,e.l.f. Beauty,Beauty
+2025-06-22,32,ELF,e.l.f. Beauty,Beauty
+2025-06-29,34,ELF,e.l.f. Beauty,Beauty
+2025-07-06,35,ELF,e.l.f. Beauty,Beauty
+2025-07-13,43,ELF,e.l.f. Beauty,Beauty
+2025-07-20,39,ELF,e.l.f. Beauty,Beauty
+2025-07-27,41,ELF,e.l.f. Beauty,Beauty
+2025-08-03,31,ELF,e.l.f. Beauty,Beauty
+2025-08-10,100,ELF,e.l.f. Beauty,Beauty
+2025-08-17,55,ELF,e.l.f. Beauty,Beauty
+2025-08-24,33,ELF,e.l.f. Beauty,Beauty
+2025-08-31,30,ELF,e.l.f. Beauty,Beauty
+2025-09-07,26,ELF,e.l.f. Beauty,Beauty
+2025-09-14,27,ELF,e.l.f. Beauty,Beauty
+2025-09-21,22,ELF,e.l.f. Beauty,Beauty
+2025-09-28,25,ELF,e.l.f. Beauty,Beauty
+2025-10-05,47,ELF,e.l.f. Beauty,Beauty
+2025-10-12,31,ELF,e.l.f. Beauty,Beauty
+2025-10-19,26,ELF,e.l.f. Beauty,Beauty
+2025-10-26,25,ELF,e.l.f. Beauty,Beauty
+2025-11-02,26,ELF,e.l.f. Beauty,Beauty
+2025-11-09,29,ELF,e.l.f. Beauty,Beauty
+2025-11-16,28,ELF,e.l.f. Beauty,Beauty
+2025-11-23,35,ELF,e.l.f. Beauty,Beauty
+2025-11-30,31,ELF,e.l.f. Beauty,Beauty
+2025-12-07,30,ELF,e.l.f. Beauty,Beauty
+2025-12-14,28,ELF,e.l.f. Beauty,Beauty
+2025-12-21,26,ELF,e.l.f. Beauty,Beauty
+2025-12-28,27,ELF,e.l.f. Beauty,Beauty
+2026-01-04,21,ELF,e.l.f. Beauty,Beauty
+2026-01-11,28,ELF,e.l.f. Beauty,Beauty
+2026-01-18,22,ELF,e.l.f. Beauty,Beauty
+2026-01-25,24,ELF,e.l.f. Beauty,Beauty
+2026-02-01,25,ELF,e.l.f. Beauty,Beauty
+2026-02-08,28,ELF,e.l.f. Beauty,Beauty
+2026-02-15,26,ELF,e.l.f. Beauty,Beauty
+2026-02-22,33,ELF,e.l.f. Beauty,Beauty
+2026-03-01,32,ELF,e.l.f. Beauty,Beauty
+2026-03-08,28,ELF,e.l.f. Beauty,Beauty
+2026-03-15,26,ELF,e.l.f. Beauty,Beauty
+2026-03-22,27,ELF,e.l.f. Beauty,Beauty
+2026-03-29,34,ELF,e.l.f. Beauty,Beauty
+2026-04-05,48,ELF,e.l.f. Beauty,Beauty
+2026-04-12,45,ELF,e.l.f. Beauty,Beauty
+2026-04-19,41,ELF,e.l.f. Beauty,Beauty
+2026-04-26,36,ELF,e.l.f. Beauty,Beauty
+2026-05-03,41,ELF,e.l.f. Beauty,Beauty
+2026-05-10,65,ELF,e.l.f. Beauty,Beauty
+2026-05-17,56,ELF,e.l.f. Beauty,Beauty
+2026-05-24,37,ELF,e.l.f. Beauty,Beauty
+2026-05-31,28,ELF,e.l.f. Beauty,Beauty
+2026-06-07,25,ELF,e.l.f. Beauty,Beauty
+2026-06-14,33,ELF,e.l.f. Beauty,Beauty
+2026-06-21,32,ELF,e.l.f. Beauty,Beauty
+2026-06-28,28,ELF,e.l.f. Beauty,Beauty
+2026-07-05,28,ELF,e.l.f. Beauty,Beauty
+2026-07-12,29,ELF,e.l.f. Beauty,Beauty
+2026-07-19,33,ELF,e.l.f. Beauty,Beauty
+2026-07-26,28,ELF,e.l.f. Beauty,Beauty
+2026-08-02,27,ELF,e.l.f. Beauty,Beauty
+2026-08-09,24,ELF,e.l.f. Beauty,Beauty
+2026-08-16,27,ELF,e.l.f. Beauty,Beauty
+2026-08-23,29,ELF,e.l.f. Beauty,Beauty
+2026-08-30,25,ELF,e.l.f. Beauty,Beauty
+2026-09-06,20,ELF,e.l.f. Beauty,Beauty
+2026-09-13,23,ELF,e.l.f. Beauty,Beauty
+2026-09-20,21,ELF,e.l.f. Beauty,Beauty
+2026-09-27,23,ELF,e.l.f. Beauty,Beauty
+2026-10-04,23,ELF,e.l.f. Beauty,Beauty
+2026-10-11,25,ELF,e.l.f. Beauty,Beauty
+2026-10-18,22,ELF,e.l.f. Beauty,Beauty
+2026-10-25,22,ELF,e.l.f. Beauty,Beauty
+2022-01-02,48,EL,Estée Lauder,Beauty
+2022-01-09,48,EL,Estée Lauder,Beauty
+2022-01-16,43,EL,Estée Lauder,Beauty
+2022-01-23,46,EL,Estée Lauder,Beauty
+2022-01-30,50,EL,Estée Lauder,Beauty
+2022-02-06,47,EL,Estée Lauder,Beauty
+2022-02-13,39,EL,Estée Lauder,Beauty
+2022-02-20,44,EL,Estée Lauder,Beauty
+2022-02-27,42,EL,Estée Lauder,Beauty
+2022-03-06,42,EL,Estée Lauder,Beauty
+2022-03-13,39,EL,Estée Lauder,Beauty
+2022-03-20,40,EL,Estée Lauder,Beauty
+2022-03-27,37,EL,Estée Lauder,Beauty
+2022-04-03,26,EL,Estée Lauder,Beauty
+2022-04-10,29,EL,Estée Lauder,Beauty
+2022-04-17,31,EL,Estée Lauder,Beauty
+2022-04-24,39,EL,Estée Lauder,Beauty
+2022-05-01,38,EL,Estée Lauder,Beauty
+2022-05-08,33,EL,Estée Lauder,Beauty
+2022-05-15,33,EL,Estée Lauder,Beauty
+2022-05-22,41,EL,Estée Lauder,Beauty
+2022-05-29,42,EL,Estée Lauder,Beauty
+2022-06-05,45,EL,Estée Lauder,Beauty
+2022-06-12,40,EL,Estée Lauder,Beauty
+2022-06-19,46,EL,Estée Lauder,Beauty
+2022-06-26,41,EL,Estée Lauder,Beauty
+2022-07-03,44,EL,Estée Lauder,Beauty
+2022-07-10,51,EL,Estée Lauder,Beauty
+2022-07-17,43,EL,Estée Lauder,Beauty
+2022-07-24,43,EL,Estée Lauder,Beauty
+2022-07-31,44,EL,Estée Lauder,Beauty
+2022-08-07,48,EL,Estée Lauder,Beauty
+2022-08-14,47,EL,Estée Lauder,Beauty
+2022-08-21,44,EL,Estée Lauder,Beauty
+2022-08-28,46,EL,Estée Lauder,Beauty
+2022-09-04,43,EL,Estée Lauder,Beauty
+2022-09-11,42,EL,Estée Lauder,Beauty
+2022-09-18,42,EL,Estée Lauder,Beauty
+2022-09-25,42,EL,Estée Lauder,Beauty
+2022-10-02,44,EL,Estée Lauder,Beauty
+2022-10-09,44,EL,Estée Lauder,Beauty
+2022-10-16,45,EL,Estée Lauder,Beauty
+2022-10-23,43,EL,Estée Lauder,Beauty
+2022-10-30,43,EL,Estée Lauder,Beauty
+2022-11-06,44,EL,Estée Lauder,Beauty
+2022-11-13,44,EL,Estée Lauder,Beauty
+2022-11-20,54,EL,Estée Lauder,Beauty
+2022-11-27,50,EL,Estée Lauder,Beauty
+2022-12-04,46,EL,Estée Lauder,Beauty
+2022-12-11,49,EL,Estée Lauder,Beauty
+2022-12-18,49,EL,Estée Lauder,Beauty
+2022-12-25,51,EL,Estée Lauder,Beauty
+2023-01-01,40,EL,Estée Lauder,Beauty
+2023-01-08,43,EL,Estée Lauder,Beauty
+2023-01-15,43,EL,Estée Lauder,Beauty
+2023-01-22,40,EL,Estée Lauder,Beauty
+2023-01-29,41,EL,Estée Lauder,Beauty
+2023-02-05,43,EL,Estée Lauder,Beauty
+2023-02-12,25,EL,Estée Lauder,Beauty
+2023-02-19,11,EL,Estée Lauder,Beauty
+2023-02-26,11,EL,Estée Lauder,Beauty
+2023-03-05,12,EL,Estée Lauder,Beauty
+2023-03-12,12,EL,Estée Lauder,Beauty
+2023-03-19,13,EL,Estée Lauder,Beauty
+2023-03-26,11,EL,Estée Lauder,Beauty
+2023-04-02,11,EL,Estée Lauder,Beauty
+2023-04-09,10,EL,Estée Lauder,Beauty
+2023-04-16,10,EL,Estée Lauder,Beauty
+2023-04-23,11,EL,Estée Lauder,Beauty
+2023-04-30,11,EL,Estée Lauder,Beauty
+2023-05-07,12,EL,Estée Lauder,Beauty
+2023-05-14,11,EL,Estée Lauder,Beauty
+2023-05-21,10,EL,Estée Lauder,Beauty
+2023-05-28,10,EL,Estée Lauder,Beauty
+2023-06-04,11,EL,Estée Lauder,Beauty
+2023-06-11,10,EL,Estée Lauder,Beauty
+2023-06-18,10,EL,Estée Lauder,Beauty
+2023-06-25,11,EL,Estée Lauder,Beauty
+2023-07-02,10,EL,Estée Lauder,Beauty
+2023-07-09,10,EL,Estée Lauder,Beauty
+2023-07-16,11,EL,Estée Lauder,Beauty
+2023-07-23,12,EL,Estée Lauder,Beauty
+2023-07-30,10,EL,Estée Lauder,Beauty
+2023-08-06,10,EL,Estée Lauder,Beauty
+2023-08-13,11,EL,Estée Lauder,Beauty
+2023-08-20,10,EL,Estée Lauder,Beauty
+2023-08-27,10,EL,Estée Lauder,Beauty
+2023-09-03,11,EL,Estée Lauder,Beauty
+2023-09-10,11,EL,Estée Lauder,Beauty
+2023-09-17,11,EL,Estée Lauder,Beauty
+2023-09-24,10,EL,Estée Lauder,Beauty
+2023-10-01,11,EL,Estée Lauder,Beauty
+2023-10-08,11,EL,Estée Lauder,Beauty
+2023-10-15,11,EL,Estée Lauder,Beauty
+2023-10-22,12,EL,Estée Lauder,Beauty
+2023-10-29,12,EL,Estée Lauder,Beauty
+2023-11-05,13,EL,Estée Lauder,Beauty
+2023-11-12,13,EL,Estée Lauder,Beauty
+2023-11-19,24,EL,Estée Lauder,Beauty
+2023-11-26,17,EL,Estée Lauder,Beauty
+2023-12-03,14,EL,Estée Lauder,Beauty
+2023-12-10,14,EL,Estée Lauder,Beauty
+2023-12-17,14,EL,Estée Lauder,Beauty
+2023-12-24,14,EL,Estée Lauder,Beauty
+2023-12-31,11,EL,Estée Lauder,Beauty
+2024-01-07,11,EL,Estée Lauder,Beauty
+2024-01-14,10,EL,Estée Lauder,Beauty
+2024-01-21,10,EL,Estée Lauder,Beauty
+2024-01-28,11,EL,Estée Lauder,Beauty
+2024-02-04,11,EL,Estée Lauder,Beauty
+2024-02-11,10,EL,Estée Lauder,Beauty
+2024-02-18,11,EL,Estée Lauder,Beauty
+2024-02-25,11,EL,Estée Lauder,Beauty
+2024-03-03,12,EL,Estée Lauder,Beauty
+2024-03-10,11,EL,Estée Lauder,Beauty
+2024-03-17,10,EL,Estée Lauder,Beauty
+2024-03-24,11,EL,Estée Lauder,Beauty
+2024-03-31,10,EL,Estée Lauder,Beauty
+2024-04-07,11,EL,Estée Lauder,Beauty
+2024-04-14,11,EL,Estée Lauder,Beauty
+2024-04-21,12,EL,Estée Lauder,Beauty
+2024-04-28,11,EL,Estée Lauder,Beauty
+2024-05-05,12,EL,Estée Lauder,Beauty
+2024-05-12,10,EL,Estée Lauder,Beauty
+2024-05-19,10,EL,Estée Lauder,Beauty
+2024-05-26,10,EL,Estée Lauder,Beauty
+2024-06-02,9,EL,Estée Lauder,Beauty
+2024-06-09,9,EL,Estée Lauder,Beauty
+2024-06-16,9,EL,Estée Lauder,Beauty
+2024-06-23,9,EL,Estée Lauder,Beauty
+2024-06-30,9,EL,Estée Lauder,Beauty
+2024-07-07,9,EL,Estée Lauder,Beauty
+2024-07-14,9,EL,Estée Lauder,Beauty
+2024-07-21,9,EL,Estée Lauder,Beauty
+2024-07-28,10,EL,Estée Lauder,Beauty
+2024-08-04,11,EL,Estée Lauder,Beauty
+2024-08-11,10,EL,Estée Lauder,Beauty
+2024-08-18,12,EL,Estée Lauder,Beauty
+2024-08-25,10,EL,Estée Lauder,Beauty
+2024-09-01,11,EL,Estée Lauder,Beauty
+2024-09-08,10,EL,Estée Lauder,Beauty
+2024-09-15,10,EL,Estée Lauder,Beauty
+2024-09-22,10,EL,Estée Lauder,Beauty
+2024-09-29,10,EL,Estée Lauder,Beauty
+2024-10-06,10,EL,Estée Lauder,Beauty
+2024-10-13,10,EL,Estée Lauder,Beauty
+2024-10-20,10,EL,Estée Lauder,Beauty
+2024-10-27,12,EL,Estée Lauder,Beauty
+2024-11-03,12,EL,Estée Lauder,Beauty
+2024-11-10,13,EL,Estée Lauder,Beauty
+2024-11-17,14,EL,Estée Lauder,Beauty
+2024-11-24,21,EL,Estée Lauder,Beauty
+2024-12-01,15,EL,Estée Lauder,Beauty
+2024-12-08,13,EL,Estée Lauder,Beauty
+2024-12-15,14,EL,Estée Lauder,Beauty
+2024-12-22,14,EL,Estée Lauder,Beauty
+2024-12-29,12,EL,Estée Lauder,Beauty
+2025-01-05,10,EL,Estée Lauder,Beauty
+2025-01-12,10,EL,Estée Lauder,Beauty
+2025-01-19,9,EL,Estée Lauder,Beauty
+2025-01-26,10,EL,Estée Lauder,Beauty
+2025-02-02,11,EL,Estée Lauder,Beauty
+2025-02-09,10,EL,Estée Lauder,Beauty
+2025-02-16,11,EL,Estée Lauder,Beauty
+2025-02-23,10,EL,Estée Lauder,Beauty
+2025-03-02,10,EL,Estée Lauder,Beauty
+2025-03-09,11,EL,Estée Lauder,Beauty
+2025-03-16,11,EL,Estée Lauder,Beauty
+2025-03-23,12,EL,Estée Lauder,Beauty
+2025-03-30,10,EL,Estée Lauder,Beauty
+2025-04-06,10,EL,Estée Lauder,Beauty
+2025-04-13,10,EL,Estée Lauder,Beauty
+2025-04-20,9,EL,Estée Lauder,Beauty
+2025-04-27,10,EL,Estée Lauder,Beauty
+2025-05-04,11,EL,Estée Lauder,Beauty
+2025-05-11,11,EL,Estée Lauder,Beauty
+2025-05-18,10,EL,Estée Lauder,Beauty
+2025-05-25,10,EL,Estée Lauder,Beauty
+2025-06-01,10,EL,Estée Lauder,Beauty
+2025-06-08,9,EL,Estée Lauder,Beauty
+2025-06-15,11,EL,Estée Lauder,Beauty
+2025-06-22,10,EL,Estée Lauder,Beauty
+2025-06-29,9,EL,Estée Lauder,Beauty
+2025-07-06,10,EL,Estée Lauder,Beauty
+2025-07-13,10,EL,Estée Lauder,Beauty
+2025-07-20,10,EL,Estée Lauder,Beauty
+2025-07-27,10,EL,Estée Lauder,Beauty
+2025-08-03,10,EL,Estée Lauder,Beauty
+2025-08-10,10,EL,Estée Lauder,Beauty
+2025-08-17,10,EL,Estée Lauder,Beauty
+2025-08-24,9,EL,Estée Lauder,Beauty
+2025-08-31,9,EL,Estée Lauder,Beauty
+2025-09-07,9,EL,Estée Lauder,Beauty
+2025-09-14,10,EL,Estée Lauder,Beauty
+2025-09-21,9,EL,Estée Lauder,Beauty
+2025-09-28,9,EL,Estée Lauder,Beauty
+2025-10-05,10,EL,Estée Lauder,Beauty
+2025-10-12,10,EL,Estée Lauder,Beauty
+2025-10-19,10,EL,Estée Lauder,Beauty
+2025-10-26,11,EL,Estée Lauder,Beauty
+2025-11-02,13,EL,Estée Lauder,Beauty
+2025-11-09,13,EL,Estée Lauder,Beauty
+2025-11-16,13,EL,Estée Lauder,Beauty
+2025-11-23,22,EL,Estée Lauder,Beauty
+2025-11-30,15,EL,Estée Lauder,Beauty
+2025-12-07,12,EL,Estée Lauder,Beauty
+2025-12-14,13,EL,Estée Lauder,Beauty
+2025-12-21,13,EL,Estée Lauder,Beauty
+2025-12-28,12,EL,Estée Lauder,Beauty
+2026-01-04,10,EL,Estée Lauder,Beauty
+2026-01-11,9,EL,Estée Lauder,Beauty
+2026-01-18,10,EL,Estée Lauder,Beauty
+2026-01-25,10,EL,Estée Lauder,Beauty
+2026-02-01,12,EL,Estée Lauder,Beauty
+2026-02-08,10,EL,Estée Lauder,Beauty
+2026-02-15,10,EL,Estée Lauder,Beauty
+2026-02-22,11,EL,Estée Lauder,Beauty
+2026-03-01,11,EL,Estée Lauder,Beauty
+2026-03-08,12,EL,Estée Lauder,Beauty
+2026-03-15,14,EL,Estée Lauder,Beauty
+2026-03-22,38,EL,Estée Lauder,Beauty
+2026-03-29,63,EL,Estée Lauder,Beauty
+2026-04-05,83,EL,Estée Lauder,Beauty
+2026-04-12,100,EL,Estée Lauder,Beauty
+2026-04-19,84,EL,Estée Lauder,Beauty
+2026-04-26,71,EL,Estée Lauder,Beauty
+2026-05-03,81,EL,Estée Lauder,Beauty
+2026-05-10,69,EL,Estée Lauder,Beauty
+2026-05-17,22,EL,Estée Lauder,Beauty
+2026-05-24,17,EL,Estée Lauder,Beauty
+2026-05-31,16,EL,Estée Lauder,Beauty
+2026-06-07,14,EL,Estée Lauder,Beauty
+2026-06-14,14,EL,Estée Lauder,Beauty
+2026-06-21,15,EL,Estée Lauder,Beauty
+2026-06-28,13,EL,Estée Lauder,Beauty
+2026-07-05,11,EL,Estée Lauder,Beauty
+2026-07-12,9,EL,Estée Lauder,Beauty
+2026-07-19,9,EL,Estée Lauder,Beauty
+2026-07-26,10,EL,Estée Lauder,Beauty
+2026-08-02,10,EL,Estée Lauder,Beauty
+2026-08-09,9,EL,Estée Lauder,Beauty
+2026-08-16,12,EL,Estée Lauder,Beauty
+2026-08-23,10,EL,Estée Lauder,Beauty
+2026-08-30,10,EL,Estée Lauder,Beauty
+2026-09-06,11,EL,Estée Lauder,Beauty
+2026-09-13,10,EL,Estée Lauder,Beauty
+2026-09-20,10,EL,Estée Lauder,Beauty
+2026-09-27,9,EL,Estée Lauder,Beauty
+2026-10-04,10,EL,Estée Lauder,Beauty
+2026-10-11,10,EL,Estée Lauder,Beauty
+2026-10-18,10,EL,Estée Lauder,Beauty
+2026-10-25,10,EL,Estée Lauder,Beauty
+2022-01-02,34,LULU,Lululemon,Fashion
+2022-01-09,31,LULU,Lululemon,Fashion
+2022-01-16,29,LULU,Lululemon,Fashion
+2022-01-23,27,LULU,Lululemon,Fashion
+2022-01-30,27,LULU,Lululemon,Fashion
+2022-02-06,30,LULU,Lululemon,Fashion
+2022-02-13,26,LULU,Lululemon,Fashion
+2022-02-20,26,LULU,Lululemon,Fashion
+2022-02-27,27,LULU,Lululemon,Fashion
+2022-03-06,29,LULU,Lululemon,Fashion
+2022-03-13,28,LULU,Lululemon,Fashion
+2022-03-20,31,LULU,Lululemon,Fashion
+2022-03-27,28,LULU,Lululemon,Fashion
+2022-04-03,27,LULU,Lululemon,Fashion
+2022-04-10,29,LULU,Lululemon,Fashion
+2022-04-17,28,LULU,Lululemon,Fashion
+2022-04-24,28,LULU,Lululemon,Fashion
+2022-05-01,31,LULU,Lululemon,Fashion
+2022-05-08,31,LULU,Lululemon,Fashion
+2022-05-15,30,LULU,Lululemon,Fashion
+2022-05-22,30,LULU,Lululemon,Fashion
+2022-05-29,31,LULU,Lululemon,Fashion
+2022-06-05,32,LULU,Lululemon,Fashion
+2022-06-12,33,LULU,Lululemon,Fashion
+2022-06-19,36,LULU,Lululemon,Fashion
+2022-06-26,35,LULU,Lululemon,Fashion
+2022-07-03,35,LULU,Lululemon,Fashion
+2022-07-10,37,LULU,Lululemon,Fashion
+2022-07-17,38,LULU,Lululemon,Fashion
+2022-07-24,40,LULU,Lululemon,Fashion
+2022-07-31,40,LULU,Lululemon,Fashion
+2022-08-07,39,LULU,Lululemon,Fashion
+2022-08-14,41,LULU,Lululemon,Fashion
+2022-08-21,38,LULU,Lululemon,Fashion
+2022-08-28,36,LULU,Lululemon,Fashion
+2022-09-04,35,LULU,Lululemon,Fashion
+2022-09-11,32,LULU,Lululemon,Fashion
+2022-09-18,32,LULU,Lululemon,Fashion
+2022-09-25,35,LULU,Lululemon,Fashion
+2022-10-02,34,LULU,Lululemon,Fashion
+2022-10-09,35,LULU,Lululemon,Fashion
+2022-10-16,34,LULU,Lululemon,Fashion
+2022-10-23,32,LULU,Lululemon,Fashion
+2022-10-30,31,LULU,Lululemon,Fashion
+2022-11-06,39,LULU,Lululemon,Fashion
+2022-11-13,44,LULU,Lululemon,Fashion
+2022-11-20,82,LULU,Lululemon,Fashion
+2022-11-27,58,LULU,Lululemon,Fashion
+2022-12-04,51,LULU,Lululemon,Fashion
+2022-12-11,55,LULU,Lululemon,Fashion
+2022-12-18,48,LULU,Lululemon,Fashion
+2022-12-25,74,LULU,Lululemon,Fashion
+2023-01-01,45,LULU,Lululemon,Fashion
+2023-01-08,40,LULU,Lululemon,Fashion
+2023-01-15,41,LULU,Lululemon,Fashion
+2023-01-22,36,LULU,Lululemon,Fashion
+2023-01-29,38,LULU,Lululemon,Fashion
+2023-02-05,34,LULU,Lululemon,Fashion
+2023-02-12,35,LULU,Lululemon,Fashion
+2023-02-19,37,LULU,Lululemon,Fashion
+2023-02-26,35,LULU,Lululemon,Fashion
+2023-03-05,37,LULU,Lululemon,Fashion
+2023-03-12,35,LULU,Lululemon,Fashion
+2023-03-19,36,LULU,Lululemon,Fashion
+2023-03-26,35,LULU,Lululemon,Fashion
+2023-04-02,35,LULU,Lululemon,Fashion
+2023-04-09,36,LULU,Lululemon,Fashion
+2023-04-16,34,LULU,Lululemon,Fashion
+2023-04-23,34,LULU,Lululemon,Fashion
+2023-04-30,34,LULU,Lululemon,Fashion
+2023-05-07,36,LULU,Lululemon,Fashion
+2023-05-14,34,LULU,Lululemon,Fashion
+2023-05-21,36,LULU,Lululemon,Fashion
+2023-05-28,43,LULU,Lululemon,Fashion
+2023-06-04,39,LULU,Lululemon,Fashion
+2023-06-11,38,LULU,Lululemon,Fashion
+2023-06-18,36,LULU,Lululemon,Fashion
+2023-06-25,38,LULU,Lululemon,Fashion
+2023-07-02,39,LULU,Lululemon,Fashion
+2023-07-09,38,LULU,Lululemon,Fashion
+2023-07-16,40,LULU,Lululemon,Fashion
+2023-07-23,39,LULU,Lululemon,Fashion
+2023-07-30,40,LULU,Lululemon,Fashion
+2023-08-06,41,LULU,Lululemon,Fashion
+2023-08-13,40,LULU,Lululemon,Fashion
+2023-08-20,39,LULU,Lululemon,Fashion
+2023-08-27,36,LULU,Lululemon,Fashion
+2023-09-03,37,LULU,Lululemon,Fashion
+2023-09-10,34,LULU,Lululemon,Fashion
+2023-09-17,33,LULU,Lululemon,Fashion
+2023-09-24,36,LULU,Lululemon,Fashion
+2023-10-01,34,LULU,Lululemon,Fashion
+2023-10-08,37,LULU,Lululemon,Fashion
+2023-10-15,39,LULU,Lululemon,Fashion
+2023-10-22,35,LULU,Lululemon,Fashion
+2023-10-29,37,LULU,Lululemon,Fashion
+2023-11-05,44,LULU,Lululemon,Fashion
+2023-11-12,50,LULU,Lululemon,Fashion
+2023-11-19,97,LULU,Lululemon,Fashion
+2023-11-26,63,LULU,Lululemon,Fashion
+2023-12-03,56,LULU,Lululemon,Fashion
+2023-12-10,59,LULU,Lululemon,Fashion
+2023-12-17,55,LULU,Lululemon,Fashion
+2023-12-24,76,LULU,Lululemon,Fashion
+2023-12-31,53,LULU,Lululemon,Fashion
+2024-01-07,40,LULU,Lululemon,Fashion
+2024-01-14,40,LULU,Lululemon,Fashion
+2024-01-21,37,LULU,Lululemon,Fashion
+2024-01-28,38,LULU,Lululemon,Fashion
+2024-02-04,35,LULU,Lululemon,Fashion
+2024-02-11,33,LULU,Lululemon,Fashion
+2024-02-18,37,LULU,Lululemon,Fashion
+2024-02-25,33,LULU,Lululemon,Fashion
+2024-03-03,35,LULU,Lululemon,Fashion
+2024-03-10,35,LULU,Lululemon,Fashion
+2024-03-17,35,LULU,Lululemon,Fashion
+2024-03-24,35,LULU,Lululemon,Fashion
+2024-03-31,33,LULU,Lululemon,Fashion
+2024-04-07,33,LULU,Lululemon,Fashion
+2024-04-14,35,LULU,Lululemon,Fashion
+2024-04-21,34,LULU,Lululemon,Fashion
+2024-04-28,37,LULU,Lululemon,Fashion
+2024-05-05,35,LULU,Lululemon,Fashion
+2024-05-12,34,LULU,Lululemon,Fashion
+2024-05-19,35,LULU,Lululemon,Fashion
+2024-05-26,37,LULU,Lululemon,Fashion
+2024-06-02,39,LULU,Lululemon,Fashion
+2024-06-09,36,LULU,Lululemon,Fashion
+2024-06-16,38,LULU,Lululemon,Fashion
+2024-06-23,36,LULU,Lululemon,Fashion
+2024-06-30,36,LULU,Lululemon,Fashion
+2024-07-07,38,LULU,Lululemon,Fashion
+2024-07-14,36,LULU,Lululemon,Fashion
+2024-07-21,40,LULU,Lululemon,Fashion
+2024-07-28,41,LULU,Lululemon,Fashion
+2024-08-04,39,LULU,Lululemon,Fashion
+2024-08-11,38,LULU,Lululemon,Fashion
+2024-08-18,37,LULU,Lululemon,Fashion
+2024-08-25,36,LULU,Lululemon,Fashion
+2024-09-01,34,LULU,Lululemon,Fashion
+2024-09-08,32,LULU,Lululemon,Fashion
+2024-09-15,32,LULU,Lululemon,Fashion
+2024-09-22,29,LULU,Lululemon,Fashion
+2024-09-29,31,LULU,Lululemon,Fashion
+2024-10-06,33,LULU,Lululemon,Fashion
+2024-10-13,35,LULU,Lululemon,Fashion
+2024-10-20,35,LULU,Lululemon,Fashion
+2024-10-27,34,LULU,Lululemon,Fashion
+2024-11-03,35,LULU,Lululemon,Fashion
+2024-11-10,53,LULU,Lululemon,Fashion
+2024-11-17,55,LULU,Lululemon,Fashion
+2024-11-24,96,LULU,Lululemon,Fashion
+2024-12-01,68,LULU,Lululemon,Fashion
+2024-12-08,58,LULU,Lululemon,Fashion
+2024-12-15,59,LULU,Lululemon,Fashion
+2024-12-22,89,LULU,Lululemon,Fashion
+2024-12-29,62,LULU,Lululemon,Fashion
+2025-01-05,47,LULU,Lululemon,Fashion
+2025-01-12,42,LULU,Lululemon,Fashion
+2025-01-19,39,LULU,Lululemon,Fashion
+2025-01-26,36,LULU,Lululemon,Fashion
+2025-02-02,36,LULU,Lululemon,Fashion
+2025-02-09,34,LULU,Lululemon,Fashion
+2025-02-16,37,LULU,Lululemon,Fashion
+2025-02-23,38,LULU,Lululemon,Fashion
+2025-03-02,36,LULU,Lululemon,Fashion
+2025-03-09,41,LULU,Lululemon,Fashion
+2025-03-16,40,LULU,Lululemon,Fashion
+2025-03-23,38,LULU,Lululemon,Fashion
+2025-03-30,40,LULU,Lululemon,Fashion
+2025-04-06,41,LULU,Lululemon,Fashion
+2025-04-13,40,LULU,Lululemon,Fashion
+2025-04-20,38,LULU,Lululemon,Fashion
+2025-04-27,37,LULU,Lululemon,Fashion
+2025-05-04,38,LULU,Lululemon,Fashion
+2025-05-11,38,LULU,Lululemon,Fashion
+2025-05-18,37,LULU,Lululemon,Fashion
+2025-05-25,38,LULU,Lululemon,Fashion
+2025-06-01,44,LULU,Lululemon,Fashion
+2025-06-08,44,LULU,Lululemon,Fashion
+2025-06-15,45,LULU,Lululemon,Fashion
+2025-06-22,44,LULU,Lululemon,Fashion
+2025-06-29,53,LULU,Lululemon,Fashion
+2025-07-06,50,LULU,Lululemon,Fashion
+2025-07-13,52,LULU,Lululemon,Fashion
+2025-07-20,49,LULU,Lululemon,Fashion
+2025-07-27,49,LULU,Lululemon,Fashion
+2025-08-03,51,LULU,Lululemon,Fashion
+2025-08-10,49,LULU,Lululemon,Fashion
+2025-08-17,48,LULU,Lululemon,Fashion
+2025-08-24,44,LULU,Lululemon,Fashion
+2025-08-31,43,LULU,Lululemon,Fashion
+2025-09-07,40,LULU,Lululemon,Fashion
+2025-09-14,47,LULU,Lululemon,Fashion
+2025-09-21,52,LULU,Lululemon,Fashion
+2025-09-28,51,LULU,Lululemon,Fashion
+2025-10-05,43,LULU,Lululemon,Fashion
+2025-10-12,44,LULU,Lululemon,Fashion
+2025-10-19,35,LULU,Lululemon,Fashion
+2025-10-26,39,LULU,Lululemon,Fashion
+2025-11-02,40,LULU,Lululemon,Fashion
+2025-11-09,49,LULU,Lululemon,Fashion
+2025-11-16,57,LULU,Lululemon,Fashion
+2025-11-23,100,LULU,Lululemon,Fashion
+2025-11-30,68,LULU,Lululemon,Fashion
+2025-12-07,56,LULU,Lululemon,Fashion
+2025-12-14,62,LULU,Lululemon,Fashion
+2025-12-21,76,LULU,Lululemon,Fashion
+2025-12-28,66,LULU,Lululemon,Fashion
+2026-01-04,44,LULU,Lululemon,Fashion
+2026-01-11,40,LULU,Lululemon,Fashion
+2026-01-18,38,LULU,Lululemon,Fashion
+2026-01-25,36,LULU,Lululemon,Fashion
+2026-02-01,35,LULU,Lululemon,Fashion
+2026-02-08,34,LULU,Lululemon,Fashion
+2026-02-15,35,LULU,Lululemon,Fashion
+2026-02-22,34,LULU,Lululemon,Fashion
+2026-03-01,36,LULU,Lululemon,Fashion
+2026-03-08,37,LULU,Lululemon,Fashion
+2026-03-15,36,LULU,Lululemon,Fashion
+2026-03-22,42,LULU,Lululemon,Fashion
+2026-03-29,50,LULU,Lululemon,Fashion
+2026-04-05,53,LULU,Lululemon,Fashion
+2026-04-12,54,LULU,Lululemon,Fashion
+2026-04-19,44,LULU,Lululemon,Fashion
+2026-04-26,39,LULU,Lululemon,Fashion
+2026-05-03,40,LULU,Lululemon,Fashion
+2026-05-10,41,LULU,Lululemon,Fashion
+2026-05-17,40,LULU,Lululemon,Fashion
+2026-05-24,35,LULU,Lululemon,Fashion
+2026-05-31,35,LULU,Lululemon,Fashion
+2026-06-07,36,LULU,Lululemon,Fashion
+2026-06-14,35,LULU,Lululemon,Fashion
+2026-06-21,39,LULU,Lululemon,Fashion
+2026-06-28,35,LULU,Lululemon,Fashion
+2026-07-05,40,LULU,Lululemon,Fashion
+2026-07-12,37,LULU,Lululemon,Fashion
+2026-07-19,36,LULU,Lululemon,Fashion
+2026-07-26,37,LULU,Lululemon,Fashion
+2026-08-02,37,LULU,Lululemon,Fashion
+2026-08-09,37,LULU,Lululemon,Fashion
+2026-08-16,32,LULU,Lululemon,Fashion
+2026-08-23,30,LULU,Lululemon,Fashion
+2026-08-30,32,LULU,Lululemon,Fashion
+2026-09-06,31,LULU,Lululemon,Fashion
+2026-09-13,28,LULU,Lululemon,Fashion
+2026-09-20,29,LULU,Lululemon,Fashion
+2026-09-27,32,LULU,Lululemon,Fashion
+2026-10-04,28,LULU,Lululemon,Fashion
+2026-10-11,30,LULU,Lululemon,Fashion
+2026-10-18,29,LULU,Lululemon,Fashion
+2026-10-25,27,LULU,Lululemon,Fashion
+2022-01-02,71,NFLX,Netflix,Digital Services
+2022-01-09,64,NFLX,Netflix,Digital Services
+2022-01-16,64,NFLX,Netflix,Digital Services
+2022-01-23,59,NFLX,Netflix,Digital Services
+2022-01-30,61,NFLX,Netflix,Digital Services
+2022-02-06,55,NFLX,Netflix,Digital Services
+2022-02-13,57,NFLX,Netflix,Digital Services
+2022-02-20,60,NFLX,Netflix,Digital Services
+2022-02-27,56,NFLX,Netflix,Digital Services
+2022-03-06,52,NFLX,Netflix,Digital Services
+2022-03-13,55,NFLX,Netflix,Digital Services
+2022-03-20,55,NFLX,Netflix,Digital Services
+2022-03-27,50,NFLX,Netflix,Digital Services
+2022-04-03,52,NFLX,Netflix,Digital Services
+2022-04-10,55,NFLX,Netflix,Digital Services
+2022-04-17,70,NFLX,Netflix,Digital Services
+2022-04-24,57,NFLX,Netflix,Digital Services
+2022-05-01,52,NFLX,Netflix,Digital Services
+2022-05-08,51,NFLX,Netflix,Digital Services
+2022-05-15,55,NFLX,Netflix,Digital Services
+2022-05-22,54,NFLX,Netflix,Digital Services
+2022-05-29,58,NFLX,Netflix,Digital Services
+2022-06-05,57,NFLX,Netflix,Digital Services
+2022-06-12,56,NFLX,Netflix,Digital Services
+2022-06-19,58,NFLX,Netflix,Digital Services
+2022-06-26,58,NFLX,Netflix,Digital Services
+2022-07-03,58,NFLX,Netflix,Digital Services
+2022-07-10,59,NFLX,Netflix,Digital Services
+2022-07-17,68,NFLX,Netflix,Digital Services
+2022-07-24,58,NFLX,Netflix,Digital Services
+2022-07-31,60,NFLX,Netflix,Digital Services
+2022-08-07,57,NFLX,Netflix,Digital Services
+2022-08-14,58,NFLX,Netflix,Digital Services
+2022-08-21,62,NFLX,Netflix,Digital Services
+2022-08-28,56,NFLX,Netflix,Digital Services
+2022-09-04,55,NFLX,Netflix,Digital Services
+2022-09-11,52,NFLX,Netflix,Digital Services
+2022-09-18,57,NFLX,Netflix,Digital Services
+2022-09-25,71,NFLX,Netflix,Digital Services
+2022-10-02,61,NFLX,Netflix,Digital Services
+2022-10-09,59,NFLX,Netflix,Digital Services
+2022-10-16,59,NFLX,Netflix,Digital Services
+2022-10-23,57,NFLX,Netflix,Digital Services
+2022-10-30,57,NFLX,Netflix,Digital Services
+2022-11-06,53,NFLX,Netflix,Digital Services
+2022-11-13,52,NFLX,Netflix,Digital Services
+2022-11-20,64,NFLX,Netflix,Digital Services
+2022-11-27,61,NFLX,Netflix,Digital Services
+2022-12-04,59,NFLX,Netflix,Digital Services
+2022-12-11,60,NFLX,Netflix,Digital Services
+2022-12-18,60,NFLX,Netflix,Digital Services
+2022-12-25,69,NFLX,Netflix,Digital Services
+2023-01-01,63,NFLX,Netflix,Digital Services
+2023-01-08,56,NFLX,Netflix,Digital Services
+2023-01-15,58,NFLX,Netflix,Digital Services
+2023-01-22,56,NFLX,Netflix,Digital Services
+2023-01-29,61,NFLX,Netflix,Digital Services
+2023-02-05,52,NFLX,Netflix,Digital Services
+2023-02-12,52,NFLX,Netflix,Digital Services
+2023-02-19,59,NFLX,Netflix,Digital Services
+2023-02-26,53,NFLX,Netflix,Digital Services
+2023-03-05,55,NFLX,Netflix,Digital Services
+2023-03-12,51,NFLX,Netflix,Digital Services
+2023-03-19,50,NFLX,Netflix,Digital Services
+2023-03-26,50,NFLX,Netflix,Digital Services
+2023-04-02,51,NFLX,Netflix,Digital Services
+2023-04-09,54,NFLX,Netflix,Digital Services
+2023-04-16,62,NFLX,Netflix,Digital Services
+2023-04-23,51,NFLX,Netflix,Digital Services
+2023-04-30,47,NFLX,Netflix,Digital Services
+2023-05-07,46,NFLX,Netflix,Digital Services
+2023-05-14,52,NFLX,Netflix,Digital Services
+2023-05-21,58,NFLX,Netflix,Digital Services
+2023-05-28,57,NFLX,Netflix,Digital Services
+2023-06-04,57,NFLX,Netflix,Digital Services
+2023-06-11,54,NFLX,Netflix,Digital Services
+2023-06-18,59,NFLX,Netflix,Digital Services
+2023-06-25,55,NFLX,Netflix,Digital Services
+2023-07-02,58,NFLX,Netflix,Digital Services
+2023-07-09,56,NFLX,Netflix,Digital Services
+2023-07-16,51,NFLX,Netflix,Digital Services
+2023-07-23,50,NFLX,Netflix,Digital Services
+2023-07-30,47,NFLX,Netflix,Digital Services
+2023-08-06,51,NFLX,Netflix,Digital Services
+2023-08-13,49,NFLX,Netflix,Digital Services
+2023-08-20,49,NFLX,Netflix,Digital Services
+2023-08-27,48,NFLX,Netflix,Digital Services
+2023-09-03,53,NFLX,Netflix,Digital Services
+2023-09-10,48,NFLX,Netflix,Digital Services
+2023-09-17,47,NFLX,Netflix,Digital Services
+2023-09-24,46,NFLX,Netflix,Digital Services
+2023-10-01,47,NFLX,Netflix,Digital Services
+2023-10-08,48,NFLX,Netflix,Digital Services
+2023-10-15,49,NFLX,Netflix,Digital Services
+2023-10-22,49,NFLX,Netflix,Digital Services
+2023-10-29,48,NFLX,Netflix,Digital Services
+2023-11-05,48,NFLX,Netflix,Digital Services
+2023-11-12,50,NFLX,Netflix,Digital Services
+2023-11-19,58,NFLX,Netflix,Digital Services
+2023-11-26,52,NFLX,Netflix,Digital Services
+2023-12-03,49,NFLX,Netflix,Digital Services
+2023-12-10,57,NFLX,Netflix,Digital Services
+2023-12-17,54,NFLX,Netflix,Digital Services
+2023-12-24,62,NFLX,Netflix,Digital Services
+2023-12-31,66,NFLX,Netflix,Digital Services
+2024-01-07,56,NFLX,Netflix,Digital Services
+2024-01-14,56,NFLX,Netflix,Digital Services
+2024-01-21,59,NFLX,Netflix,Digital Services
+2024-01-28,54,NFLX,Netflix,Digital Services
+2024-02-04,50,NFLX,Netflix,Digital Services
+2024-02-11,53,NFLX,Netflix,Digital Services
+2024-02-18,65,NFLX,Netflix,Digital Services
+2024-02-25,60,NFLX,Netflix,Digital Services
+2024-03-03,55,NFLX,Netflix,Digital Services
+2024-03-10,54,NFLX,Netflix,Digital Services
+2024-03-17,51,NFLX,Netflix,Digital Services
+2024-03-24,51,NFLX,Netflix,Digital Services
+2024-03-31,47,NFLX,Netflix,Digital Services
+2024-04-07,46,NFLX,Netflix,Digital Services
+2024-04-14,48,NFLX,Netflix,Digital Services
+2024-04-21,45,NFLX,Netflix,Digital Services
+2024-04-28,46,NFLX,Netflix,Digital Services
+2024-05-05,49,NFLX,Netflix,Digital Services
+2024-05-12,47,NFLX,Netflix,Digital Services
+2024-05-19,48,NFLX,Netflix,Digital Services
+2024-05-26,52,NFLX,Netflix,Digital Services
+2024-06-02,54,NFLX,Netflix,Digital Services
+2024-06-09,53,NFLX,Netflix,Digital Services
+2024-06-16,47,NFLX,Netflix,Digital Services
+2024-06-23,45,NFLX,Netflix,Digital Services
+2024-06-30,49,NFLX,Netflix,Digital Services
+2024-07-07,45,NFLX,Netflix,Digital Services
+2024-07-14,45,NFLX,Netflix,Digital Services
+2024-07-21,55,NFLX,Netflix,Digital Services
+2024-07-28,47,NFLX,Netflix,Digital Services
+2024-08-04,42,NFLX,Netflix,Digital Services
+2024-08-11,42,NFLX,Netflix,Digital Services
+2024-08-18,44,NFLX,Netflix,Digital Services
+2024-08-25,45,NFLX,Netflix,Digital Services
+2024-09-01,49,NFLX,Netflix,Digital Services
+2024-09-08,41,NFLX,Netflix,Digital Services
+2024-09-15,47,NFLX,Netflix,Digital Services
+2024-09-22,52,NFLX,Netflix,Digital Services
+2024-09-29,49,NFLX,Netflix,Digital Services
+2024-10-06,47,NFLX,Netflix,Digital Services
+2024-10-13,46,NFLX,Netflix,Digital Services
+2024-10-20,43,NFLX,Netflix,Digital Services
+2024-10-27,44,NFLX,Netflix,Digital Services
+2024-11-03,40,NFLX,Netflix,Digital Services
+2024-11-10,92,NFLX,Netflix,Digital Services
+2024-11-17,47,NFLX,Netflix,Digital Services
+2024-11-24,53,NFLX,Netflix,Digital Services
+2024-12-01,45,NFLX,Netflix,Digital Services
+2024-12-08,44,NFLX,Netflix,Digital Services
+2024-12-15,52,NFLX,Netflix,Digital Services
+2024-12-22,71,NFLX,Netflix,Digital Services
+2024-12-29,64,NFLX,Netflix,Digital Services
+2025-01-05,54,NFLX,Netflix,Digital Services
+2025-01-12,49,NFLX,Netflix,Digital Services
+2025-01-19,55,NFLX,Netflix,Digital Services
+2025-01-26,46,NFLX,Netflix,Digital Services
+2025-02-02,46,NFLX,Netflix,Digital Services
+2025-02-09,47,NFLX,Netflix,Digital Services
+2025-02-16,52,NFLX,Netflix,Digital Services
+2025-02-23,46,NFLX,Netflix,Digital Services
+2025-03-02,45,NFLX,Netflix,Digital Services
+2025-03-09,48,NFLX,Netflix,Digital Services
+2025-03-16,51,NFLX,Netflix,Digital Services
+2025-03-23,47,NFLX,Netflix,Digital Services
+2025-03-30,48,NFLX,Netflix,Digital Services
+2025-04-06,46,NFLX,Netflix,Digital Services
+2025-04-13,44,NFLX,Netflix,Digital Services
+2025-04-20,45,NFLX,Netflix,Digital Services
+2025-04-27,44,NFLX,Netflix,Digital Services
+2025-05-04,45,NFLX,Netflix,Digital Services
+2025-05-11,48,NFLX,Netflix,Digital Services
+2025-05-18,51,NFLX,Netflix,Digital Services
+2025-05-25,56,NFLX,Netflix,Digital Services
+2025-06-01,48,NFLX,Netflix,Digital Services
+2025-06-08,46,NFLX,Netflix,Digital Services
+2025-06-15,44,NFLX,Netflix,Digital Services
+2025-06-22,63,NFLX,Netflix,Digital Services
+2025-06-29,47,NFLX,Netflix,Digital Services
+2025-07-06,100,NFLX,Netflix,Digital Services
+2025-07-13,78,NFLX,Netflix,Digital Services
+2025-07-20,79,NFLX,Netflix,Digital Services
+2025-07-27,67,NFLX,Netflix,Digital Services
+2025-08-03,49,NFLX,Netflix,Digital Services
+2025-08-10,46,NFLX,Netflix,Digital Services
+2025-08-17,44,NFLX,Netflix,Digital Services
+2025-08-24,46,NFLX,Netflix,Digital Services
+2025-08-31,51,NFLX,Netflix,Digital Services
+2025-09-07,46,NFLX,Netflix,Digital Services
+2025-09-14,48,NFLX,Netflix,Digital Services
+2025-09-21,48,NFLX,Netflix,Digital Services
+2025-09-28,50,NFLX,Netflix,Digital Services
+2025-10-05,51,NFLX,Netflix,Digital Services
+2025-10-12,50,NFLX,Netflix,Digital Services
+2025-10-19,49,NFLX,Netflix,Digital Services
+2025-10-26,46,NFLX,Netflix,Digital Services
+2025-11-02,44,NFLX,Netflix,Digital Services
+2025-11-09,47,NFLX,Netflix,Digital Services
+2025-11-16,46,NFLX,Netflix,Digital Services
+2025-11-23,52,NFLX,Netflix,Digital Services
+2025-11-30,59,NFLX,Netflix,Digital Services
+2025-12-07,57,NFLX,Netflix,Digital Services
+2025-12-14,52,NFLX,Netflix,Digital Services
+2025-12-21,65,NFLX,Netflix,Digital Services
+2025-12-28,69,NFLX,Netflix,Digital Services
+2026-01-04,57,NFLX,Netflix,Digital Services
+2026-01-11,55,NFLX,Netflix,Digital Services
+2026-01-18,60,NFLX,Netflix,Digital Services
+2026-01-25,60,NFLX,Netflix,Digital Services
+2026-02-01,52,NFLX,Netflix,Digital Services
+2026-02-08,43,NFLX,Netflix,Digital Services
+2026-02-15,47,NFLX,Netflix,Digital Services
+2026-02-22,45,NFLX,Netflix,Digital Services
+2026-03-01,47,NFLX,Netflix,Digital Services
+2026-03-08,48,NFLX,Netflix,Digital Services
+2026-03-15,50,NFLX,Netflix,Digital Services
+2026-03-22,50,NFLX,Netflix,Digital Services
+2026-03-29,46,NFLX,Netflix,Digital Services
+2026-04-05,45,NFLX,Netflix,Digital Services
+2026-04-12,46,NFLX,Netflix,Digital Services
+2026-04-19,46,NFLX,Netflix,Digital Services
+2026-04-26,41,NFLX,Netflix,Digital Services
+2026-05-03,45,NFLX,Netflix,Digital Services
+2026-05-10,47,NFLX,Netflix,Digital Services
+2026-05-17,56,NFLX,Netflix,Digital Services
+2026-05-24,55,NFLX,Netflix,Digital Services
+2026-05-31,51,NFLX,Netflix,Digital Services
+2026-06-07,47,NFLX,Netflix,Digital Services
+2026-06-14,53,NFLX,Netflix,Digital Services
+2026-06-21,58,NFLX,Netflix,Digital Services
+2026-06-28,54,NFLX,Netflix,Digital Services
+2026-07-05,49,NFLX,Netflix,Digital Services
+2026-07-12,51,NFLX,Netflix,Digital Services
+2026-07-19,47,NFLX,Netflix,Digital Services
+2026-07-26,48,NFLX,Netflix,Digital Services
+2026-08-02,50,NFLX,Netflix,Digital Services
+2026-08-09,45,NFLX,Netflix,Digital Services
+2026-08-16,43,NFLX,Netflix,Digital Services
+2026-08-23,47,NFLX,Netflix,Digital Services
+2026-08-30,44,NFLX,Netflix,Digital Services
+2026-09-06,47,NFLX,Netflix,Digital Services
+2026-09-13,41,NFLX,Netflix,Digital Services
+2026-09-20,44,NFLX,Netflix,Digital Services
+2026-09-27,45,NFLX,Netflix,Digital Services
+2026-10-04,45,NFLX,Netflix,Digital Services
+2026-10-11,50,NFLX,Netflix,Digital Services
+2026-10-18,44,NFLX,Netflix,Digital Services
+2026-10-25,38,NFLX,Netflix,Digital Services
+2022-01-02,51,NKE,Nike,Fashion
+2022-01-09,49,NKE,Nike,Fashion
+2022-01-16,46,NKE,Nike,Fashion
+2022-01-23,49,NKE,Nike,Fashion
+2022-01-30,51,NKE,Nike,Fashion
+2022-02-06,51,NKE,Nike,Fashion
+2022-02-13,49,NKE,Nike,Fashion
+2022-02-20,51,NKE,Nike,Fashion
+2022-02-27,57,NKE,Nike,Fashion
+2022-03-06,52,NKE,Nike,Fashion
+2022-03-13,53,NKE,Nike,Fashion
+2022-03-20,54,NKE,Nike,Fashion
+2022-03-27,53,NKE,Nike,Fashion
+2022-04-03,55,NKE,Nike,Fashion
+2022-04-10,51,NKE,Nike,Fashion
+2022-04-17,49,NKE,Nike,Fashion
+2022-04-24,49,NKE,Nike,Fashion
+2022-05-01,48,NKE,Nike,Fashion
+2022-05-08,47,NKE,Nike,Fashion
+2022-05-15,47,NKE,Nike,Fashion
+2022-05-22,48,NKE,Nike,Fashion
+2022-05-29,47,NKE,Nike,Fashion
+2022-06-05,45,NKE,Nike,Fashion
+2022-06-12,45,NKE,Nike,Fashion
+2022-06-19,46,NKE,Nike,Fashion
+2022-06-26,43,NKE,Nike,Fashion
+2022-07-03,45,NKE,Nike,Fashion
+2022-07-10,51,NKE,Nike,Fashion
+2022-07-17,52,NKE,Nike,Fashion
+2022-07-24,56,NKE,Nike,Fashion
+2022-07-31,61,NKE,Nike,Fashion
+2022-08-07,62,NKE,Nike,Fashion
+2022-08-14,59,NKE,Nike,Fashion
+2022-08-21,54,NKE,Nike,Fashion
+2022-08-28,52,NKE,Nike,Fashion
+2022-09-04,50,NKE,Nike,Fashion
+2022-09-11,46,NKE,Nike,Fashion
+2022-09-18,45,NKE,Nike,Fashion
+2022-09-25,48,NKE,Nike,Fashion
+2022-10-02,49,NKE,Nike,Fashion
+2022-10-09,50,NKE,Nike,Fashion
+2022-10-16,47,NKE,Nike,Fashion
+2022-10-23,47,NKE,Nike,Fashion
+2022-10-30,48,NKE,Nike,Fashion
+2022-11-06,51,NKE,Nike,Fashion
+2022-11-13,61,NKE,Nike,Fashion
+2022-11-20,85,NKE,Nike,Fashion
+2022-11-27,71,NKE,Nike,Fashion
+2022-12-04,71,NKE,Nike,Fashion
+2022-12-11,75,NKE,Nike,Fashion
+2022-12-18,68,NKE,Nike,Fashion
+2022-12-25,66,NKE,Nike,Fashion
+2023-01-01,52,NKE,Nike,Fashion
+2023-01-08,52,NKE,Nike,Fashion
+2023-01-15,54,NKE,Nike,Fashion
+2023-01-22,50,NKE,Nike,Fashion
+2023-01-29,54,NKE,Nike,Fashion
+2023-02-05,52,NKE,Nike,Fashion
+2023-02-12,50,NKE,Nike,Fashion
+2023-02-19,52,NKE,Nike,Fashion
+2023-02-26,51,NKE,Nike,Fashion
+2023-03-05,55,NKE,Nike,Fashion
+2023-03-12,51,NKE,Nike,Fashion
+2023-03-19,53,NKE,Nike,Fashion
+2023-03-26,51,NKE,Nike,Fashion
+2023-04-02,53,NKE,Nike,Fashion
+2023-04-09,53,NKE,Nike,Fashion
+2023-04-16,51,NKE,Nike,Fashion
+2023-04-23,49,NKE,Nike,Fashion
+2023-04-30,48,NKE,Nike,Fashion
+2023-05-07,48,NKE,Nike,Fashion
+2023-05-14,54,NKE,Nike,Fashion
+2023-05-21,49,NKE,Nike,Fashion
+2023-05-28,49,NKE,Nike,Fashion
+2023-06-04,45,NKE,Nike,Fashion
+2023-06-11,49,NKE,Nike,Fashion
+2023-06-18,48,NKE,Nike,Fashion
+2023-06-25,45,NKE,Nike,Fashion
+2023-07-02,49,NKE,Nike,Fashion
+2023-07-09,48,NKE,Nike,Fashion
+2023-07-16,50,NKE,Nike,Fashion
+2023-07-23,58,NKE,Nike,Fashion
+2023-07-30,59,NKE,Nike,Fashion
+2023-08-06,60,NKE,Nike,Fashion
+2023-08-13,55,NKE,Nike,Fashion
+2023-08-20,52,NKE,Nike,Fashion
+2023-08-27,52,NKE,Nike,Fashion
+2023-09-03,47,NKE,Nike,Fashion
+2023-09-10,45,NKE,Nike,Fashion
+2023-09-17,48,NKE,Nike,Fashion
+2023-09-24,47,NKE,Nike,Fashion
+2023-10-01,43,NKE,Nike,Fashion
+2023-10-08,47,NKE,Nike,Fashion
+2023-10-15,49,NKE,Nike,Fashion
+2023-10-22,45,NKE,Nike,Fashion
+2023-10-29,46,NKE,Nike,Fashion
+2023-11-05,53,NKE,Nike,Fashion
+2023-11-12,56,NKE,Nike,Fashion
+2023-11-19,80,NKE,Nike,Fashion
+2023-11-26,70,NKE,Nike,Fashion
+2023-12-03,67,NKE,Nike,Fashion
+2023-12-10,73,NKE,Nike,Fashion
+2023-12-17,68,NKE,Nike,Fashion
+2023-12-24,64,NKE,Nike,Fashion
+2023-12-31,49,NKE,Nike,Fashion
+2024-01-07,48,NKE,Nike,Fashion
+2024-01-14,40,NKE,Nike,Fashion
+2024-01-21,44,NKE,Nike,Fashion
+2024-01-28,45,NKE,Nike,Fashion
+2024-02-04,47,NKE,Nike,Fashion
+2024-02-11,46,NKE,Nike,Fashion
+2024-02-18,50,NKE,Nike,Fashion
+2024-02-25,46,NKE,Nike,Fashion
+2024-03-03,46,NKE,Nike,Fashion
+2024-03-10,47,NKE,Nike,Fashion
+2024-03-17,45,NKE,Nike,Fashion
+2024-03-24,45,NKE,Nike,Fashion
+2024-03-31,45,NKE,Nike,Fashion
+2024-04-07,43,NKE,Nike,Fashion
+2024-04-14,48,NKE,Nike,Fashion
+2024-04-21,48,NKE,Nike,Fashion
+2024-04-28,47,NKE,Nike,Fashion
+2024-05-05,44,NKE,Nike,Fashion
+2024-05-12,44,NKE,Nike,Fashion
+2024-05-19,43,NKE,Nike,Fashion
+2024-05-26,43,NKE,Nike,Fashion
+2024-06-02,43,NKE,Nike,Fashion
+2024-06-09,44,NKE,Nike,Fashion
+2024-06-16,43,NKE,Nike,Fashion
+2024-06-23,42,NKE,Nike,Fashion
+2024-06-30,44,NKE,Nike,Fashion
+2024-07-07,46,NKE,Nike,Fashion
+2024-07-14,49,NKE,Nike,Fashion
+2024-07-21,48,NKE,Nike,Fashion
+2024-07-28,56,NKE,Nike,Fashion
+2024-08-04,57,NKE,Nike,Fashion
+2024-08-11,54,NKE,Nike,Fashion
+2024-08-18,50,NKE,Nike,Fashion
+2024-08-25,46,NKE,Nike,Fashion
+2024-09-01,43,NKE,Nike,Fashion
+2024-09-08,39,NKE,Nike,Fashion
+2024-09-15,43,NKE,Nike,Fashion
+2024-09-22,41,NKE,Nike,Fashion
+2024-09-29,41,NKE,Nike,Fashion
+2024-10-06,41,NKE,Nike,Fashion
+2024-10-13,42,NKE,Nike,Fashion
+2024-10-20,41,NKE,Nike,Fashion
+2024-10-27,40,NKE,Nike,Fashion
+2024-11-03,41,NKE,Nike,Fashion
+2024-11-10,47,NKE,Nike,Fashion
+2024-11-17,56,NKE,Nike,Fashion
+2024-11-24,75,NKE,Nike,Fashion
+2024-12-01,66,NKE,Nike,Fashion
+2024-12-08,61,NKE,Nike,Fashion
+2024-12-15,62,NKE,Nike,Fashion
+2024-12-22,60,NKE,Nike,Fashion
+2024-12-29,47,NKE,Nike,Fashion
+2025-01-05,43,NKE,Nike,Fashion
+2025-01-12,41,NKE,Nike,Fashion
+2025-01-19,41,NKE,Nike,Fashion
+2025-01-26,40,NKE,Nike,Fashion
+2025-02-02,42,NKE,Nike,Fashion
+2025-02-09,44,NKE,Nike,Fashion
+2025-02-16,42,NKE,Nike,Fashion
+2025-02-23,46,NKE,Nike,Fashion
+2025-03-02,48,NKE,Nike,Fashion
+2025-03-09,48,NKE,Nike,Fashion
+2025-03-16,48,NKE,Nike,Fashion
+2025-03-23,44,NKE,Nike,Fashion
+2025-03-30,43,NKE,Nike,Fashion
+2025-04-06,44,NKE,Nike,Fashion
+2025-04-13,45,NKE,Nike,Fashion
+2025-04-20,43,NKE,Nike,Fashion
+2025-04-27,41,NKE,Nike,Fashion
+2025-05-04,42,NKE,Nike,Fashion
+2025-05-11,41,NKE,Nike,Fashion
+2025-05-18,40,NKE,Nike,Fashion
+2025-05-25,42,NKE,Nike,Fashion
+2025-06-01,41,NKE,Nike,Fashion
+2025-06-08,41,NKE,Nike,Fashion
+2025-06-15,42,NKE,Nike,Fashion
+2025-06-22,41,NKE,Nike,Fashion
+2025-06-29,41,NKE,Nike,Fashion
+2025-07-06,44,NKE,Nike,Fashion
+2025-07-13,48,NKE,Nike,Fashion
+2025-07-20,55,NKE,Nike,Fashion
+2025-07-27,59,NKE,Nike,Fashion
+2025-08-03,56,NKE,Nike,Fashion
+2025-08-10,51,NKE,Nike,Fashion
+2025-08-17,47,NKE,Nike,Fashion
+2025-08-24,45,NKE,Nike,Fashion
+2025-08-31,43,NKE,Nike,Fashion
+2025-09-07,38,NKE,Nike,Fashion
+2025-09-14,34,NKE,Nike,Fashion
+2025-09-21,39,NKE,Nike,Fashion
+2025-09-28,36,NKE,Nike,Fashion
+2025-10-05,38,NKE,Nike,Fashion
+2025-10-12,38,NKE,Nike,Fashion
+2025-10-19,41,NKE,Nike,Fashion
+2025-10-26,39,NKE,Nike,Fashion
+2025-11-02,45,NKE,Nike,Fashion
+2025-11-09,49,NKE,Nike,Fashion
+2025-11-16,56,NKE,Nike,Fashion
+2025-11-23,72,NKE,Nike,Fashion
+2025-11-30,61,NKE,Nike,Fashion
+2025-12-07,62,NKE,Nike,Fashion
+2025-12-14,60,NKE,Nike,Fashion
+2025-12-21,60,NKE,Nike,Fashion
+2025-12-28,46,NKE,Nike,Fashion
+2026-01-04,45,NKE,Nike,Fashion
+2026-01-11,44,NKE,Nike,Fashion
+2026-01-18,41,NKE,Nike,Fashion
+2026-01-25,43,NKE,Nike,Fashion
+2026-02-01,44,NKE,Nike,Fashion
+2026-02-08,44,NKE,Nike,Fashion
+2026-02-15,47,NKE,Nike,Fashion
+2026-02-22,46,NKE,Nike,Fashion
+2026-03-01,48,NKE,Nike,Fashion
+2026-03-08,49,NKE,Nike,Fashion
+2026-03-15,50,NKE,Nike,Fashion
+2026-03-22,63,NKE,Nike,Fashion
+2026-03-29,86,NKE,Nike,Fashion
+2026-04-05,95,NKE,Nike,Fashion
+2026-04-12,100,NKE,Nike,Fashion
+2026-04-19,82,NKE,Nike,Fashion
+2026-04-26,72,NKE,Nike,Fashion
+2026-05-03,68,NKE,Nike,Fashion
+2026-05-10,76,NKE,Nike,Fashion
+2026-05-17,68,NKE,Nike,Fashion
+2026-05-24,60,NKE,Nike,Fashion
+2026-05-31,62,NKE,Nike,Fashion
+2026-06-07,64,NKE,Nike,Fashion
+2026-06-14,68,NKE,Nike,Fashion
+2026-06-21,61,NKE,Nike,Fashion
+2026-06-28,53,NKE,Nike,Fashion
+2026-07-05,52,NKE,Nike,Fashion
+2026-07-12,46,NKE,Nike,Fashion
+2026-07-19,55,NKE,Nike,Fashion
+2026-07-26,57,NKE,Nike,Fashion
+2026-08-02,57,NKE,Nike,Fashion
+2026-08-09,54,NKE,Nike,Fashion
+2026-08-16,52,NKE,Nike,Fashion
+2026-08-23,50,NKE,Nike,Fashion
+2026-08-30,47,NKE,Nike,Fashion
+2026-09-06,44,NKE,Nike,Fashion
+2026-09-13,40,NKE,Nike,Fashion
+2026-09-20,42,NKE,Nike,Fashion
+2026-09-27,40,NKE,Nike,Fashion
+2026-10-04,41,NKE,Nike,Fashion
+2026-10-11,41,NKE,Nike,Fashion
+2026-10-18,40,NKE,Nike,Fashion
+2026-10-25,40,NKE,Nike,Fashion
+2022-01-02,59,SBUX,Starbucks,Food & Beverage
+2022-01-09,52,SBUX,Starbucks,Food & Beverage
+2022-01-16,53,SBUX,Starbucks,Food & Beverage
+2022-01-23,49,SBUX,Starbucks,Food & Beverage
+2022-01-30,49,SBUX,Starbucks,Food & Beverage
+2022-02-06,50,SBUX,Starbucks,Food & Beverage
+2022-02-13,47,SBUX,Starbucks,Food & Beverage
+2022-02-20,49,SBUX,Starbucks,Food & Beverage
+2022-02-27,49,SBUX,Starbucks,Food & Beverage
+2022-03-06,50,SBUX,Starbucks,Food & Beverage
+2022-03-13,51,SBUX,Starbucks,Food & Beverage
+2022-03-20,49,SBUX,Starbucks,Food & Beverage
+2022-03-27,43,SBUX,Starbucks,Food & Beverage
+2022-04-03,44,SBUX,Starbucks,Food & Beverage
+2022-04-10,46,SBUX,Starbucks,Food & Beverage
+2022-04-17,50,SBUX,Starbucks,Food & Beverage
+2022-04-24,50,SBUX,Starbucks,Food & Beverage
+2022-05-01,48,SBUX,Starbucks,Food & Beverage
+2022-05-08,50,SBUX,Starbucks,Food & Beverage
+2022-05-15,49,SBUX,Starbucks,Food & Beverage
+2022-05-22,51,SBUX,Starbucks,Food & Beverage
+2022-05-29,54,SBUX,Starbucks,Food & Beverage
+2022-06-05,52,SBUX,Starbucks,Food & Beverage
+2022-06-12,55,SBUX,Starbucks,Food & Beverage
+2022-06-19,54,SBUX,Starbucks,Food & Beverage
+2022-06-26,52,SBUX,Starbucks,Food & Beverage
+2022-07-03,54,SBUX,Starbucks,Food & Beverage
+2022-07-10,57,SBUX,Starbucks,Food & Beverage
+2022-07-17,54,SBUX,Starbucks,Food & Beverage
+2022-07-24,54,SBUX,Starbucks,Food & Beverage
+2022-07-31,51,SBUX,Starbucks,Food & Beverage
+2022-08-07,51,SBUX,Starbucks,Food & Beverage
+2022-08-14,53,SBUX,Starbucks,Food & Beverage
+2022-08-21,54,SBUX,Starbucks,Food & Beverage
+2022-08-28,59,SBUX,Starbucks,Food & Beverage
+2022-09-04,54,SBUX,Starbucks,Food & Beverage
+2022-09-11,52,SBUX,Starbucks,Food & Beverage
+2022-09-18,48,SBUX,Starbucks,Food & Beverage
+2022-09-25,51,SBUX,Starbucks,Food & Beverage
+2022-10-02,48,SBUX,Starbucks,Food & Beverage
+2022-10-09,51,SBUX,Starbucks,Food & Beverage
+2022-10-16,48,SBUX,Starbucks,Food & Beverage
+2022-10-23,45,SBUX,Starbucks,Food & Beverage
+2022-10-30,57,SBUX,Starbucks,Food & Beverage
+2022-11-06,56,SBUX,Starbucks,Food & Beverage
+2022-11-13,72,SBUX,Starbucks,Food & Beverage
+2022-11-20,66,SBUX,Starbucks,Food & Beverage
+2022-11-27,50,SBUX,Starbucks,Food & Beverage
+2022-12-04,52,SBUX,Starbucks,Food & Beverage
+2022-12-11,56,SBUX,Starbucks,Food & Beverage
+2022-12-18,60,SBUX,Starbucks,Food & Beverage
+2022-12-25,74,SBUX,Starbucks,Food & Beverage
+2023-01-01,53,SBUX,Starbucks,Food & Beverage
+2023-01-08,47,SBUX,Starbucks,Food & Beverage
+2023-01-15,48,SBUX,Starbucks,Food & Beverage
+2023-01-22,43,SBUX,Starbucks,Food & Beverage
+2023-01-29,47,SBUX,Starbucks,Food & Beverage
+2023-02-05,45,SBUX,Starbucks,Food & Beverage
+2023-02-12,48,SBUX,Starbucks,Food & Beverage
+2023-02-19,50,SBUX,Starbucks,Food & Beverage
+2023-02-26,45,SBUX,Starbucks,Food & Beverage
+2023-03-05,49,SBUX,Starbucks,Food & Beverage
+2023-03-12,48,SBUX,Starbucks,Food & Beverage
+2023-03-19,46,SBUX,Starbucks,Food & Beverage
+2023-03-26,50,SBUX,Starbucks,Food & Beverage
+2023-04-02,51,SBUX,Starbucks,Food & Beverage
+2023-04-09,53,SBUX,Starbucks,Food & Beverage
+2023-04-16,47,SBUX,Starbucks,Food & Beverage
+2023-04-23,48,SBUX,Starbucks,Food & Beverage
+2023-04-30,45,SBUX,Starbucks,Food & Beverage
+2023-05-07,51,SBUX,Starbucks,Food & Beverage
+2023-05-14,50,SBUX,Starbucks,Food & Beverage
+2023-05-21,47,SBUX,Starbucks,Food & Beverage
+2023-05-28,50,SBUX,Starbucks,Food & Beverage
+2023-06-04,48,SBUX,Starbucks,Food & Beverage
+2023-06-11,50,SBUX,Starbucks,Food & Beverage
+2023-06-18,49,SBUX,Starbucks,Food & Beverage
+2023-06-25,48,SBUX,Starbucks,Food & Beverage
+2023-07-02,53,SBUX,Starbucks,Food & Beverage
+2023-07-09,46,SBUX,Starbucks,Food & Beverage
+2023-07-16,50,SBUX,Starbucks,Food & Beverage
+2023-07-23,50,SBUX,Starbucks,Food & Beverage
+2023-07-30,49,SBUX,Starbucks,Food & Beverage
+2023-08-06,49,SBUX,Starbucks,Food & Beverage
+2023-08-13,49,SBUX,Starbucks,Food & Beverage
+2023-08-20,59,SBUX,Starbucks,Food & Beverage
+2023-08-27,54,SBUX,Starbucks,Food & Beverage
+2023-09-03,61,SBUX,Starbucks,Food & Beverage
+2023-09-10,55,SBUX,Starbucks,Food & Beverage
+2023-09-17,53,SBUX,Starbucks,Food & Beverage
+2023-09-24,54,SBUX,Starbucks,Food & Beverage
+2023-10-01,50,SBUX,Starbucks,Food & Beverage
+2023-10-08,50,SBUX,Starbucks,Food & Beverage
+2023-10-15,50,SBUX,Starbucks,Food & Beverage
+2023-10-22,54,SBUX,Starbucks,Food & Beverage
+2023-10-29,62,SBUX,Starbucks,Food & Beverage
+2023-11-05,60,SBUX,Starbucks,Food & Beverage
+2023-11-12,68,SBUX,Starbucks,Food & Beverage
+2023-11-19,63,SBUX,Starbucks,Food & Beverage
+2023-11-26,49,SBUX,Starbucks,Food & Beverage
+2023-12-03,51,SBUX,Starbucks,Food & Beverage
+2023-12-10,54,SBUX,Starbucks,Food & Beverage
+2023-12-17,57,SBUX,Starbucks,Food & Beverage
+2023-12-24,77,SBUX,Starbucks,Food & Beverage
+2023-12-31,68,SBUX,Starbucks,Food & Beverage
+2024-01-07,48,SBUX,Starbucks,Food & Beverage
+2024-01-14,44,SBUX,Starbucks,Food & Beverage
+2024-01-21,43,SBUX,Starbucks,Food & Beverage
+2024-01-28,43,SBUX,Starbucks,Food & Beverage
+2024-02-04,36,SBUX,Starbucks,Food & Beverage
+2024-02-11,39,SBUX,Starbucks,Food & Beverage
+2024-02-18,42,SBUX,Starbucks,Food & Beverage
+2024-02-25,40,SBUX,Starbucks,Food & Beverage
+2024-03-03,41,SBUX,Starbucks,Food & Beverage
+2024-03-10,42,SBUX,Starbucks,Food & Beverage
+2024-03-17,41,SBUX,Starbucks,Food & Beverage
+2024-03-24,40,SBUX,Starbucks,Food & Beverage
+2024-03-31,42,SBUX,Starbucks,Food & Beverage
+2024-04-07,38,SBUX,Starbucks,Food & Beverage
+2024-04-14,40,SBUX,Starbucks,Food & Beverage
+2024-04-21,41,SBUX,Starbucks,Food & Beverage
+2024-04-28,41,SBUX,Starbucks,Food & Beverage
+2024-05-05,53,SBUX,Starbucks,Food & Beverage
+2024-05-12,45,SBUX,Starbucks,Food & Beverage
+2024-05-19,42,SBUX,Starbucks,Food & Beverage
+2024-05-26,44,SBUX,Starbucks,Food & Beverage
+2024-06-02,41,SBUX,Starbucks,Food & Beverage
+2024-06-09,40,SBUX,Starbucks,Food & Beverage
+2024-06-16,41,SBUX,Starbucks,Food & Beverage
+2024-06-23,44,SBUX,Starbucks,Food & Beverage
+2024-06-30,45,SBUX,Starbucks,Food & Beverage
+2024-07-07,42,SBUX,Starbucks,Food & Beverage
+2024-07-14,44,SBUX,Starbucks,Food & Beverage
+2024-07-21,40,SBUX,Starbucks,Food & Beverage
+2024-07-28,43,SBUX,Starbucks,Food & Beverage
+2024-08-04,43,SBUX,Starbucks,Food & Beverage
+2024-08-11,44,SBUX,Starbucks,Food & Beverage
+2024-08-18,56,SBUX,Starbucks,Food & Beverage
+2024-08-25,46,SBUX,Starbucks,Food & Beverage
+2024-09-01,43,SBUX,Starbucks,Food & Beverage
+2024-09-08,43,SBUX,Starbucks,Food & Beverage
+2024-09-15,43,SBUX,Starbucks,Food & Beverage
+2024-09-22,39,SBUX,Starbucks,Food & Beverage
+2024-09-29,41,SBUX,Starbucks,Food & Beverage
+2024-10-06,39,SBUX,Starbucks,Food & Beverage
+2024-10-13,38,SBUX,Starbucks,Food & Beverage
+2024-10-20,41,SBUX,Starbucks,Food & Beverage
+2024-10-27,42,SBUX,Starbucks,Food & Beverage
+2024-11-03,50,SBUX,Starbucks,Food & Beverage
+2024-11-10,58,SBUX,Starbucks,Food & Beverage
+2024-11-17,43,SBUX,Starbucks,Food & Beverage
+2024-11-24,56,SBUX,Starbucks,Food & Beverage
+2024-12-01,43,SBUX,Starbucks,Food & Beverage
+2024-12-08,44,SBUX,Starbucks,Food & Beverage
+2024-12-15,46,SBUX,Starbucks,Food & Beverage
+2024-12-22,70,SBUX,Starbucks,Food & Beverage
+2024-12-29,53,SBUX,Starbucks,Food & Beverage
+2025-01-05,41,SBUX,Starbucks,Food & Beverage
+2025-01-12,41,SBUX,Starbucks,Food & Beverage
+2025-01-19,43,SBUX,Starbucks,Food & Beverage
+2025-01-26,44,SBUX,Starbucks,Food & Beverage
+2025-02-02,40,SBUX,Starbucks,Food & Beverage
+2025-02-09,47,SBUX,Starbucks,Food & Beverage
+2025-02-16,40,SBUX,Starbucks,Food & Beverage
+2025-02-23,43,SBUX,Starbucks,Food & Beverage
+2025-03-02,41,SBUX,Starbucks,Food & Beverage
+2025-03-09,42,SBUX,Starbucks,Food & Beverage
+2025-03-16,40,SBUX,Starbucks,Food & Beverage
+2025-03-23,41,SBUX,Starbucks,Food & Beverage
+2025-03-30,38,SBUX,Starbucks,Food & Beverage
+2025-04-06,37,SBUX,Starbucks,Food & Beverage
+2025-04-13,43,SBUX,Starbucks,Food & Beverage
+2025-04-20,43,SBUX,Starbucks,Food & Beverage
+2025-04-27,40,SBUX,Starbucks,Food & Beverage
+2025-05-04,41,SBUX,Starbucks,Food & Beverage
+2025-05-11,42,SBUX,Starbucks,Food & Beverage
+2025-05-18,44,SBUX,Starbucks,Food & Beverage
+2025-05-25,43,SBUX,Starbucks,Food & Beverage
+2025-06-01,41,SBUX,Starbucks,Food & Beverage
+2025-06-08,39,SBUX,Starbucks,Food & Beverage
+2025-06-15,40,SBUX,Starbucks,Food & Beverage
+2025-06-22,41,SBUX,Starbucks,Food & Beverage
+2025-06-29,42,SBUX,Starbucks,Food & Beverage
+2025-07-06,41,SBUX,Starbucks,Food & Beverage
+2025-07-13,43,SBUX,Starbucks,Food & Beverage
+2025-07-20,45,SBUX,Starbucks,Food & Beverage
+2025-07-27,46,SBUX,Starbucks,Food & Beverage
+2025-08-03,43,SBUX,Starbucks,Food & Beverage
+2025-08-10,42,SBUX,Starbucks,Food & Beverage
+2025-08-17,44,SBUX,Starbucks,Food & Beverage
+2025-08-24,59,SBUX,Starbucks,Food & Beverage
+2025-08-31,48,SBUX,Starbucks,Food & Beverage
+2025-09-07,42,SBUX,Starbucks,Food & Beverage
+2025-09-14,43,SBUX,Starbucks,Food & Beverage
+2025-09-21,53,SBUX,Starbucks,Food & Beverage
+2025-09-28,51,SBUX,Starbucks,Food & Beverage
+2025-10-05,44,SBUX,Starbucks,Food & Beverage
+2025-10-12,44,SBUX,Starbucks,Food & Beverage
+2025-10-19,44,SBUX,Starbucks,Food & Beverage
+2025-10-26,44,SBUX,Starbucks,Food & Beverage
+2025-11-02,100,SBUX,Starbucks,Food & Beverage
+2025-11-09,85,SBUX,Starbucks,Food & Beverage
+2025-11-16,54,SBUX,Starbucks,Food & Beverage
+2025-11-23,60,SBUX,Starbucks,Food & Beverage
+2025-11-30,50,SBUX,Starbucks,Food & Beverage
+2025-12-07,54,SBUX,Starbucks,Food & Beverage
+2025-12-14,49,SBUX,Starbucks,Food & Beverage
+2025-12-21,74,SBUX,Starbucks,Food & Beverage
+2025-12-28,57,SBUX,Starbucks,Food & Beverage
+2026-01-04,45,SBUX,Starbucks,Food & Beverage
+2026-01-11,43,SBUX,Starbucks,Food & Beverage
+2026-01-18,43,SBUX,Starbucks,Food & Beverage
+2026-01-25,43,SBUX,Starbucks,Food & Beverage
+2026-02-01,44,SBUX,Starbucks,Food & Beverage
+2026-02-08,44,SBUX,Starbucks,Food & Beverage
+2026-02-15,42,SBUX,Starbucks,Food & Beverage
+2026-02-22,40,SBUX,Starbucks,Food & Beverage
+2026-03-01,46,SBUX,Starbucks,Food & Beverage
+2026-03-08,46,SBUX,Starbucks,Food & Beverage
+2026-03-15,41,SBUX,Starbucks,Food & Beverage
+2026-03-22,50,SBUX,Starbucks,Food & Beverage
+2026-03-29,46,SBUX,Starbucks,Food & Beverage
+2026-04-05,50,SBUX,Starbucks,Food & Beverage
+2026-04-12,46,SBUX,Starbucks,Food & Beverage
+2026-04-19,44,SBUX,Starbucks,Food & Beverage
+2026-04-26,42,SBUX,Starbucks,Food & Beverage
+2026-05-03,46,SBUX,Starbucks,Food & Beverage
+2026-05-10,49,SBUX,Starbucks,Food & Beverage
+2026-05-17,49,SBUX,Starbucks,Food & Beverage
+2026-05-24,43,SBUX,Starbucks,Food & Beverage
+2026-05-31,44,SBUX,Starbucks,Food & Beverage
+2026-06-07,47,SBUX,Starbucks,Food & Beverage
+2026-06-14,43,SBUX,Starbucks,Food & Beverage
+2026-06-21,44,SBUX,Starbucks,Food & Beverage
+2026-06-28,47,SBUX,Starbucks,Food & Beverage
+2026-07-05,49,SBUX,Starbucks,Food & Beverage
+2026-07-12,47,SBUX,Starbucks,Food & Beverage
+2026-07-19,43,SBUX,Starbucks,Food & Beverage
+2026-07-26,44,SBUX,Starbucks,Food & Beverage
+2026-08-02,42,SBUX,Starbucks,Food & Beverage
+2026-08-09,51,SBUX,Starbucks,Food & Beverage
+2026-08-16,52,SBUX,Starbucks,Food & Beverage
+2026-08-23,61,SBUX,Starbucks,Food & Beverage
+2026-08-30,49,SBUX,Starbucks,Food & Beverage
+2026-09-06,49,SBUX,Starbucks,Food & Beverage
+2026-09-13,60,SBUX,Starbucks,Food & Beverage
+2026-09-20,48,SBUX,Starbucks,Food & Beverage
+2026-09-27,46,SBUX,Starbucks,Food & Beverage
+2026-10-04,46,SBUX,Starbucks,Food & Beverage
+2026-10-11,43,SBUX,Starbucks,Food & Beverage
+2026-10-18,45,SBUX,Starbucks,Food & Beverage
+2026-10-25,42,SBUX,Starbucks,Food & Beverage
+2022-01-02,19,ULTA,Ulta Beauty,Beauty
+2022-01-09,19,ULTA,Ulta Beauty,Beauty
+2022-01-16,16,ULTA,Ulta Beauty,Beauty
+2022-01-23,18,ULTA,Ulta Beauty,Beauty
+2022-01-30,17,ULTA,Ulta Beauty,Beauty
+2022-02-06,19,ULTA,Ulta Beauty,Beauty
+2022-02-13,19,ULTA,Ulta Beauty,Beauty
+2022-02-20,20,ULTA,Ulta Beauty,Beauty
+2022-02-27,21,ULTA,Ulta Beauty,Beauty
+2022-03-06,24,ULTA,Ulta Beauty,Beauty
+2022-03-13,27,ULTA,Ulta Beauty,Beauty
+2022-03-20,23,ULTA,Ulta Beauty,Beauty
+2022-03-27,20,ULTA,Ulta Beauty,Beauty
+2022-04-03,19,ULTA,Ulta Beauty,Beauty
+2022-04-10,20,ULTA,Ulta Beauty,Beauty
+2022-04-17,20,ULTA,Ulta Beauty,Beauty
+2022-04-24,21,ULTA,Ulta Beauty,Beauty
+2022-05-01,26,ULTA,Ulta Beauty,Beauty
+2022-05-08,21,ULTA,Ulta Beauty,Beauty
+2022-05-15,19,ULTA,Ulta Beauty,Beauty
+2022-05-22,20,ULTA,Ulta Beauty,Beauty
+2022-05-29,21,ULTA,Ulta Beauty,Beauty
+2022-06-05,20,ULTA,Ulta Beauty,Beauty
+2022-06-12,20,ULTA,Ulta Beauty,Beauty
+2022-06-19,21,ULTA,Ulta Beauty,Beauty
+2022-06-26,20,ULTA,Ulta Beauty,Beauty
+2022-07-03,20,ULTA,Ulta Beauty,Beauty
+2022-07-10,21,ULTA,Ulta Beauty,Beauty
+2022-07-17,22,ULTA,Ulta Beauty,Beauty
+2022-07-24,21,ULTA,Ulta Beauty,Beauty
+2022-07-31,20,ULTA,Ulta Beauty,Beauty
+2022-08-07,22,ULTA,Ulta Beauty,Beauty
+2022-08-14,20,ULTA,Ulta Beauty,Beauty
+2022-08-21,23,ULTA,Ulta Beauty,Beauty
+2022-08-28,24,ULTA,Ulta Beauty,Beauty
+2022-09-04,22,ULTA,Ulta Beauty,Beauty
+2022-09-11,21,ULTA,Ulta Beauty,Beauty
+2022-09-18,18,ULTA,Ulta Beauty,Beauty
+2022-09-25,19,ULTA,Ulta Beauty,Beauty
+2022-10-02,21,ULTA,Ulta Beauty,Beauty
+2022-10-09,21,ULTA,Ulta Beauty,Beauty
+2022-10-16,21,ULTA,Ulta Beauty,Beauty
+2022-10-23,20,ULTA,Ulta Beauty,Beauty
+2022-10-30,20,ULTA,Ulta Beauty,Beauty
+2022-11-06,21,ULTA,Ulta Beauty,Beauty
+2022-11-13,24,ULTA,Ulta Beauty,Beauty
+2022-11-20,42,ULTA,Ulta Beauty,Beauty
+2022-11-27,30,ULTA,Ulta Beauty,Beauty
+2022-12-04,28,ULTA,Ulta Beauty,Beauty
+2022-12-11,32,ULTA,Ulta Beauty,Beauty
+2022-12-18,42,ULTA,Ulta Beauty,Beauty
+2022-12-25,36,ULTA,Ulta Beauty,Beauty
+2023-01-01,26,ULTA,Ulta Beauty,Beauty
+2023-01-08,23,ULTA,Ulta Beauty,Beauty
+2023-01-15,23,ULTA,Ulta Beauty,Beauty
+2023-01-22,20,ULTA,Ulta Beauty,Beauty
+2023-01-29,21,ULTA,Ulta Beauty,Beauty
+2023-02-05,22,ULTA,Ulta Beauty,Beauty
+2023-02-12,22,ULTA,Ulta Beauty,Beauty
+2023-02-19,22,ULTA,Ulta Beauty,Beauty
+2023-02-26,23,ULTA,Ulta Beauty,Beauty
+2023-03-05,30,ULTA,Ulta Beauty,Beauty
+2023-03-12,33,ULTA,Ulta Beauty,Beauty
+2023-03-19,27,ULTA,Ulta Beauty,Beauty
+2023-03-26,25,ULTA,Ulta Beauty,Beauty
+2023-04-02,24,ULTA,Ulta Beauty,Beauty
+2023-04-09,22,ULTA,Ulta Beauty,Beauty
+2023-04-16,22,ULTA,Ulta Beauty,Beauty
+2023-04-23,21,ULTA,Ulta Beauty,Beauty
+2023-04-30,20,ULTA,Ulta Beauty,Beauty
+2023-05-07,23,ULTA,Ulta Beauty,Beauty
+2023-05-14,23,ULTA,Ulta Beauty,Beauty
+2023-05-21,21,ULTA,Ulta Beauty,Beauty
+2023-05-28,22,ULTA,Ulta Beauty,Beauty
+2023-06-04,21,ULTA,Ulta Beauty,Beauty
+2023-06-11,21,ULTA,Ulta Beauty,Beauty
+2023-06-18,20,ULTA,Ulta Beauty,Beauty
+2023-06-25,23,ULTA,Ulta Beauty,Beauty
+2023-07-02,22,ULTA,Ulta Beauty,Beauty
+2023-07-09,21,ULTA,Ulta Beauty,Beauty
+2023-07-16,19,ULTA,Ulta Beauty,Beauty
+2023-07-23,21,ULTA,Ulta Beauty,Beauty
+2023-07-30,21,ULTA,Ulta Beauty,Beauty
+2023-08-06,21,ULTA,Ulta Beauty,Beauty
+2023-08-13,23,ULTA,Ulta Beauty,Beauty
+2023-08-20,27,ULTA,Ulta Beauty,Beauty
+2023-08-27,28,ULTA,Ulta Beauty,Beauty
+2023-09-03,24,ULTA,Ulta Beauty,Beauty
+2023-09-10,23,ULTA,Ulta Beauty,Beauty
+2023-09-17,21,ULTA,Ulta Beauty,Beauty
+2023-09-24,21,ULTA,Ulta Beauty,Beauty
+2023-10-01,21,ULTA,Ulta Beauty,Beauty
+2023-10-08,22,ULTA,Ulta Beauty,Beauty
+2023-10-15,19,ULTA,Ulta Beauty,Beauty
+2023-10-22,20,ULTA,Ulta Beauty,Beauty
+2023-10-29,20,ULTA,Ulta Beauty,Beauty
+2023-11-05,26,ULTA,Ulta Beauty,Beauty
+2023-11-12,26,ULTA,Ulta Beauty,Beauty
+2023-11-19,48,ULTA,Ulta Beauty,Beauty
+2023-11-26,35,ULTA,Ulta Beauty,Beauty
+2023-12-03,30,ULTA,Ulta Beauty,Beauty
+2023-12-10,34,ULTA,Ulta Beauty,Beauty
+2023-12-17,44,ULTA,Ulta Beauty,Beauty
+2023-12-24,40,ULTA,Ulta Beauty,Beauty
+2023-12-31,29,ULTA,Ulta Beauty,Beauty
+2024-01-07,23,ULTA,Ulta Beauty,Beauty
+2024-01-14,23,ULTA,Ulta Beauty,Beauty
+2024-01-21,22,ULTA,Ulta Beauty,Beauty
+2024-01-28,21,ULTA,Ulta Beauty,Beauty
+2024-02-04,22,ULTA,Ulta Beauty,Beauty
+2024-02-11,22,ULTA,Ulta Beauty,Beauty
+2024-02-18,24,ULTA,Ulta Beauty,Beauty
+2024-02-25,23,ULTA,Ulta Beauty,Beauty
+2024-03-03,26,ULTA,Ulta Beauty,Beauty
+2024-03-10,30,ULTA,Ulta Beauty,Beauty
+2024-03-17,24,ULTA,Ulta Beauty,Beauty
+2024-03-24,24,ULTA,Ulta Beauty,Beauty
+2024-03-31,21,ULTA,Ulta Beauty,Beauty
+2024-04-07,22,ULTA,Ulta Beauty,Beauty
+2024-04-14,22,ULTA,Ulta Beauty,Beauty
+2024-04-21,23,ULTA,Ulta Beauty,Beauty
+2024-04-28,20,ULTA,Ulta Beauty,Beauty
+2024-05-05,23,ULTA,Ulta Beauty,Beauty
+2024-05-12,22,ULTA,Ulta Beauty,Beauty
+2024-05-19,21,ULTA,Ulta Beauty,Beauty
+2024-05-26,20,ULTA,Ulta Beauty,Beauty
+2024-06-02,22,ULTA,Ulta Beauty,Beauty
+2024-06-09,21,ULTA,Ulta Beauty,Beauty
+2024-06-16,22,ULTA,Ulta Beauty,Beauty
+2024-06-23,24,ULTA,Ulta Beauty,Beauty
+2024-06-30,24,ULTA,Ulta Beauty,Beauty
+2024-07-07,22,ULTA,Ulta Beauty,Beauty
+2024-07-14,21,ULTA,Ulta Beauty,Beauty
+2024-07-21,20,ULTA,Ulta Beauty,Beauty
+2024-07-28,21,ULTA,Ulta Beauty,Beauty
+2024-08-04,21,ULTA,Ulta Beauty,Beauty
+2024-08-11,24,ULTA,Ulta Beauty,Beauty
+2024-08-18,22,ULTA,Ulta Beauty,Beauty
+2024-08-25,25,ULTA,Ulta Beauty,Beauty
+2024-09-01,29,ULTA,Ulta Beauty,Beauty
+2024-09-08,26,ULTA,Ulta Beauty,Beauty
+2024-09-15,24,ULTA,Ulta Beauty,Beauty
+2024-09-22,19,ULTA,Ulta Beauty,Beauty
+2024-09-29,21,ULTA,Ulta Beauty,Beauty
+2024-10-06,20,ULTA,Ulta Beauty,Beauty
+2024-10-13,21,ULTA,Ulta Beauty,Beauty
+2024-10-20,20,ULTA,Ulta Beauty,Beauty
+2024-10-27,20,ULTA,Ulta Beauty,Beauty
+2024-11-03,21,ULTA,Ulta Beauty,Beauty
+2024-11-10,24,ULTA,Ulta Beauty,Beauty
+2024-11-17,25,ULTA,Ulta Beauty,Beauty
+2024-11-24,44,ULTA,Ulta Beauty,Beauty
+2024-12-01,31,ULTA,Ulta Beauty,Beauty
+2024-12-08,30,ULTA,Ulta Beauty,Beauty
+2024-12-15,34,ULTA,Ulta Beauty,Beauty
+2024-12-22,45,ULTA,Ulta Beauty,Beauty
+2024-12-29,30,ULTA,Ulta Beauty,Beauty
+2025-01-05,20,ULTA,Ulta Beauty,Beauty
+2025-01-12,20,ULTA,Ulta Beauty,Beauty
+2025-01-19,18,ULTA,Ulta Beauty,Beauty
+2025-01-26,20,ULTA,Ulta Beauty,Beauty
+2025-02-02,19,ULTA,Ulta Beauty,Beauty
+2025-02-09,22,ULTA,Ulta Beauty,Beauty
+2025-02-16,23,ULTA,Ulta Beauty,Beauty
+2025-02-23,23,ULTA,Ulta Beauty,Beauty
+2025-03-02,26,ULTA,Ulta Beauty,Beauty
+2025-03-09,28,ULTA,Ulta Beauty,Beauty
+2025-03-16,21,ULTA,Ulta Beauty,Beauty
+2025-03-23,19,ULTA,Ulta Beauty,Beauty
+2025-03-30,18,ULTA,Ulta Beauty,Beauty
+2025-04-06,21,ULTA,Ulta Beauty,Beauty
+2025-04-13,21,ULTA,Ulta Beauty,Beauty
+2025-04-20,23,ULTA,Ulta Beauty,Beauty
+2025-04-27,40,ULTA,Ulta Beauty,Beauty
+2025-05-04,26,ULTA,Ulta Beauty,Beauty
+2025-05-11,24,ULTA,Ulta Beauty,Beauty
+2025-05-18,22,ULTA,Ulta Beauty,Beauty
+2025-05-25,24,ULTA,Ulta Beauty,Beauty
+2025-06-01,22,ULTA,Ulta Beauty,Beauty
+2025-06-08,19,ULTA,Ulta Beauty,Beauty
+2025-06-15,21,ULTA,Ulta Beauty,Beauty
+2025-06-22,22,ULTA,Ulta Beauty,Beauty
+2025-06-29,24,ULTA,Ulta Beauty,Beauty
+2025-07-06,25,ULTA,Ulta Beauty,Beauty
+2025-07-13,23,ULTA,Ulta Beauty,Beauty
+2025-07-20,22,ULTA,Ulta Beauty,Beauty
+2025-07-27,24,ULTA,Ulta Beauty,Beauty
+2025-08-03,23,ULTA,Ulta Beauty,Beauty
+2025-08-10,21,ULTA,Ulta Beauty,Beauty
+2025-08-17,23,ULTA,Ulta Beauty,Beauty
+2025-08-24,24,ULTA,Ulta Beauty,Beauty
+2025-08-31,27,ULTA,Ulta Beauty,Beauty
+2025-09-07,23,ULTA,Ulta Beauty,Beauty
+2025-09-14,22,ULTA,Ulta Beauty,Beauty
+2025-09-21,20,ULTA,Ulta Beauty,Beauty
+2025-09-28,22,ULTA,Ulta Beauty,Beauty
+2025-10-05,23,ULTA,Ulta Beauty,Beauty
+2025-10-12,21,ULTA,Ulta Beauty,Beauty
+2025-10-19,21,ULTA,Ulta Beauty,Beauty
+2025-10-26,20,ULTA,Ulta Beauty,Beauty
+2025-11-02,24,ULTA,Ulta Beauty,Beauty
+2025-11-09,26,ULTA,Ulta Beauty,Beauty
+2025-11-16,27,ULTA,Ulta Beauty,Beauty
+2025-11-23,44,ULTA,Ulta Beauty,Beauty
+2025-11-30,34,ULTA,Ulta Beauty,Beauty
+2025-12-07,35,ULTA,Ulta Beauty,Beauty
+2025-12-14,43,ULTA,Ulta Beauty,Beauty
+2025-12-21,67,ULTA,Ulta Beauty,Beauty
+2025-12-28,40,ULTA,Ulta Beauty,Beauty
+2026-01-04,32,ULTA,Ulta Beauty,Beauty
+2026-01-11,38,ULTA,Ulta Beauty,Beauty
+2026-01-18,100,ULTA,Ulta Beauty,Beauty
+2026-01-25,23,ULTA,Ulta Beauty,Beauty
+2026-02-01,23,ULTA,Ulta Beauty,Beauty
+2026-02-08,22,ULTA,Ulta Beauty,Beauty
+2026-02-15,22,ULTA,Ulta Beauty,Beauty
+2026-02-22,24,ULTA,Ulta Beauty,Beauty
+2026-03-01,28,ULTA,Ulta Beauty,Beauty
+2026-03-08,28,ULTA,Ulta Beauty,Beauty
+2026-03-15,28,ULTA,Ulta Beauty,Beauty
+2026-03-22,29,ULTA,Ulta Beauty,Beauty
+2026-03-29,30,ULTA,Ulta Beauty,Beauty
+2026-04-05,36,ULTA,Ulta Beauty,Beauty
+2026-04-12,45,ULTA,Ulta Beauty,Beauty
+2026-04-19,40,ULTA,Ulta Beauty,Beauty
+2026-04-26,27,ULTA,Ulta Beauty,Beauty
+2026-05-03,27,ULTA,Ulta Beauty,Beauty
+2026-05-10,31,ULTA,Ulta Beauty,Beauty
+2026-05-17,31,ULTA,Ulta Beauty,Beauty
+2026-05-24,27,ULTA,Ulta Beauty,Beauty
+2026-05-31,26,ULTA,Ulta Beauty,Beauty
+2026-06-07,29,ULTA,Ulta Beauty,Beauty
+2026-06-14,27,ULTA,Ulta Beauty,Beauty
+2026-06-21,29,ULTA,Ulta Beauty,Beauty
+2026-06-28,25,ULTA,Ulta Beauty,Beauty
+2026-07-05,26,ULTA,Ulta Beauty,Beauty
+2026-07-12,26,ULTA,Ulta Beauty,Beauty
+2026-07-19,22,ULTA,Ulta Beauty,Beauty
+2026-07-26,26,ULTA,Ulta Beauty,Beauty
+2026-08-02,23,ULTA,Ulta Beauty,Beauty
+2026-08-09,23,ULTA,Ulta Beauty,Beauty
+2026-08-16,25,ULTA,Ulta Beauty,Beauty
+2026-08-23,29,ULTA,Ulta Beauty,Beauty
+2026-08-30,31,ULTA,Ulta Beauty,Beauty
+2026-09-06,27,ULTA,Ulta Beauty,Beauty
+2026-09-13,24,ULTA,Ulta Beauty,Beauty
+2026-09-20,21,ULTA,Ulta Beauty,Beauty
+2026-09-27,21,ULTA,Ulta Beauty,Beauty
+2026-10-04,22,ULTA,Ulta Beauty,Beauty
+2026-10-11,23,ULTA,Ulta Beauty,Beauty
+2026-10-18,28,ULTA,Ulta Beauty,Beauty
+2026-10-25,26,ULTA,Ulta Beauty,Beauty
