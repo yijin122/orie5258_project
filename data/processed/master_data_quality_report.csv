@@ -1,0 +1,13 @@
+ticker,company,weeks,complete_wikipedia_weeks,missing_stock_prices,missing_stock_returns
+ABNB,Airbnb,252,252,0,0
+BBWI,Bath & Body Works,252,252,0,0
+CMG,Chipotle,252,252,0,0
+CROX,Crocs,252,252,0,0
+DUOL,Duolingo,252,252,0,0
+EL,Estée Lauder,252,252,0,0
+LULU,Lululemon,252,252,0,0
+MNST,Monster Beverage,252,252,0,0
+NFLX,Netflix,252,252,0,0
+NKE,Nike,252,252,0,0
+SBUX,Starbucks,252,252,0,0
+ULTA,Ulta Beauty,252,252,0,0
