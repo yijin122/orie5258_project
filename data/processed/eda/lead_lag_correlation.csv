@@ -1,0 +1,505 @@
+ticker,company,industry,signal,return_type,lag,pearson,spearman,observations
+ABNB,Airbnb,Digital Services,Google Trends,Absolute Return,-2,0.0066900059576940575,0.023281890523269837,144
+ABNB,Airbnb,Digital Services,Google Trends,Absolute Return,-1,0.08313988264442194,0.05888594164456234,144
+ABNB,Airbnb,Digital Services,Google Trends,Absolute Return,0,0.1453321375931664,0.11452857487340244,144
+ABNB,Airbnb,Digital Services,Google Trends,Absolute Return,1,0.14075414008236606,0.10917134508683803,143
+ABNB,Airbnb,Digital Services,Google Trends,Absolute Return,2,0.1925602363545888,0.14089326915218436,142
+ABNB,Airbnb,Digital Services,Google Trends,Absolute Return,3,0.14501376634619467,0.09407080782567746,141
+ABNB,Airbnb,Digital Services,Google Trends,Absolute Return,4,0.13720591435362617,0.07308827709868582,140
+ABNB,Airbnb,Digital Services,Google Trends,Excess Return,-2,0.009585455546588524,0.0006952817297644884,144
+ABNB,Airbnb,Digital Services,Google Trends,Excess Return,-1,0.07854054471684058,0.01532031187203601,144
+ABNB,Airbnb,Digital Services,Google Trends,Excess Return,0,0.12160035866923281,0.0734145165179648,144
+ABNB,Airbnb,Digital Services,Google Trends,Excess Return,1,0.12461503903350697,0.0761884828786237,143
+ABNB,Airbnb,Digital Services,Google Trends,Excess Return,2,0.14566744013699723,0.07147033368190096,142
+ABNB,Airbnb,Digital Services,Google Trends,Excess Return,3,0.1201403738742603,0.05531914893617021,141
+ABNB,Airbnb,Digital Services,Google Trends,Excess Return,4,0.12268389109040095,0.043987667009249755,140
+ABNB,Airbnb,Digital Services,Wikipedia,Absolute Return,-2,0.08748684437127098,0.09648742062535166,144
+ABNB,Airbnb,Digital Services,Wikipedia,Absolute Return,-1,0.10496758157519448,0.13681376095169198,144
+ABNB,Airbnb,Digital Services,Wikipedia,Absolute Return,0,-0.04187593808990441,-0.016666666666666666,144
+ABNB,Airbnb,Digital Services,Wikipedia,Absolute Return,1,-0.03909609633410858,-0.027409796775993957,143
+ABNB,Airbnb,Digital Services,Wikipedia,Absolute Return,2,-0.14061996829575385,-0.1260187220630733,142
+ABNB,Airbnb,Digital Services,Wikipedia,Absolute Return,3,-0.03639817907375943,-0.09436619718309858,141
+ABNB,Airbnb,Digital Services,Wikipedia,Absolute Return,4,0.034102635586238016,-0.02723316787299644,140
+ABNB,Airbnb,Digital Services,Wikipedia,Excess Return,-2,0.11435469246324244,0.13551161482195964,144
+ABNB,Airbnb,Digital Services,Wikipedia,Excess Return,-1,0.09208370894622231,0.13486857969616592,144
+ABNB,Airbnb,Digital Services,Wikipedia,Excess Return,0,-0.07133371784911342,-0.02537979262117193,144
+ABNB,Airbnb,Digital Services,Wikipedia,Excess Return,1,-0.04608434288794051,-0.016571456712301782,143
+ABNB,Airbnb,Digital Services,Wikipedia,Excess Return,2,-0.1456010388582686,-0.10727151182650134,142
+ABNB,Airbnb,Digital Services,Wikipedia,Excess Return,3,-0.050809386572223406,-0.09827047390727342,141
+ABNB,Airbnb,Digital Services,Wikipedia,Excess Return,4,-0.0007375495832123908,-0.03701209245369662,140
+ABNB,Airbnb,Digital Services,Hype Index,Absolute Return,-2,0.05799195197314154,0.06508319266939956,144
+ABNB,Airbnb,Digital Services,Hype Index,Absolute Return,-1,0.11776449474428605,0.10422795595209389,144
+ABNB,Airbnb,Digital Services,Hype Index,Absolute Return,0,0.06752687416057476,0.06294510087613536,144
+ABNB,Airbnb,Digital Services,Hype Index,Absolute Return,1,0.06643608315811593,0.06506697527824289,143
+ABNB,Airbnb,Digital Services,Hype Index,Absolute Return,2,0.03802829400758059,0.015220320584420076,142
+ABNB,Airbnb,Digital Services,Hype Index,Absolute Return,3,0.07102339978363885,0.03733464617492187,141
+ABNB,Airbnb,Digital Services,Hype Index,Absolute Return,4,0.10899099035975011,0.08498830115239117,140
+ABNB,Airbnb,Digital Services,Hype Index,Excess Return,-2,0.07634114181835822,0.07557270315891006,144
+ABNB,Airbnb,Digital Services,Hype Index,Excess Return,-1,0.10690576318868626,0.08664496423117113,144
+ABNB,Airbnb,Digital Services,Hype Index,Excess Return,0,0.03422142716436404,0.032011092355919944,144
+ABNB,Airbnb,Digital Services,Hype Index,Excess Return,1,0.05177342927310136,0.053522768311500706,143
+ABNB,Airbnb,Digital Services,Hype Index,Excess Return,2,0.004793417830795517,-0.023049470756992485,142
+ABNB,Airbnb,Digital Services,Hype Index,Excess Return,3,0.046260154024466066,0.022351128044864933,141
+ABNB,Airbnb,Digital Services,Hype Index,Excess Return,4,0.07854386245804809,0.044223830661914244,140
+BBWI,Bath & Body Works,Beauty,Google Trends,Absolute Return,-2,0.11899371152375382,0.13648822441925892,144
+BBWI,Bath & Body Works,Beauty,Google Trends,Absolute Return,-1,0.09262521901626715,0.08653243308415723,144
+BBWI,Bath & Body Works,Beauty,Google Trends,Absolute Return,0,0.1644698677147677,0.08522224901535247,144
+BBWI,Bath & Body Works,Beauty,Google Trends,Absolute Return,1,0.1740507083227936,0.09874749663482058,143
+BBWI,Bath & Body Works,Beauty,Google Trends,Absolute Return,2,0.03607389123990383,0.06649538654333381,142
+BBWI,Bath & Body Works,Beauty,Google Trends,Absolute Return,3,0.20764948643504713,0.21861381052271073,141
+BBWI,Bath & Body Works,Beauty,Google Trends,Absolute Return,4,0.12152818207446443,0.13171371717215896,140
+BBWI,Bath & Body Works,Beauty,Google Trends,Excess Return,-2,0.07182069589057173,0.10401896953621091,144
+BBWI,Bath & Body Works,Beauty,Google Trends,Excess Return,-1,0.08623682237260745,0.08476408648822441,144
+BBWI,Bath & Body Works,Beauty,Google Trends,Excess Return,0,0.16912327298676055,0.10518045173217588,144
+BBWI,Bath & Body Works,Beauty,Google Trends,Excess Return,1,0.17127247842524254,0.153534259168062,143
+BBWI,Bath & Body Works,Beauty,Google Trends,Excess Return,2,0.05098674162507527,0.05793277744131804,142
+BBWI,Bath & Body Works,Beauty,Google Trends,Excess Return,3,0.19730494024453596,0.19007234898754227,141
+BBWI,Bath & Body Works,Beauty,Google Trends,Excess Return,4,0.13356998192870032,0.10429686645820124,140
+BBWI,Bath & Body Works,Beauty,Wikipedia,Absolute Return,-2,0.040778091062946185,0.03439434129089301,144
+BBWI,Bath & Body Works,Beauty,Wikipedia,Absolute Return,-1,0.14070835023860906,0.13249336870026526,144
+BBWI,Bath & Body Works,Beauty,Wikipedia,Absolute Return,0,0.17125542453521148,0.12417410176030867,144
+BBWI,Bath & Body Works,Beauty,Wikipedia,Absolute Return,1,0.11738411380877253,0.08489691060113595,143
+BBWI,Bath & Body Works,Beauty,Wikipedia,Absolute Return,2,0.09753467567160834,0.05023355427910417,142
+BBWI,Bath & Body Works,Beauty,Wikipedia,Absolute Return,3,0.16602961509032915,0.164741641337386,141
+BBWI,Bath & Body Works,Beauty,Wikipedia,Absolute Return,4,0.06762955952217885,0.08611226520303517,140
+BBWI,Bath & Body Works,Beauty,Wikipedia,Excess Return,-2,0.02350115069087174,0.0180411542480508,144
+BBWI,Bath & Body Works,Beauty,Wikipedia,Excess Return,-1,0.168007300470016,0.15718993650028132,144
+BBWI,Bath & Body Works,Beauty,Wikipedia,Excess Return,0,0.17188878070370447,0.1429225946467326,144
+BBWI,Bath & Body Works,Beauty,Wikipedia,Excess Return,1,0.13973270433689566,0.12391247250402178,143
+BBWI,Bath & Body Works,Beauty,Wikipedia,Excess Return,2,0.08223435671161486,0.02792382924237884,142
+BBWI,Bath & Body Works,Beauty,Wikipedia,Excess Return,3,0.1787680139571514,0.17425403484738217,141
+BBWI,Bath & Body Works,Beauty,Wikipedia,Excess Return,4,0.06612091230769421,0.06602086112265203,140
+BBWI,Bath & Body Works,Beauty,Hype Index,Absolute Return,-2,0.0988279395113726,0.07942689494413632,144
+BBWI,Bath & Body Works,Beauty,Hype Index,Absolute Return,-1,0.13400030169344399,0.10800980628566836,144
+BBWI,Bath & Body Works,Beauty,Hype Index,Absolute Return,0,0.19677357807251133,0.12412185515633792,144
+BBWI,Bath & Body Works,Beauty,Hype Index,Absolute Return,1,0.17480331758712112,0.10474736531074559,143
+BBWI,Bath & Body Works,Beauty,Hype Index,Absolute Return,2,0.07445355693605009,0.054588204723056394,142
+BBWI,Bath & Body Works,Beauty,Hype Index,Absolute Return,3,0.2223228353588313,0.23499721734663298,141
+BBWI,Bath & Body Works,Beauty,Hype Index,Absolute Return,4,0.11558874086068625,0.1133585532789574,140
+BBWI,Bath & Body Works,Beauty,Hype Index,Excess Return,-2,0.05906731503821616,0.0505505988264609,144
+BBWI,Bath & Body Works,Beauty,Hype Index,Excess Return,-1,0.14413925506137482,0.1255887790370549,144
+BBWI,Bath & Body Works,Beauty,Hype Index,Excess Return,0,0.20013487179414544,0.1473072904107387,144
+BBWI,Bath & Body Works,Beauty,Hype Index,Excess Return,1,0.18467420829153136,0.1533947273383893,143
+BBWI,Bath & Body Works,Beauty,Hype Index,Excess Return,2,0.0762065512562498,0.0386574767755469,142
+BBWI,Bath & Body Works,Beauty,Hype Index,Excess Return,3,0.22220140013775377,0.21050558671175987,141
+BBWI,Bath & Body Works,Beauty,Hype Index,Excess Return,4,0.12274671536816002,0.08606415779230721,140
+CMG,Chipotle,Food & Beverage,Google Trends,Absolute Return,-2,0.08756186468224328,0.16491255215882464,144
+CMG,Chipotle,Food & Beverage,Google Trends,Absolute Return,-1,0.0871875291154269,0.07918985530694386,144
+CMG,Chipotle,Food & Beverage,Google Trends,Absolute Return,0,0.1278365372006326,0.0926112175581385,144
+CMG,Chipotle,Food & Beverage,Google Trends,Absolute Return,1,0.20005707965986283,0.24726707137791604,143
+CMG,Chipotle,Food & Beverage,Google Trends,Absolute Return,2,0.11803309232172224,0.13740214861787062,142
+CMG,Chipotle,Food & Beverage,Google Trends,Absolute Return,3,0.23037700807168032,0.2090588307065184,141
+CMG,Chipotle,Food & Beverage,Google Trends,Absolute Return,4,0.07279509118018354,0.14122601870295415,140
+CMG,Chipotle,Food & Beverage,Google Trends,Excess Return,-2,0.13447070032202532,0.10651485663824266,144
+CMG,Chipotle,Food & Beverage,Google Trends,Excess Return,-1,0.11932968883709123,0.10028745708494843,144
+CMG,Chipotle,Food & Beverage,Google Trends,Excess Return,0,0.06367674996490846,0.09850102333119606,144
+CMG,Chipotle,Food & Beverage,Google Trends,Excess Return,1,0.20142255540119272,0.2217039931794655,143
+CMG,Chipotle,Food & Beverage,Google Trends,Excess Return,2,0.1042889821962387,0.13814818191065453,142
+CMG,Chipotle,Food & Beverage,Google Trends,Excess Return,3,0.24242353032002167,0.24605317656289674,141
+CMG,Chipotle,Food & Beverage,Google Trends,Excess Return,4,0.07241037155167147,0.1490740953337745,140
+CMG,Chipotle,Food & Beverage,Wikipedia,Absolute Return,-2,0.012291674293717629,-0.05481472550438067,144
+CMG,Chipotle,Food & Beverage,Wikipedia,Absolute Return,-1,0.054018960291850826,0.016646571818985614,144
+CMG,Chipotle,Food & Beverage,Wikipedia,Absolute Return,0,-0.04490311150943513,0.017611124507676233,144
+CMG,Chipotle,Food & Beverage,Wikipedia,Absolute Return,1,0.16336039962707655,0.21897879116188973,143
+CMG,Chipotle,Food & Beverage,Wikipedia,Absolute Return,2,0.1952714117284682,0.21893749043883898,142
+CMG,Chipotle,Food & Beverage,Wikipedia,Absolute Return,3,0.060096925905552476,0.09526092726572198,141
+CMG,Chipotle,Food & Beverage,Wikipedia,Absolute Return,4,0.06605788940682443,0.08519822439920406,140
+CMG,Chipotle,Food & Beverage,Wikipedia,Excess Return,-2,0.09108959021494585,-0.00895426412667792,144
+CMG,Chipotle,Food & Beverage,Wikipedia,Excess Return,-1,0.06624350937111291,0.051844707017120815,144
+CMG,Chipotle,Food & Beverage,Wikipedia,Excess Return,0,-0.14219802843402388,0.04143155694879833,144
+CMG,Chipotle,Food & Beverage,Wikipedia,Excess Return,1,0.17664774869501212,0.2832331987261565,143
+CMG,Chipotle,Food & Beverage,Wikipedia,Excess Return,2,0.2136523851543405,0.2606189136006337,142
+CMG,Chipotle,Food & Beverage,Wikipedia,Excess Return,3,0.14311356434765982,0.2390556102572884,141
+CMG,Chipotle,Food & Beverage,Wikipedia,Excess Return,4,0.03510787492436607,0.11907896175460848,140
+CMG,Chipotle,Food & Beverage,Hype Index,Absolute Return,-2,0.061364579572444546,0.06495860461377702,144
+CMG,Chipotle,Food & Beverage,Hype Index,Absolute Return,-1,0.08871383832949914,0.05058275058275059,144
+CMG,Chipotle,Food & Beverage,Hype Index,Absolute Return,0,0.04805415357723162,0.07522305280925971,144
+CMG,Chipotle,Food & Beverage,Hype Index,Absolute Return,1,0.22949813653828494,0.2992998785252306,143
+CMG,Chipotle,Food & Beverage,Hype Index,Absolute Return,2,0.20067782759365174,0.23286063651661495,142
+CMG,Chipotle,Food & Beverage,Hype Index,Absolute Return,3,0.18000040922935973,0.2122993278821867,141
+CMG,Chipotle,Food & Beverage,Hype Index,Absolute Return,4,0.08786985279235436,0.16006210229384882,140
+CMG,Chipotle,Food & Beverage,Hype Index,Excess Return,-2,0.141963315288444,0.07804035045414356,144
+CMG,Chipotle,Food & Beverage,Hype Index,Excess Return,-1,0.11633659526150522,0.08238083755325135,144
+CMG,Chipotle,Food & Beverage,Hype Index,Excess Return,0,-0.05525823115888478,0.09596897355518044,144
+CMG,Chipotle,Food & Beverage,Hype Index,Excess Return,1,0.23910199784325975,0.3179478971732493,143
+CMG,Chipotle,Food & Beverage,Hype Index,Excess Return,2,0.20443513347536035,0.2664572466790028,142
+CMG,Chipotle,Food & Beverage,Hype Index,Excess Return,3,0.24188182769753644,0.33550237595787485,141
+CMG,Chipotle,Food & Beverage,Hype Index,Excess Return,4,0.0673103421231064,0.17340972207036803,140
+CROX,Crocs,Fashion,Google Trends,Absolute Return,-2,-0.04061495913475151,-0.06586293893474401,144
+CROX,Crocs,Fashion,Google Trends,Absolute Return,-1,0.008103443309200315,-0.02738930490848673,144
+CROX,Crocs,Fashion,Google Trends,Absolute Return,0,0.0636917446867019,0.08113704800366607,144
+CROX,Crocs,Fashion,Google Trends,Absolute Return,1,0.021088961944071814,0.014966856026609236,143
+CROX,Crocs,Fashion,Google Trends,Absolute Return,2,-0.11189930034930069,-0.09256890068017752,142
+CROX,Crocs,Fashion,Google Trends,Absolute Return,3,-0.07803777725515232,-0.14795169736694264,141
+CROX,Crocs,Fashion,Google Trends,Absolute Return,4,-0.005459105473365913,-0.041621702588753084,140
+CROX,Crocs,Fashion,Google Trends,Excess Return,-2,-0.04294113796982195,-0.07776311968808654,144
+CROX,Crocs,Fashion,Google Trends,Excess Return,-1,0.015123863786948622,-0.027831392001653788,144
+CROX,Crocs,Fashion,Google Trends,Excess Return,0,0.06133543080892998,0.10435063936851116,144
+CROX,Crocs,Fashion,Google Trends,Excess Return,1,0.04892020183831575,0.06647877728956485,143
+CROX,Crocs,Fashion,Google Trends,Excess Return,2,-0.11662540023731681,-0.11089491513353482,142
+CROX,Crocs,Fashion,Google Trends,Excess Return,3,-0.09445646709630444,-0.13869187325222337,141
+CROX,Crocs,Fashion,Google Trends,Excess Return,4,-0.024295303563256362,-0.06666819735872144,140
+CROX,Crocs,Fashion,Wikipedia,Absolute Return,-2,0.001623217163588574,-0.05509605337191545,144
+CROX,Crocs,Fashion,Wikipedia,Absolute Return,-1,-0.1273743582517285,-0.11474961819789406,144
+CROX,Crocs,Fashion,Wikipedia,Absolute Return,0,-0.10877998679271104,-0.06098786271200065,144
+CROX,Crocs,Fashion,Wikipedia,Absolute Return,1,-0.0023832835909994633,0.002121704586493319,143
+CROX,Crocs,Fashion,Wikipedia,Absolute Return,2,0.02354403173012836,0.02820463923250858,142
+CROX,Crocs,Fashion,Wikipedia,Absolute Return,3,-0.05020993059799692,-0.080795410762447,141
+CROX,Crocs,Fashion,Wikipedia,Absolute Return,4,0.01202324026480602,-0.03154096783363583,140
+CROX,Crocs,Fashion,Wikipedia,Excess Return,-2,0.01910600708333746,-0.053379953379953375,144
+CROX,Crocs,Fashion,Wikipedia,Excess Return,-1,-0.10407986727495352,-0.08433807571738608,144
+CROX,Crocs,Fashion,Wikipedia,Excess Return,0,-0.11024361803204541,-0.0412748171368861,144
+CROX,Crocs,Fashion,Wikipedia,Excess Return,1,-0.010030865808707745,0.009024426277947403,143
+CROX,Crocs,Fashion,Wikipedia,Excess Return,2,-0.004158092019549413,0.02491455203471985,142
+CROX,Crocs,Fashion,Wikipedia,Excess Return,3,-0.06024243187149527,-0.08715270345477118,141
+CROX,Crocs,Fashion,Wikipedia,Excess Return,4,0.003514637577123693,-0.06164308674640836,140
+CROX,Crocs,Fashion,Hype Index,Absolute Return,-2,-0.021426189138709178,-0.06018808777429468,144
+CROX,Crocs,Fashion,Hype Index,Absolute Return,-1,-0.08325908443230105,-0.03366288883530263,144
+CROX,Crocs,Fashion,Hype Index,Absolute Return,0,-0.039592180981410534,0.005867695522867937,144
+CROX,Crocs,Fashion,Hype Index,Absolute Return,1,0.010072750908652815,0.030877573131094255,143
+CROX,Crocs,Fashion,Hype Index,Absolute Return,2,-0.04616510899154594,-0.06575354522612539,142
+CROX,Crocs,Fashion,Hype Index,Absolute Return,3,-0.07793149360889252,-0.12218844984802431,141
+CROX,Crocs,Fashion,Hype Index,Absolute Return,4,0.00519347807264258,-0.04166101769040695,140
+CROX,Crocs,Fashion,Hype Index,Excess Return,-2,-0.010672281883451483,-0.06947592637247811,144
+CROX,Crocs,Fashion,Hype Index,Excess Return,-1,-0.06331298105391515,-0.012097098303994856,144
+CROX,Crocs,Fashion,Hype Index,Excess Return,0,-0.041908521224126714,0.026187605497950323,144
+CROX,Crocs,Fashion,Hype Index,Excess Return,1,0.020263207504331547,0.07017219869332546,143
+CROX,Crocs,Fashion,Hype Index,Excess Return,2,-0.06781844158993638,-0.07823911180219241,142
+CROX,Crocs,Fashion,Hype Index,Excess Return,3,-0.09396323374929905,-0.11533456055481825,141
+CROX,Crocs,Fashion,Hype Index,Excess Return,4,-0.011120433912156974,-0.06650630863090684,140
+DUOL,Duolingo,Digital Services,Google Trends,Absolute Return,-2,0.0554609983632244,0.0519853709508882,144
+DUOL,Duolingo,Digital Services,Google Trends,Absolute Return,-1,0.02479601462902369,0.01892130857648099,144
+DUOL,Duolingo,Digital Services,Google Trends,Absolute Return,0,0.03454960717109268,0.06123703882324572,144
+DUOL,Duolingo,Digital Services,Google Trends,Absolute Return,1,0.001447140469838415,0.02420056469352244,143
+DUOL,Duolingo,Digital Services,Google Trends,Absolute Return,2,0.10955410779961973,0.14214224492917932,142
+DUOL,Duolingo,Digital Services,Google Trends,Absolute Return,3,0.05869035713240679,0.04751059548782054,141
+DUOL,Duolingo,Digital Services,Google Trends,Absolute Return,4,0.029591476716166423,0.06515055432857363,140
+DUOL,Duolingo,Digital Services,Google Trends,Excess Return,-2,0.05488411222310843,0.0698456715698095,144
+DUOL,Duolingo,Digital Services,Google Trends,Excess Return,-1,0.04682747566000928,0.07140905071939554,144
+DUOL,Duolingo,Digital Services,Google Trends,Excess Return,0,0.09736952370164582,0.16614018165742306,144
+DUOL,Duolingo,Digital Services,Google Trends,Excess Return,1,0.06367454727787147,0.13224744738829244,143
+DUOL,Duolingo,Digital Services,Google Trends,Excess Return,2,0.15207232557012135,0.2190590350614324,142
+DUOL,Duolingo,Digital Services,Google Trends,Excess Return,3,0.10544810393078838,0.11056552078428014,141
+DUOL,Duolingo,Digital Services,Google Trends,Excess Return,4,0.08203219109481964,0.11938509982287727,140
+DUOL,Duolingo,Digital Services,Wikipedia,Absolute Return,-2,0.1780126195517044,0.16335503576882887,144
+DUOL,Duolingo,Digital Services,Wikipedia,Absolute Return,-1,0.04980966352903709,0.04022586608793505,144
+DUOL,Duolingo,Digital Services,Wikipedia,Absolute Return,0,0.1645770797830497,0.08124346917450366,144
+DUOL,Duolingo,Digital Services,Wikipedia,Absolute Return,1,0.11777915653868673,0.06458682162907514,143
+DUOL,Duolingo,Digital Services,Wikipedia,Absolute Return,2,0.12058514546630188,0.042073299789811634,142
+DUOL,Duolingo,Digital Services,Wikipedia,Absolute Return,3,-0.0031965363040563264,-0.043516417654865365,141
+DUOL,Duolingo,Digital Services,Wikipedia,Absolute Return,4,-0.021444177619600865,-0.05597953248343576,140
+DUOL,Duolingo,Digital Services,Wikipedia,Excess Return,-2,0.14800284757332596,0.12173860622136484,144
+DUOL,Duolingo,Digital Services,Wikipedia,Excess Return,-1,0.028919593259549636,0.019375452134072824,144
+DUOL,Duolingo,Digital Services,Wikipedia,Excess Return,0,0.16999944277792897,0.11158267020335987,144
+DUOL,Duolingo,Digital Services,Wikipedia,Excess Return,1,0.11696869016773657,0.08934551364128829,143
+DUOL,Duolingo,Digital Services,Wikipedia,Excess Return,2,0.11543096286065599,0.03730791234537115,142
+DUOL,Duolingo,Digital Services,Wikipedia,Excess Return,3,0.016103995564551308,-0.009974742069437902,141
+DUOL,Duolingo,Digital Services,Wikipedia,Excess Return,4,-0.004111747122261832,-0.025155802409743945,140
+DUOL,Duolingo,Digital Services,Hype Index,Absolute Return,-2,0.13440379970721475,0.1100434048709911,144
+DUOL,Duolingo,Digital Services,Hype Index,Absolute Return,-1,0.04356665487757724,-0.00021300538541917853,144
+DUOL,Duolingo,Digital Services,Hype Index,Absolute Return,0,0.11351646062521374,0.11480186480186479,144
+DUOL,Duolingo,Digital Services,Hype Index,Absolute Return,1,0.06659881688075735,0.07911454742440657,143
+DUOL,Duolingo,Digital Services,Hype Index,Absolute Return,2,0.13740025505440315,0.12495415881690981,142
+DUOL,Duolingo,Digital Services,Hype Index,Absolute Return,3,0.03582699700489979,-0.02112676056338028,141
+DUOL,Duolingo,Digital Services,Hype Index,Absolute Return,4,0.007512885297029785,-0.013806826878922396,140
+DUOL,Duolingo,Digital Services,Hype Index,Excess Return,-2,0.11738072713557739,0.0957599871392975,144
+DUOL,Duolingo,Digital Services,Hype Index,Excess Return,-1,0.046126045744366725,0.018398842536773572,144
+DUOL,Duolingo,Digital Services,Hype Index,Excess Return,0,0.15687616077191827,0.19360581946788843,144
+DUOL,Duolingo,Digital Services,Hype Index,Excess Return,1,0.10599077172481797,0.1579418234347812,143
+DUOL,Duolingo,Digital Services,Hype Index,Excess Return,2,0.1617670152878459,0.17082258466735542,142
+DUOL,Duolingo,Digital Services,Hype Index,Excess Return,3,0.07655279481752475,0.03757010145982276,141
+DUOL,Duolingo,Digital Services,Hype Index,Excess Return,4,0.05106887892046213,0.03984605628567056,140
+EL,Estée Lauder,Beauty,Google Trends,Absolute Return,-2,0.075775622536851,0.10071197908694962,144
+EL,Estée Lauder,Beauty,Google Trends,Absolute Return,-1,0.09440416106056433,0.021907975258014745,144
+EL,Estée Lauder,Beauty,Google Trends,Absolute Return,0,0.01905348591742404,0.07937069333753516,144
+EL,Estée Lauder,Beauty,Google Trends,Absolute Return,1,0.24053215084720017,0.1579952845753612,143
+EL,Estée Lauder,Beauty,Google Trends,Absolute Return,2,0.1331002676070809,0.13848291418406325,142
+EL,Estée Lauder,Beauty,Google Trends,Absolute Return,3,0.15671729020783207,0.11524144475282841,141
+EL,Estée Lauder,Beauty,Google Trends,Absolute Return,4,0.10385907849444996,0.13987189950042475,140
+EL,Estée Lauder,Beauty,Google Trends,Excess Return,-2,0.06622070044608513,0.17942756327624476,144
+EL,Estée Lauder,Beauty,Google Trends,Excess Return,-1,0.07685079672419508,0.07562290633916811,144
+EL,Estée Lauder,Beauty,Google Trends,Excess Return,0,-0.028719439717790996,0.08386602819831107,144
+EL,Estée Lauder,Beauty,Google Trends,Excess Return,1,0.21097792704666368,0.18113561425685568,143
+EL,Estée Lauder,Beauty,Google Trends,Excess Return,2,0.1486031766656345,0.17148527390275134,142
+EL,Estée Lauder,Beauty,Google Trends,Excess Return,3,0.14143804633888182,0.13212405847137806,141
+EL,Estée Lauder,Beauty,Google Trends,Excess Return,4,0.09275036799374868,0.1299483705863193,140
+EL,Estée Lauder,Beauty,Wikipedia,Absolute Return,-2,-0.08568857911788945,0.029824772928221208,144
+EL,Estée Lauder,Beauty,Wikipedia,Absolute Return,-1,0.15157240559890198,0.0765493127562093,144
+EL,Estée Lauder,Beauty,Wikipedia,Absolute Return,0,0.013615516077838005,0.02176673900811832,144
+EL,Estée Lauder,Beauty,Wikipedia,Absolute Return,1,-0.006570794689621542,0.0033446600348008794,143
+EL,Estée Lauder,Beauty,Wikipedia,Absolute Return,2,0.013639389820683363,0.09750183888631597,142
+EL,Estée Lauder,Beauty,Wikipedia,Absolute Return,3,-0.01613494565862068,0.09333447493471467,141
+EL,Estée Lauder,Beauty,Wikipedia,Absolute Return,4,0.04470487420304705,0.04556209136034638,140
+EL,Estée Lauder,Beauty,Wikipedia,Excess Return,-2,-0.06783760505570413,0.1221284462663773,144
+EL,Estée Lauder,Beauty,Wikipedia,Excess Return,-1,0.09454473601516504,0.16267984888674544,144
+EL,Estée Lauder,Beauty,Wikipedia,Excess Return,0,0.00892381352088078,0.0587292018326501,144
+EL,Estée Lauder,Beauty,Wikipedia,Excess Return,1,-0.02288049096496397,0.020691749564989,143
+EL,Estée Lauder,Beauty,Wikipedia,Excess Return,2,0.050740434417698155,0.08091309349924874,142
+EL,Estée Lauder,Beauty,Wikipedia,Excess Return,3,-0.07921714135514858,0.051175135921914465,141
+EL,Estée Lauder,Beauty,Wikipedia,Excess Return,4,0.01776130836195875,0.03256871706282391,140
+EL,Estée Lauder,Beauty,Hype Index,Absolute Return,-2,-0.038704805034532816,0.0991519974278595,144
+EL,Estée Lauder,Beauty,Hype Index,Absolute Return,-1,0.162246210824026,0.032031187203601,144
+EL,Estée Lauder,Beauty,Hype Index,Absolute Return,0,0.018914988211635172,0.05778474399164055,144
+EL,Estée Lauder,Beauty,Hype Index,Absolute Return,1,0.09338817256844599,0.13239929084999508,143
+EL,Estée Lauder,Beauty,Hype Index,Absolute Return,2,0.0657569513750886,0.1488774934984105,142
+EL,Estée Lauder,Beauty,Hype Index,Absolute Return,3,0.05119819388969994,0.1346076458752515,141
+EL,Estée Lauder,Beauty,Hype Index,Absolute Return,4,0.07902001139215818,0.10289300474514007,140
+EL,Estée Lauder,Beauty,Hype Index,Excess Return,-2,-0.028083679811296704,0.1952817297644884,144
+EL,Estée Lauder,Beauty,Hype Index,Excess Return,-1,0.10857792105865051,0.10667952736918254,144
+EL,Estée Lauder,Beauty,Hype Index,Excess Return,0,-0.0045197049568683366,0.08503737641668675,144
+EL,Estée Lauder,Beauty,Hype Index,Excess Return,1,0.06796848990967856,0.15852047014018844,143
+EL,Estée Lauder,Beauty,Hype Index,Excess Return,2,0.10234906965560527,0.17013103767673743,142
+EL,Estée Lauder,Beauty,Hype Index,Excess Return,3,-0.006467107809020194,0.13714628194700115,141
+EL,Estée Lauder,Beauty,Hype Index,Excess Return,4,0.05252013473450072,0.10809735190570949,140
+LULU,Lululemon,Fashion,Google Trends,Absolute Return,-2,0.0633827743282655,-0.006177156177156177,144
+LULU,Lululemon,Fashion,Google Trends,Absolute Return,-1,-0.05935205081222653,-0.0035206173137207622,144
+LULU,Lululemon,Fashion,Google Trends,Absolute Return,0,0.09339399302674403,0.10049835222249015,144
+LULU,Lululemon,Fashion,Google Trends,Absolute Return,1,0.18998621247977895,0.07234314980793854,143
+LULU,Lululemon,Fashion,Google Trends,Absolute Return,2,0.01722281783327989,0.029964940663172606,142
+LULU,Lululemon,Fashion,Google Trends,Absolute Return,3,0.09256575594538066,0.046928378783338325,141
+LULU,Lululemon,Fashion,Google Trends,Absolute Return,4,-0.03644813501124488,-0.09066497561828957,140
+LULU,Lululemon,Fashion,Google Trends,Excess Return,-2,0.03774086263225957,-0.02141306968893176,144
+LULU,Lululemon,Fashion,Google Trends,Excess Return,-1,-0.11708932375550181,-0.0365605658709107,144
+LULU,Lululemon,Fashion,Google Trends,Excess Return,0,0.0678371130046049,0.05466200466200466,144
+LULU,Lululemon,Fashion,Google Trends,Excess Return,1,0.1782473569486067,0.030126563577267805,143
+LULU,Lululemon,Fashion,Google Trends,Excess Return,2,0.005179873158924302,0.002638356549054781,142
+LULU,Lululemon,Fashion,Google Trends,Excess Return,3,0.11832142561506154,0.04665439445181728,141
+LULU,Lululemon,Fashion,Google Trends,Excess Return,4,-0.020260999396749763,-0.03736633793269336,140
+LULU,Lululemon,Fashion,Wikipedia,Absolute Return,-2,-0.08348454973293032,-0.01382525520456555,144
+LULU,Lululemon,Fashion,Wikipedia,Absolute Return,-1,-0.057195375574115956,-0.07144924041475766,144
+LULU,Lululemon,Fashion,Wikipedia,Absolute Return,0,0.047326089225942246,0.023941001527208426,144
+LULU,Lululemon,Fashion,Wikipedia,Absolute Return,1,-0.03125125388846972,-0.06797662431465248,143
+LULU,Lululemon,Fashion,Wikipedia,Absolute Return,2,-0.030487977577503416,-0.10767805763310709,142
+LULU,Lululemon,Fashion,Wikipedia,Absolute Return,3,-0.05786654588056232,-0.20104028425874393,141
+LULU,Lululemon,Fashion,Wikipedia,Absolute Return,4,-0.12354066965718448,-0.16747939034790407,140
+LULU,Lululemon,Fashion,Wikipedia,Excess Return,-2,-0.09775044814266541,-0.024113817217265496,144
+LULU,Lululemon,Fashion,Wikipedia,Excess Return,-1,-0.02267656024195464,-0.018796720520858453,144
+LULU,Lululemon,Fashion,Wikipedia,Excess Return,0,0.03706424510503527,0.01849529780564263,144
+LULU,Lululemon,Fashion,Wikipedia,Excess Return,1,-0.030438177095917795,-0.02787763879313175,143
+LULU,Lululemon,Fashion,Wikipedia,Excess Return,2,0.003816019974929885,-0.03268083429905426,142
+LULU,Lululemon,Fashion,Wikipedia,Excess Return,3,-0.01709155416528197,-0.21666595316580334,141
+LULU,Lululemon,Fashion,Wikipedia,Excess Return,4,-0.1052410059425956,-0.19209289103671473,140
+LULU,Lululemon,Fashion,Hype Index,Absolute Return,-2,0.0051162000547300135,-0.016602363154087293,144
+LULU,Lululemon,Fashion,Hype Index,Absolute Return,-1,-0.07710612930906374,-0.0062294027811269186,144
+LULU,Lululemon,Fashion,Hype Index,Absolute Return,0,0.09853445835183983,0.07693111486214935,144
+LULU,Lululemon,Fashion,Hype Index,Absolute Return,1,0.13212128123124256,0.044966184050691096,143
+LULU,Lululemon,Fashion,Hype Index,Absolute Return,2,-0.0027433036057171608,-0.019801295498029094,142
+LULU,Lululemon,Fashion,Hype Index,Absolute Return,3,0.04170548268719818,-0.03391840404126889,141
+LULU,Lululemon,Fashion,Hype Index,Absolute Return,4,-0.09435227079807096,-0.15298156611488928,140
+LULU,Lululemon,Fashion,Hype Index,Excess Return,-2,-0.02261668107954697,-0.026983361466120088,144
+LULU,Lululemon,Fashion,Hype Index,Excess Return,-1,-0.10395188444409749,0.0065388634354151595,144
+LULU,Lululemon,Fashion,Hype Index,Excess Return,0,0.07300724196046611,0.023205530102081828,144
+LULU,Lululemon,Fashion,Hype Index,Excess Return,1,0.12336174747166874,0.012898486490035783,143
+LULU,Lululemon,Fashion,Hype Index,Excess Return,2,0.006089996796483365,-0.006443960594395117,142
+LULU,Lululemon,Fashion,Hype Index,Excess Return,3,0.08359161431218827,-0.05284044693694079,141
+LULU,Lululemon,Fashion,Hype Index,Excess Return,4,-0.07191494005807883,-0.11667359121821086,140
+MNST,Monster Beverage,Food & Beverage,Google Trends,Absolute Return,-2,0.04708698124791301,-0.05764023482935968,144
+MNST,Monster Beverage,Food & Beverage,Google Trends,Absolute Return,-1,0.006272544850729957,-0.13452134430978333,144
+MNST,Monster Beverage,Food & Beverage,Google Trends,Absolute Return,0,-0.0708336413854049,-0.042651442764368955,144
+MNST,Monster Beverage,Food & Beverage,Google Trends,Absolute Return,1,0.10192929204661841,0.025520039807853633,143
+MNST,Monster Beverage,Food & Beverage,Google Trends,Absolute Return,2,0.05737329315917137,0.06348630889856058,142
+MNST,Monster Beverage,Food & Beverage,Google Trends,Absolute Return,3,0.07322967880330904,-0.015356014885181957,141
+MNST,Monster Beverage,Food & Beverage,Google Trends,Absolute Return,4,-0.0009242931933802737,0.0015897364689348896,140
+MNST,Monster Beverage,Food & Beverage,Google Trends,Excess Return,-2,-0.00969735052090455,-0.12084073077198244,144
+MNST,Monster Beverage,Food & Beverage,Google Trends,Excess Return,-1,-0.050763315374638796,-0.15020742969111023,144
+MNST,Monster Beverage,Food & Beverage,Google Trends,Excess Return,0,-0.055974424141844475,-0.07045877680315989,144
+MNST,Monster Beverage,Food & Beverage,Google Trends,Excess Return,1,0.10582872865363799,0.028591801453938456,143
+MNST,Monster Beverage,Food & Beverage,Google Trends,Excess Return,2,0.08602395077879653,0.07519025460572218,142
+MNST,Monster Beverage,Food & Beverage,Google Trends,Excess Return,3,0.0706885791760095,0.02995214891111669,141
+MNST,Monster Beverage,Food & Beverage,Google Trends,Excess Return,4,-0.027640796365360997,0.00041110104010971013,140
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Absolute Return,-2,-0.00941361955978677,-0.025528494494011733,144
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Absolute Return,-1,0.12023029054078452,-0.008403665300217024,144
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Absolute Return,0,-0.1482082383248623,-0.04424885459368218,144
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Absolute Return,1,-0.020262536903113408,-0.05097836435864604,143
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Absolute Return,2,-0.03183734287747731,-0.06185992610925186,142
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Absolute Return,3,0.12952069883561063,-0.005441157583800675,141
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Absolute Return,4,-0.057898527396857385,-0.0768406551354661,140
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Excess Return,-2,0.008818555179352405,-0.0837955148299976,144
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Excess Return,-1,0.0012367090635585943,-0.04858532272325376,144
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Excess Return,0,-0.04543413295925904,-0.015698095008439834,144
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Excess Return,1,0.07377583787311233,-0.019353885551068647,143
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Excess Return,2,0.03191842554425132,-0.07525917295171117,142
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Excess Return,3,0.10272474922541838,0.009409649385675756,141
+MNST,Monster Beverage,Food & Beverage,Wikipedia,Excess Return,4,0.020930902752512446,-0.01661892370601999,140
+MNST,Monster Beverage,Food & Beverage,Hype Index,Absolute Return,-2,0.01397780711195223,-0.050124588055622546,144
+MNST,Monster Beverage,Food & Beverage,Hype Index,Absolute Return,-1,0.08543173358863158,-0.08029097339442168,144
+MNST,Monster Beverage,Food & Beverage,Hype Index,Absolute Return,0,-0.13272175688162685,-0.06743830881761917,144
+MNST,Monster Beverage,Food & Beverage,Hype Index,Absolute Return,1,0.030394693797992978,-0.02179158869299714,143
+MNST,Monster Beverage,Food & Beverage,Hype Index,Absolute Return,2,0.0030577162415609013,-0.0016073228539515625,142
+MNST,Monster Beverage,Food & Beverage,Hype Index,Absolute Return,3,0.12097005582947559,-0.034170983346889845,141
+MNST,Monster Beverage,Food & Beverage,Hype Index,Absolute Return,4,-0.040234397036039045,-0.029183704707966156,140
+MNST,Monster Beverage,Food & Beverage,Hype Index,Excess Return,-2,0.0018540298977589565,-0.13073306004340488,144
+MNST,Monster Beverage,Food & Beverage,Hype Index,Excess Return,-1,-0.021199663314892116,-0.11523189454223938,144
+MNST,Monster Beverage,Food & Beverage,Hype Index,Excess Return,0,-0.05556837966804674,-0.07922996543686199,144
+MNST,Monster Beverage,Food & Beverage,Hype Index,Excess Return,1,0.09677215163072232,-0.011285662694113397,143
+MNST,Monster Beverage,Food & Beverage,Hype Index,Excess Return,2,0.059382764035921784,-0.006561314023106053,142
+MNST,Monster Beverage,Food & Beverage,Hype Index,Excess Return,3,0.10142957093182614,0.009957618048717838,141
+MNST,Monster Beverage,Food & Beverage,Hype Index,Excess Return,4,0.002375098859492221,0.008226367234479894,140
+NFLX,Netflix,Digital Services,Google Trends,Absolute Return,-2,0.05486947212939178,0.14210085815140416,144
+NFLX,Netflix,Digital Services,Google Trends,Absolute Return,-1,0.08859811072678316,0.16587509632985656,144
+NFLX,Netflix,Digital Services,Google Trends,Absolute Return,0,-0.014245962990365598,0.029388744261674125,144
+NFLX,Netflix,Digital Services,Google Trends,Absolute Return,1,0.09035811369816646,0.09219575104628182,143
+NFLX,Netflix,Digital Services,Google Trends,Absolute Return,2,0.007603302373935773,-0.005549146514864512,142
+NFLX,Netflix,Digital Services,Google Trends,Absolute Return,3,0.24755504269300657,0.17235987452370258,141
+NFLX,Netflix,Digital Services,Google Trends,Absolute Return,4,0.04272770436799179,0.031066487794389776,140
+NFLX,Netflix,Digital Services,Google Trends,Excess Return,-2,0.06427747455607065,0.1544170026696811,144
+NFLX,Netflix,Digital Services,Google Trends,Excess Return,-1,0.052736707638924976,0.1490617203819983,144
+NFLX,Netflix,Digital Services,Google Trends,Excess Return,0,0.012991566553949266,0.03789892080514011,144
+NFLX,Netflix,Digital Services,Google Trends,Excess Return,1,0.04276433981489873,0.013464835377928407,143
+NFLX,Netflix,Digital Services,Google Trends,Excess Return,2,-0.01853905665380587,-0.014132720580153423,142
+NFLX,Netflix,Digital Services,Google Trends,Excess Return,3,0.23229306390089238,0.13178018299183772,141
+NFLX,Netflix,Digital Services,Google Trends,Excess Return,4,0.021314206087332654,-0.013301713609718662,140
+NFLX,Netflix,Digital Services,Wikipedia,Absolute Return,-2,-0.0298764564950267,-0.08215979422875974,144
+NFLX,Netflix,Digital Services,Wikipedia,Absolute Return,-1,0.0008333711831802078,-0.0343139619001688,144
+NFLX,Netflix,Digital Services,Wikipedia,Absolute Return,0,0.04163085584394323,0.09148782252230529,144
+NFLX,Netflix,Digital Services,Wikipedia,Absolute Return,1,0.15674557697390462,0.1579254079254079,143
+NFLX,Netflix,Digital Services,Wikipedia,Absolute Return,2,0.06874558792916745,0.12161377729253067,142
+NFLX,Netflix,Digital Services,Wikipedia,Absolute Return,3,0.15113187405297562,0.1562952181172139,141
+NFLX,Netflix,Digital Services,Wikipedia,Absolute Return,4,0.049664057707414055,0.120797708337889,140
+NFLX,Netflix,Digital Services,Wikipedia,Excess Return,-2,-0.012400471911141624,-0.09568764568764569,144
+NFLX,Netflix,Digital Services,Wikipedia,Excess Return,-1,-0.054005557561887366,-0.06970098866650591,144
+NFLX,Netflix,Digital Services,Wikipedia,Excess Return,0,0.0632488103337464,0.08125954505264851,144
+NFLX,Netflix,Digital Services,Wikipedia,Excess Return,1,0.13829796972552125,0.11860615909911684,143
+NFLX,Netflix,Digital Services,Wikipedia,Excess Return,2,0.05538741658122778,0.13301382465302156,142
+NFLX,Netflix,Digital Services,Wikipedia,Excess Return,3,0.14670624986949626,0.13506999443469325,141
+NFLX,Netflix,Digital Services,Wikipedia,Excess Return,4,0.06418952065634874,0.12069274671448253,140
+NFLX,Netflix,Digital Services,Hype Index,Absolute Return,-2,0.010328779600353234,0.01576641749055542,144
+NFLX,Netflix,Digital Services,Hype Index,Absolute Return,-1,0.04612357697536712,0.052162205610481474,144
+NFLX,Netflix,Digital Services,Hype Index,Absolute Return,0,0.01764304908903419,0.06393376738204325,144
+NFLX,Netflix,Digital Services,Hype Index,Absolute Return,1,0.14064043404879203,0.14802275189599132,143
+NFLX,Netflix,Digital Services,Hype Index,Absolute Return,2,0.04514190554871062,0.11682324268479499,142
+NFLX,Netflix,Digital Services,Hype Index,Absolute Return,3,0.21840357273642624,0.2093539963183355,141
+NFLX,Netflix,Digital Services,Hype Index,Absolute Return,4,0.05181859300633589,0.12950952308062366,140
+NFLX,Netflix,Digital Services,Hype Index,Excess Return,-2,0.025659219536103155,0.017394100152720842,144
+NFLX,Netflix,Digital Services,Hype Index,Excess Return,-1,-0.00524722839935417,0.030174423277871558,144
+NFLX,Netflix,Digital Services,Hype Index,Excess Return,0,0.04464002370749566,0.060111727353106666,144
+NFLX,Netflix,Digital Services,Hype Index,Excess Return,1,0.10500537186464666,0.08664926622673101,143
+NFLX,Netflix,Digital Services,Hype Index,Excess Return,2,0.023633711312572362,0.1187428094829953,142
+NFLX,Netflix,Digital Services,Hype Index,Excess Return,3,0.2078715014276583,0.1677897170255576,141
+NFLX,Netflix,Digital Services,Hype Index,Excess Return,4,0.049471340407062935,0.10211453937154229,140
+NKE,Nike,Fashion,Google Trends,Absolute Return,-2,0.1372878643990957,0.12628619713674602,144
+NKE,Nike,Fashion,Google Trends,Absolute Return,-1,0.1538011403067441,0.15065323391739974,144
+NKE,Nike,Fashion,Google Trends,Absolute Return,0,0.15298351299024412,0.18182841193282623,144
+NKE,Nike,Fashion,Google Trends,Absolute Return,1,0.1614853932078173,0.09969969846735531,143
+NKE,Nike,Fashion,Google Trends,Absolute Return,2,0.10851536146139752,0.07442101215346805,142
+NKE,Nike,Fashion,Google Trends,Absolute Return,3,-0.0010022547542047529,-0.057637374927657185,141
+NKE,Nike,Fashion,Google Trends,Absolute Return,4,-0.0023981187991506726,0.010402145592870568,140
+NKE,Nike,Fashion,Google Trends,Excess Return,-2,0.08465359966821732,0.113626430377871,144
+NKE,Nike,Fashion,Google Trends,Excess Return,-1,0.10181623386415803,0.10423007016128379,144
+NKE,Nike,Fashion,Google Trends,Excess Return,0,0.13341703050430762,0.17102139199167865,144
+NKE,Nike,Fashion,Google Trends,Excess Return,1,0.15810534489762085,0.11555709679113323,143
+NKE,Nike,Fashion,Google Trends,Excess Return,2,0.15124169232741505,0.14440564093383634,142
+NKE,Nike,Fashion,Google Trends,Excess Return,3,0.0718986471990634,0.021938034524215784,141
+NKE,Nike,Fashion,Google Trends,Excess Return,4,0.04402159115784204,0.106230025835958,140
+NKE,Nike,Fashion,Wikipedia,Absolute Return,-2,-0.0823329530471866,-0.09680491921871233,144
+NKE,Nike,Fashion,Wikipedia,Absolute Return,-1,0.015385021128155072,-0.009725906277630416,144
+NKE,Nike,Fashion,Wikipedia,Absolute Return,0,0.05269989739367642,-0.011659030624547866,144
+NKE,Nike,Fashion,Wikipedia,Absolute Return,1,-0.023136536815751535,-0.0473505367871565,143
+NKE,Nike,Fashion,Wikipedia,Absolute Return,2,-0.0813244450502313,-0.11157586794386314,142
+NKE,Nike,Fashion,Wikipedia,Absolute Return,3,-0.03510901477604845,-0.07009717881758637,141
+NKE,Nike,Fashion,Wikipedia,Absolute Return,4,0.05319130092995017,-0.021022938488115286,140
+NKE,Nike,Fashion,Wikipedia,Excess Return,-2,-0.012359761308572617,-0.03490073145245559,144
+NKE,Nike,Fashion,Wikipedia,Excess Return,-1,-0.05005951271805428,-0.05361305361305361,144
+NKE,Nike,Fashion,Wikipedia,Excess Return,0,0.008253006366155655,-0.03854593682179889,144
+NKE,Nike,Fashion,Wikipedia,Excess Return,1,-0.017906337809478718,-0.08751518434617024,143
+NKE,Nike,Fashion,Wikipedia,Excess Return,2,-0.06838475729149063,-0.08702385417998246,142
+NKE,Nike,Fashion,Wikipedia,Excess Return,3,0.006941908355437902,-0.006395821738944304,141
+NKE,Nike,Fashion,Wikipedia,Excess Return,4,0.014213180756722472,-0.004788874067918918,140
+NKE,Nike,Fashion,Hype Index,Absolute Return,-2,0.06523717795134316,0.020601237842617155,144
+NKE,Nike,Fashion,Hype Index,Absolute Return,-1,0.14343266798957427,0.14067599067599068,144
+NKE,Nike,Fashion,Hype Index,Absolute Return,0,0.1671152049554025,0.13871473354231975,144
+NKE,Nike,Fashion,Hype Index,Absolute Return,1,0.1254838739915315,0.09396647952985981,143
+NKE,Nike,Fashion,Hype Index,Absolute Return,2,0.042254046203326366,-0.032462892217162524,142
+NKE,Nike,Fashion,Hype Index,Absolute Return,3,-0.02333850236142319,-0.04927436962198724,141
+NKE,Nike,Fashion,Hype Index,Absolute Return,4,0.03208684934090537,-0.0021079792700793775,140
+NKE,Nike,Fashion,Hype Index,Excess Return,-2,0.06533219100018146,0.05203359858532272,144
+NKE,Nike,Fashion,Hype Index,Excess Return,-1,0.0555724211772261,0.05504782573748091,144
+NKE,Nike,Fashion,Hype Index,Excess Return,0,0.12109364253193561,0.11810545776063017,144
+NKE,Nike,Fashion,Hype Index,Excess Return,1,0.12593009019724902,0.09127433599264584,143
+NKE,Nike,Fashion,Hype Index,Excess Return,2,0.08775401523123226,0.049692890268257364,142
+NKE,Nike,Fashion,Hype Index,Excess Return,3,0.06697342245066665,0.05503232158910912,141
+NKE,Nike,Fashion,Hype Index,Excess Return,4,0.04762240339876659,0.047845006669436495,140
+SBUX,Starbucks,Food & Beverage,Google Trends,Absolute Return,-2,0.014925539820484179,-0.029822823372022623,144
+SBUX,Starbucks,Food & Beverage,Google Trends,Absolute Return,-1,0.025394076973244074,0.01584883821407873,144
+SBUX,Starbucks,Food & Beverage,Google Trends,Absolute Return,0,0.12380299826507536,0.094745387721009,144
+SBUX,Starbucks,Food & Beverage,Google Trends,Absolute Return,1,0.1563063726652006,0.1322641342958362,143
+SBUX,Starbucks,Food & Beverage,Google Trends,Absolute Return,2,0.01328738382614661,0.09327521532324175,142
+SBUX,Starbucks,Food & Beverage,Google Trends,Absolute Return,3,-0.0028401568653177935,-0.04066535524936592,141
+SBUX,Starbucks,Food & Beverage,Google Trends,Absolute Return,4,-0.05183336816791463,-0.08497974017588308,140
+SBUX,Starbucks,Food & Beverage,Google Trends,Excess Return,-2,0.049856753744787895,0.04625843231749618,144
+SBUX,Starbucks,Food & Beverage,Google Trends,Excess Return,-1,-0.01709097792201952,0.08860238044061865,144
+SBUX,Starbucks,Food & Beverage,Google Trends,Excess Return,0,0.11960343281703109,0.16663886873851816,144
+SBUX,Starbucks,Food & Beverage,Google Trends,Excess Return,1,0.08719333419444349,0.1255070863850076,143
+SBUX,Starbucks,Food & Beverage,Google Trends,Excess Return,2,0.07395808571941588,0.13896980238509946,142
+SBUX,Starbucks,Food & Beverage,Google Trends,Excess Return,3,0.015826811953701114,-0.036746086617847395,141
+SBUX,Starbucks,Food & Beverage,Google Trends,Excess Return,4,-0.045864938379421225,-0.05314349816001458,140
+SBUX,Starbucks,Food & Beverage,Wikipedia,Absolute Return,-2,0.03735238341329976,0.026842697532352706,144
+SBUX,Starbucks,Food & Beverage,Wikipedia,Absolute Return,-1,-0.007439951333681944,-0.029302306888513784,144
+SBUX,Starbucks,Food & Beverage,Wikipedia,Absolute Return,0,0.2730525241678281,0.07730487902901698,144
+SBUX,Starbucks,Food & Beverage,Wikipedia,Absolute Return,1,0.14014061346355597,0.0710093896713615,143
+SBUX,Starbucks,Food & Beverage,Wikipedia,Absolute Return,2,0.0339825145635518,0.006984624605241926,142
+SBUX,Starbucks,Food & Beverage,Wikipedia,Absolute Return,3,-0.05632509273718864,-0.0010445652639239692,141
+SBUX,Starbucks,Food & Beverage,Wikipedia,Absolute Return,4,0.0919047632686031,0.0688373313507249,140
+SBUX,Starbucks,Food & Beverage,Wikipedia,Excess Return,-2,0.11800407827197988,0.05428824049513706,144
+SBUX,Starbucks,Food & Beverage,Wikipedia,Excess Return,-1,0.03982472817399244,0.010344827586206896,144
+SBUX,Starbucks,Food & Beverage,Wikipedia,Excess Return,0,0.29302444923315824,0.08350213005385419,144
+SBUX,Starbucks,Food & Beverage,Wikipedia,Excess Return,1,0.08870400995303283,0.07331987261564725,143
+SBUX,Starbucks,Food & Beverage,Wikipedia,Excess Return,2,0.09860563741630549,0.05530909007085214,142
+SBUX,Starbucks,Food & Beverage,Wikipedia,Excess Return,3,0.06337718480145675,0.15874823408536323,141
+SBUX,Starbucks,Food & Beverage,Wikipedia,Excess Return,4,0.07191340184373123,0.0640615774857318,140
+SBUX,Starbucks,Food & Beverage,Hype Index,Absolute Return,-2,0.034416855649692615,0.024933687002652524,144
+SBUX,Starbucks,Food & Beverage,Hype Index,Absolute Return,-1,0.009963509633310665,-0.010602041636524395,144
+SBUX,Starbucks,Food & Beverage,Hype Index,Absolute Return,0,0.2603057470990506,0.11919459850494334,144
+SBUX,Starbucks,Food & Beverage,Hype Index,Absolute Return,1,0.18782742519929352,0.13640467513706947,143
+SBUX,Starbucks,Food & Beverage,Hype Index,Absolute Return,2,0.031125666143536044,0.06266044414081574,142
+SBUX,Starbucks,Food & Beverage,Hype Index,Absolute Return,3,-0.04035285784295373,-0.0032021918746521676,141
+SBUX,Starbucks,Food & Beverage,Hype Index,Absolute Return,4,0.03275896681889157,-0.011935011261507512,140
+SBUX,Starbucks,Food & Beverage,Hype Index,Excess Return,-2,0.11033321533671886,0.0924483562414597,144
+SBUX,Starbucks,Food & Beverage,Hype Index,Excess Return,-1,0.017126606530290567,0.04004501245880557,144
+SBUX,Starbucks,Food & Beverage,Hype Index,Excess Return,0,0.2714865126405816,0.17052889639096536,144
+SBUX,Starbucks,Food & Beverage,Hype Index,Excess Return,1,0.11200944223351131,0.14447700187136805,143
+SBUX,Starbucks,Food & Beverage,Hype Index,Excess Return,2,0.11105640755953793,0.1582112822748124,142
+SBUX,Starbucks,Food & Beverage,Hype Index,Excess Return,3,0.05280703904871268,0.09661800590778714,141
+SBUX,Starbucks,Food & Beverage,Hype Index,Excess Return,4,0.02252299618428154,0.013500688810653607,140
+ULTA,Ulta Beauty,Beauty,Google Trends,Absolute Return,-2,0.0717955544561896,0.06565622566710166,144
+ULTA,Ulta Beauty,Beauty,Google Trends,Absolute Return,-1,0.03614939618260048,0.08647258295555102,144
+ULTA,Ulta Beauty,Beauty,Google Trends,Absolute Return,0,0.2017350762458439,0.20651779659148853,144
+ULTA,Ulta Beauty,Beauty,Google Trends,Absolute Return,1,0.2573408979253248,0.13160996960210433,143
+ULTA,Ulta Beauty,Beauty,Google Trends,Absolute Return,2,0.05932474150485799,0.0815170524866669,142
+ULTA,Ulta Beauty,Beauty,Google Trends,Absolute Return,3,-0.006280267382506565,0.031292174816230055,141
+ULTA,Ulta Beauty,Beauty,Google Trends,Absolute Return,4,-0.09164625904018381,-0.09837800604772996,140
+ULTA,Ulta Beauty,Beauty,Google Trends,Excess Return,-2,0.04459155451816725,0.11198713923428852,144
+ULTA,Ulta Beauty,Beauty,Google Trends,Excess Return,-1,0.046970983061928935,0.10353721333430495,144
+ULTA,Ulta Beauty,Beauty,Google Trends,Excess Return,0,0.18160322937680198,0.15375448996702526,144
+ULTA,Ulta Beauty,Beauty,Google Trends,Excess Return,1,0.248672362839728,0.13722205065827536,143
+ULTA,Ulta Beauty,Beauty,Google Trends,Excess Return,2,0.11524431609934513,0.09993325488911499,142
+ULTA,Ulta Beauty,Beauty,Google Trends,Excess Return,3,0.06314374794696476,0.07542743389933063,141
+ULTA,Ulta Beauty,Beauty,Google Trends,Excess Return,4,-0.05736899079516635,-0.09000727082021412,140
+ULTA,Ulta Beauty,Beauty,Wikipedia,Absolute Return,-2,-0.11873764899988691,-0.0017241379310344827,144
+ULTA,Ulta Beauty,Beauty,Wikipedia,Absolute Return,-1,-0.059754975904264755,0.0507354714251266,144
+ULTA,Ulta Beauty,Beauty,Wikipedia,Absolute Return,0,0.32252865503625505,0.08827264689333655,144
+ULTA,Ulta Beauty,Beauty,Wikipedia,Absolute Return,1,0.05676014011836973,0.029244229948455297,143
+ULTA,Ulta Beauty,Beauty,Wikipedia,Absolute Return,2,-0.10133704092926914,-0.011561408324968409,142
+ULTA,Ulta Beauty,Beauty,Wikipedia,Absolute Return,3,0.01771563756372608,0.05215548610813819,141
+ULTA,Ulta Beauty,Beauty,Wikipedia,Absolute Return,4,0.02386999824748299,0.047359559161181695,140
+ULTA,Ulta Beauty,Beauty,Wikipedia,Excess Return,-2,-0.11411230609171118,-0.030025721405031753,144
+ULTA,Ulta Beauty,Beauty,Wikipedia,Excess Return,-1,-0.05939741169709614,0.08153283498111086,144
+ULTA,Ulta Beauty,Beauty,Wikipedia,Excess Return,0,0.266634335656612,0.12852664576802508,144
+ULTA,Ulta Beauty,Beauty,Wikipedia,Excess Return,1,0.0399171539273487,0.08011178961883186,143
+ULTA,Ulta Beauty,Beauty,Wikipedia,Excess Return,2,-0.07814602355032879,0.015790322952444622,142
+ULTA,Ulta Beauty,Beauty,Wikipedia,Excess Return,3,0.06574251773697184,0.022971873795967292,141
+ULTA,Ulta Beauty,Beauty,Wikipedia,Excess Return,4,-0.02492751820529967,-0.025042093984386966,140
+ULTA,Ulta Beauty,Beauty,Hype Index,Absolute Return,-2,-0.05107856220464148,0.014942528735632184,144
+ULTA,Ulta Beauty,Beauty,Hype Index,Absolute Return,-1,-0.025696179827586162,0.08097821718511374,144
+ULTA,Ulta Beauty,Beauty,Hype Index,Absolute Return,0,0.3404268246270863,0.20495940840768426,144
+ULTA,Ulta Beauty,Beauty,Hype Index,Absolute Return,1,0.1720148218336216,0.10295807478906069,143
+ULTA,Ulta Beauty,Beauty,Hype Index,Absolute Return,2,-0.044789028264489855,0.05038024606499285,142
+ULTA,Ulta Beauty,Beauty,Hype Index,Absolute Return,3,0.00989801479151596,0.017740485465987412,141
+ULTA,Ulta Beauty,Beauty,Hype Index,Absolute Return,4,-0.02879401433896705,-0.053303011086571477,140
+ULTA,Ulta Beauty,Beauty,Hype Index,Excess Return,-2,-0.06149573065086662,0.031564986737400526,144
+ULTA,Ulta Beauty,Beauty,Hype Index,Excess Return,-1,-0.01993154124406392,0.11237038823245721,144
+ULTA,Ulta Beauty,Beauty,Hype Index,Excess Return,0,0.28896869995955643,0.17920987058918095,144
+ULTA,Ulta Beauty,Beauty,Hype Index,Excess Return,1,0.1552047330836478,0.12171279424800552,143
+ULTA,Ulta Beauty,Beauty,Hype Index,Excess Return,2,0.000563373680443439,0.07532623205383171,142
+ULTA,Ulta Beauty,Beauty,Hype Index,Excess Return,3,0.0803812942255886,0.01309987585084978,141
+ULTA,Ulta Beauty,Beauty,Hype Index,Excess Return,4,-0.04743172597443229,-0.08676390194835014,140

@@ -1,0 +1,25 @@
+{
+    "start_date": "2022-01-02",
+    "end_date": "2026-10-31",
+    "train_end": "2024-12-31",
+    "validation_end": "2025-12-31",
+    "rolling_window": 12,
+    "google_weight": 0.5,
+    "wikipedia_weight": 0.5,
+    "top_n": 3,
+    "momentum_window": 4,
+    "initial_capital": 100000,
+    "transaction_cost_bps": 10,
+    "publication_delay_days": 2,
+    "rebalance_frequency": "weekly",
+    "execution_price": "adjusted_open",
+    "strategies": [
+        "Hype Index",
+        "Google-only",
+        "Wikipedia-only",
+        "Momentum",
+        "Industry-balanced Hype",
+        "Equal-weight",
+        "SPY"
+    ]
+}
