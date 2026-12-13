@@ -1,0 +1,6 @@
+strategy,executable_signal_weeks,selected_holdings,lookback_window,average_holdings_per_week
+Hype-4W,196,588,4,3.0
+Hype-8W,196,588,8,3.0
+Hype-12W,196,588,12,3.0
+Hype-16W,192,576,16,3.0
+Hype-24W,184,552,24,3.0
