@@ -346,26 +346,132 @@ traditional price momentum.
 
 ### Investment Performance
 
-> Final comparative investment performance results are pending.
+The completed backtest evaluates net returns after transaction costs.
+The full historical research period covers 2022–2025, with 2022–2024
+used for development and 2025 reserved for validation. The final
+January–October 2026 period is evaluated separately as an
+out-of-sample test using the frozen baseline strategy.
 
-The final evaluation will compare:
+#### Full Historical Research Period (2022–2025)
 
-- Cumulative and annualized returns.
-- Annualized volatility.
-- Sharpe and Sortino ratios.
-- Maximum drawdown.
-- Alpha and beta.
-- Benchmark-relative performance.
-- Portfolio turnover and transaction costs.
-- Development, validation, and out-of-sample performance.
+| Strategy | Net Cumulative Return |
+|---|---:|
+| Hype Index | +43.72% |
+| Google-only | +90.57% |
+| Wikipedia-only | +57.05% |
+| Momentum | -17.31% |
+| Industry-balanced Hype | +36.12% |
+| Equal-weight | +19.44% |
+| SPY | +57.72% |
+
+Over the full 2022–2025 research period, the Hype Index returned
+43.72% net of transaction costs, below SPY's 57.72%. The
+Google-only strategy performed best among the stock-selection
+strategies, but its result was not consistent across the
+development and validation periods.
+
+#### Development and Validation Results
+
+| Strategy | Development Net Return (2022–2024) | Validation Net Return (2025) |
+|---|---:|---:|
+| Hype Index | +67.08% | -13.98% |
+| Google-only | +124.55% | -15.13% |
+| Wikipedia-only | +105.76% | -23.67% |
+| Industry-balanced Hype | +54.83% | -12.08% |
+| Momentum | +0.56% | -17.77% |
+| Equal-weight | +28.01% | -6.69% |
+| SPY | +33.98% | +17.72% |
+
+All six stock-selection strategies underperformed SPY during the
+2025 validation period. This reversal indicates that the strong
+development-period results were not stable across market regimes.
+In particular, the Google-only strategy's strong development
+performance did not persist in validation.
+
+#### Final Out-of-Sample Test (January–October 2026)
+
+The final test used the original, frozen 12-week Hype Index
+specification: equal weighting of Google Trends and Wikipedia
+Z-scores, selection of the top three stocks, weekly rebalancing,
+a two-calendar-day publication buffer, adjusted opening execution,
+and 10 basis points in transaction costs.
+
+| Metric | Hype Index | SPY |
+|---|---:|---:|
+| Final Portfolio Value | $80,096.97 | $110,601.62 |
+| Net Cumulative Return | -19.90% | +10.60% |
+| Annualized Return | -23.68% | +13.05% |
+| Annualized Volatility | 30.42% | 13.02% |
+| Sharpe Ratio | -0.736 | 1.007 |
+| Sortino Ratio | -1.000 | 1.493 |
+| CAPM Alpha | -32.97% | Approximately 0.00% |
+| CAPM Beta | 0.807 | 1.000 |
+| Maximum Drawdown | -37.65% | -8.88% |
+| Transaction Costs | $3,255.12 | $99.90 |
+| Rebalances | 43 | 1 |
+
+During the 2026 test period, the Hype Index underperformed SPY by
+30.50 percentage points. It also experienced substantially higher
+volatility and a deeper maximum drawdown. These results show that
+the baseline attention-based strategy did not generalize successfully
+to the final out-of-sample period.
+
+#### Risk and Trading-Cost Considerations
+
+The Hype Index had average weekly one-way target turnover of
+42.66%, making transaction costs an important component of its
+implementation. The backtest applies costs to both purchases and
+sales, but does not separately model bid-ask spreads or market
+impact. Consequently, realized trading costs could be higher
+than those represented in the simulation.
 
 ### Robustness Analysis
 
-> Final robustness and sensitivity analysis results are pending.
+Several checks were completed to assess implementation reliability
+and sensitivity to the strategy's rolling lookback window.
 
-The analysis will investigate the sensitivity of strategy
-performance to alternative parameter choices, trading assumptions,
-and investment periods.
+#### Implementation Validation
+
+- Reconstructed the rolling attention Z-scores and composite Hype
+  Index from the underlying attention data. Across 2,880
+  company-week observations, the reported mean and maximum absolute
+  differences for the Google Z-score, Wikipedia Z-score, and Hype
+  Index were zero at the reported precision.
+- Reconstructed the baseline top-three portfolio selections.
+  All 720 holdings matched the original selections, giving a
+  100% match rate.
+- Compared the 12-week sensitivity backtest with the original
+  Hype Index backtest. Daily returns matched exactly at the
+  reported precision.
+
+These checks support the consistency of the signal calculations,
+portfolio-selection logic, and backtesting implementation.
+
+#### Lookback-Window Sensitivity
+
+The rolling lookback window was varied while keeping the 50/50
+signal weights, top-three portfolio, execution assumptions, and
+transaction-cost setting unchanged.
+
+| Lookback Window | Development Net Return | Validation Net Return | Full Research Net Return |
+|---:|---:|---:|---:|
+| 4 weeks | +12.55% | -39.30% | -31.68% |
+| 8 weeks | +48.08% | -5.72% | +39.60% |
+| 12 weeks | +67.08% | -13.98% | +43.72% |
+| 16 weeks | +75.90% | -15.61% | +48.44% |
+| 24 weeks | +212.88% | -25.47% | +133.20% |
+
+Longer lookback windows produced stronger historical development
+or full-period returns in some cases, but these gains did not
+translate into stronger validation performance. The 24-week
+window, for example, had the highest full research-period return
+but still lost 25.47% in validation. This is an important warning
+against selecting parameters solely because they perform best
+over the historical sample.
+
+The baseline 12-week window was retained for the final 2026 test.
+The 2026 results were treated as an out-of-sample evaluation,
+not as another opportunity to tune the strategy.
 
 ---
 
@@ -502,6 +608,58 @@ from the original dataset due to revisions or sampling.
 Potential extensions include sentiment analysis, seasonal
 adjustment, larger investment universes, longer holding
 periods, and alternative portfolio construction methods.
+
+## Project Conclusion
+
+The project finds that online consumer attention contains some
+information about near-term stock returns in exploratory analysis.
+Google Trends generally showed a stronger average cross-sectional
+relationship with subsequent returns than Wikipedia pageviews,
+while the combined Hype Index produced positive information
+coefficients in a majority of development-period weeks. These
+patterns suggest that search activity and article readership can
+help describe changes in consumer attention.
+
+However, an observable relationship is not the same as a reliable
+investment strategy. After portfolio construction, weekly trading,
+and transaction costs were incorporated, the Hype Index
+underperformed SPY over the full 2022–2025 historical research
+period. Its performance weakened further in the 2025 validation
+period, when all six stock-selection strategies lagged the
+benchmark. Most importantly, the frozen Hype Index lost 19.90%
+during the 2026 out-of-sample test, while SPY gained 10.60%.
+
+The results therefore do not support the claim that the tested
+attention-based strategy can consistently outperform the market.
+They also do not establish that consumer attention has no
+predictive information. Instead, they indicate that the observed
+relationship was not sufficiently stable or robust to support
+this particular concentrated, high-turnover strategy across
+different periods.
+
+Several factors may help explain the gap between exploratory
+relationships and realized portfolio performance. Attention
+spikes do not distinguish positive consumer interest from
+negative publicity; the investment universe is relatively small;
+and selecting only three stocks creates substantial
+company-specific risk. In addition, the assumed publication
+buffer and proportional transaction-cost model cannot capture
+every real-world execution constraint.
+
+Future work could incorporate sentiment and news context,
+adjust for recurring seasonality, expand the investment universe,
+and explore more diversified portfolios or slower rebalancing.
+A stronger test would also use point-in-time attention data and
+more detailed trading-cost assumptions. Any revised strategy
+should be evaluated on a new, untouched out-of-sample period
+rather than selected based on the best historical parameter
+combination.
+
+The central lesson of the project is that alternative data can
+reveal patterns worth investigating, but those patterns must
+survive realistic portfolio construction, transaction costs,
+chronological validation, and genuinely out-of-sample testing
+before they can be considered an investable signal.
 
 ## 12. Contributors
 
